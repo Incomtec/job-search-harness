@@ -1,0 +1,44 @@
+{
+  "title": "Technical Director (Cloud and AI)",
+  "company": "ANS Group",
+  "sources": [
+    "https://hirify.me/jobs/1633069-technical-director-cloud-ai"
+  ],
+  "added_at": "2026-12-19",
+  "status": "закрыто",
+  "claimed_by": "",
+  "stage_dates": {},
+  "contacts": [],
+  "vacancy": {
+    "salary": "не указана",
+    "location": "Манчестер, UK или remote UK",
+    "format": "hybrid/remote",
+    "employment": "fulltime",
+    "apply": {
+      "channel": "hirify",
+      "contact": "https://hirify.me/jobs/1633069-technical-director-cloud-ai"
+    },
+    "requirements": "Senior customer-facing technical leadership; лидерство в pre-sales (discovery, solution assurance, commercial contribution); архитектура cloud/AI/data/security; английский B2",
+    "full_text": "ANS Group - технологические решения (digital platforms, cloud, security, data, business applications). Technical Director: customer-facing technical governance через pre-sales и Forward Deployed Engineering; assurance standards и decision rights; ревью и аппрув solution designs; FDE engagement model; стратегические архитектурные разговоры, technical value reviews, opportunity qualification, commercially viable solutions; развитие лидеров. Требования: senior customer-facing leadership, лидерство в pre-sales, архитектурная глубина cloud/AI/data/security/business applications (включая Business Central), commercial judgement. Manchester или remote UK.",
+    "published_at": "2026-12-17T14:02:21"
+  },
+  "company_info": "",
+  "hirify_id": 1633069,
+  "analysis": {
+    "score": 0,
+    "green_flags": [],
+    "red_flags": [
+      "По сути pre-sales/solution assurance на английском - продажи, профильный английский не тянет (rating 0)"
+    ],
+    "pitfalls": [],
+    "salary_estimate": "",
+    "cover_letter": "",
+    "cover_letter_lang": "",
+    "form_answers": ""
+  },
+  "notes": [
+    "19.12.2026: прогон hirify. Анализ: rating 0 -> archive."
+  ],
+  "archived_at": "2026-12-19",
+  "reason": "rating 0: роль по сути руководство pre-sales на английском (продажи решений)"
+}

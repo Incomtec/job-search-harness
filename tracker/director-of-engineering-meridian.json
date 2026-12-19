@@ -1,0 +1,53 @@
+{
+  "title": "Director of Engineering (AI)",
+  "company": "Meridian",
+  "sources": [
+    "https://hirify.me/jobs/1319689-director-engineering-ai",
+    "https://jobs.gusto.com/postings/meridian-ai-inc-director-of-engineering-5da53fdf-f793-42f9-9896-7cc38077605a"
+  ],
+  "hirify_id": 1319689,
+  "added_at": "2026-12-08",
+  "status": "откликнулся",
+  "stage_dates": {
+    "откликнулся": "2026-12-13"
+  },
+  "contacts": [],
+  "vacancy": {
+    "salary": "170000-200000 USD/год",
+    "location": "Удаленка",
+    "format": "remote",
+    "employment": "fulltime",
+    "apply": {
+      "channel": "форма Gusto",
+      "contact": "https://jobs.gusto.com/postings/meridian-ai-inc-director-of-engineering-5da53fdf-f793-42f9-9896-7cc38077605a/applicants/new"
+    },
+    "requirements": "7+ лет технических ролей с ростом, архитектура и чтение кода (Python), коммуникация с клиентами, vendor selection, управление лидами, startup mentality",
+    "full_text": "Meridian AI, Inc. - CRM и data intelligence платформа для инвесторов частных рынков (private equity, кредитные фонды, хедж-фонды, LP), на платформе $500B+ AUM. Команда с опытом Blackstone и Thoma Bravo, подняли $7M seed, контракты $200K+ multi-year. Роль: Director of Engineering как техническая правая рука CTO - архитектура, внешняя коммуникация, vendor management, техническая стратегия. Задачи: технические исследования и выбор вендоров (data enrichment, интеграции, инструменты); архитектура решений с клиентами и продуктом; документация, рубрики выбора, метрики, отчетность для C-suite; управление инженерными лидами; технические обсуждения с клиентами; перевод технической сложности для бизнеса; менторство команд; партнерства с вендорами, переговоры о ценах; бэкап CTO. Требования: 7+ лет технических ролей с ростом ответственности; сильная архитектурная экспертиза, понимание кода (Python), код ежедневно писать не нужно; сильная коммуникация с клиентами и нетехнической аудиторией; опыт управления менеджерами; переговоры с вендорами; startup mentality. Плюсом: SaaS/enterprise архитектура; fintech, CRM, data-intensive; Azure; Python, Django, API design, AI-инфраструктура; PE/financial services; Solutions Architect бэкграунд. Условия: $170-200k/год, удаленка, full time. Отклик: форма Gusto."
+  },
+  "company_info": "Meridian AI, Inc. - CRM и data intelligence для инвесторов частных рынков, $500B+ AUM на платформе. Команда из Blackstone/Thoma Bravo, $7M seed, контракты $200K+. Удаленка. Из страницы вакансии на Gusto.",
+  "analysis": {
+    "score": 6,
+    "green_flags": [
+      "$170-200k - целевой диапазон, прозрачно указано",
+      "Vendor selection/архитектура/интеграции - сильная сторона (AT Consulting, presales)",
+      "Финтех/data для инвесторов - близкий домен",
+      "Полная удаленка"
+    ],
+    "red_flags": [
+      "Роль сильно про vendor management и customer-facing - меньше инженерного лидерства",
+      "Американская компания - оформление из РФ под вопросом (sanctions/payroll)"
+    ],
+    "pitfalls": [
+      "B2 English достаточно по карточке, но customer-facing discussions требуют уверенного разговорного"
+    ],
+    "salary_estimate": "Указана: $170-200k/год; совпадает с рынком (hirify comparable $185k)",
+    "cover_letter": "Hi Meridian team,\n\nMy background sits exactly at the intersection of architecture, data platforms and fintech: I built procurement and trading integrations processing hundreds of billions in transactions, designed the architecture of national-scale data systems, and as CTO of IYNO owned vendor strategy, cloud migration and the technical side of enterprise sales. I lead through engineering leads, run architecture and vendor evaluations as a structured process, and present architecture to executive stakeholders as part of daily work.\n\nLinkedIn: https://www.linkedin.com/in/dmitry-samovaroff/\nTelegram: @DSamovaroff",
+    "cover_letter_lang": "en"
+  },
+  "notes": [
+    "2026-12-13: отклик через форму Gusto, письмо из analysis.cover_letter",
+    "2026-12-19: всплыла снова в ленте hirify h81932 (id 1319689)"
+  ],
+  "archived_at": "",
+  "reason": ""
+}

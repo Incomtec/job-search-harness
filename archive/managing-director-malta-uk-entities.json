@@ -1,0 +1,38 @@
+{
+  "title": "Managing Director (Malta & UK Entities)",
+  "company": "",
+  "sources": [
+    "https://hh.ru/vacancy/139661256"
+  ],
+  "added_at": "2026-12-17",
+  "status": "закрыто",
+  "claimed_by": "",
+  "stage_dates": {},
+  "contacts": [],
+  "vacancy": {
+    "salary": "",
+    "location": "Мальта",
+    "format": "office",
+    "employment": "full",
+    "apply": {
+      "channel": "",
+      "contact": ""
+    },
+    "requirements": "",
+    "full_text": "{\n  \"id\": \"139661256\",\n  \"url\": \"https://hh.ru/vacancy/139661256\",\n  \"title\": \"Managing Director (Malta & UK Entities)\",\n  \"company\": \"\",\n  \"area\": \"Мальта\",\n  \"salary\": \"\",\n  \"experience\": \"moreThan6\",\n  \"employment\": \"FULL\",\n  \"work_format\": [\n    \"ON_SITE\"\n  ],\n  \"key_skills\": [],\n  \"published_at\": \"2026-11-19T15:11:46.273+03:00\",\n  \"description\": \"We are an international product company with a distributed team operating in the mobile marketing industry. We work with clients and partners across multiple countries, helping make user acquisition transparent and measurable through expertise, technology, and data-driven solutions.\\n We are looking for a hands-on professional to oversee the corporate, financial and compliance operations of the Group's entities in Malta and the UK.\\n This role is responsible for keeping the companies running smoothly from an administrative, regulatory and financial perspective, while coordinating external service providers and ensuring compliance with local requirements.\\n Key Responsibilities:\\n Corporate Administration\\n   Maintain legal entities in good standing across all jurisdictions.\\n \\n  Manage corporate records, filings and statutory documentation.\\n \\n  Coordinate with local authorities and corporate service providers.\\n \\n \\n Finance & Accounting\\n   Oversee outsourced accounting providers.\\n \\n  Review financial reports, tax filings and statutory submissions.\\n \\n  Manage payment processes, payroll and contractor payments.\\n \\n  Support banking operations and relationships with financial institutions.\\n \\n \\n Compliance\\n   Ensure compliance with applicable regulations and reporting requirements.\\n \\n  Oversee GDPR, KYC/AML and counterparty due diligence processes.\\n \\n  Monitor sanctions-related requirements and associated risks.\\n \\n \\n External Providers Management\\n   Coordinate the work of accountants, auditors, lawyers and tax advisors.\\n \\n  Ensure timely delivery and quality of external services.\\n \\n \\n Requirements\\n   Experience managing international legal entities.\\n \\n  Strong understanding of corporate governance, finance and compliance processes.\\n \\n  Experience working with external accountants, auditors, banks and legal advisors.\\n \\n  Ability to work independently and manage multiple priorities.\\n \\n  Fluent English.\\n \\n \\n Ideal Background\\n This role is best suited for someone who is comfortable operating at the intersection of corporate administration, financial operations and compliance, and who can independently manage the day-to-day governance of international entities.\"\n}\n"
+  },
+  "company_info": "",
+  "analysis": {
+    "score": 0,
+    "green_flags": [],
+    "red_flags": [],
+    "pitfalls": [],
+    "salary_estimate": "",
+    "cover_letter": "",
+    "cover_letter_lang": "ru",
+    "form_answers": ""
+  },
+  "notes": [],
+  "archived_at": "2026-12-17",
+  "reason": "не IT-роль: корпоративное/комплаенс управление"
+}

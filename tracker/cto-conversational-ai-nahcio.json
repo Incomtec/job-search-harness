@@ -1,0 +1,52 @@
+{
+  "title": "Chief Technology Officer (Conversational AI)",
+  "company": "Nahc.io (клиент)",
+  "sources": [
+    "https://hirify.me/jobs/1022808-chief-technology-officer-ai",
+    "https://jobs.lever.co/nahc/558fe0b3-1eed-4fcb-a084-cc506fbda096"
+  ],
+  "hirify_id": 1022808,
+  "added_at": "2026-12-08",
+  "status": "откликнулся",
+  "stage_dates": {
+    "откликнулся": "2026-12-14"
+  },
+  "contacts": [],
+  "vacancy": {
+    "salary": "не указана",
+    "location": "Гонконг, офис; релокация",
+    "format": "onsite",
+    "employment": "fulltime",
+    "apply": {
+      "channel": "форма Lever",
+      "contact": "https://jobs.lever.co/nahc/558fe0b3-1eed-4fcb-a084-cc506fbda096"
+    },
+    "requirements": "LLM/agentic системы в enterprise, real-time платформы, стратегическое партнерство с фаундерами",
+    "full_text": "Клиент Nahc.io - глобальная высокорастущая conversational AI и customer engagement платформа (enterprise). CTO как прямой стратегический партнер Founder & CEO: полная ответственность за техническое видение, инфраструктуру приложений и архитектуру продукта при выходе в upmarket. Задачи: end-to-end техническая стратегия и роадмап (real-time мультиканальный месседжинг, CRM, AI-оркестрация); стратегическое партнерство с CEO - артикуляция trade-offs, критические архитектурные решения, конструктивные возражения; руководство и масштабирование распределенной мультирегиональной инженерной организации, автономные команды без key-person зависимостей; продакшен AI-стратегия - надежные LLM и агентные workflow со строгими evals, guardrails и бенчмарками точности, а не прототипы; связь инженерного роадмапа с выручкой, удержанием и GTM; enterprise-grade надежность, multi-tenancy, безопасность, производительность для mid-market/enterprise. Требования: 8+ лет разработки, финальный технический decision-maker и исполнительный лидер; история прямого партнерства с CEO; глубокий продакшен-опыт LLM и агентных систем в enterprise; hands-on на уровне системного дизайна и whiteboard-сессий; продуктовая и коммерческая хватка (инженерия к бизнес-KPI); построение и удержание распределенных команд, метрики надежности (uptime, безопасность, производительность). Условия: открыты к релокации (по карточке - Гонконг, офис). Отклик: форма Lever."
+  },
+  "company_info": "Nahc.io - гонконгское рекрутинговое агентство; клиент - enterprise conversational AI платформа. Из текста вакансии.",
+  "analysis": {
+    "score": 5,
+    "green_flags": [
+      "LLM/agentic в enterprise с жесткими требованиями к качеству - точный кейс IYNO (evals, guardrails, детерминированная валидация)",
+      "Роль стратегического партнера фаундеров - привычный формат"
+    ],
+    "red_flags": [
+      "Гонконг - география группы 3 (только за большие деньги), зарплата не указана",
+      "Вакансия через агентство, клиент анонимен",
+      "Онсайт в Гонконге - полная смена жизни"
+    ],
+    "pitfalls": [
+      "Без указания компенсации оценить нельзя; спрашивать вилку до звонка"
+    ],
+    "salary_estimate": "Не указана; CTO enterprise AI в Гонконге обычно $150-250k/год + equity",
+    "cover_letter": "Hi,\n\nI have spent the last years making LLM and agentic systems dependable in production: at IYNO I built multi-agent workflows with evaluations, guardrails and deterministic validation for a domain where hallucinations are unacceptable, plus an LLM assistant on the support frontline. Before that I architected real-time, high-load platforms - government systems with thousands of RPS and a SaaS product with 1000+ RPS per user session. I work as a strategic peer to founders and connect engineering directly to revenue and retention. Relocation to Hong Kong is on the table.\n\nLinkedIn: https://www.linkedin.com/in/dmitry-samovaroff/\nTelegram: @DSamovaroff",
+    "cover_letter_lang": "en"
+  },
+  "notes": [
+    "2026-12-14: отклик через форму Lever (nahc), письмо из analysis.cover_letter",
+    "2026-12-19: всплыла снова в ленте hirify h81934 (id 1022808)"
+  ],
+  "archived_at": "",
+  "reason": ""
+}

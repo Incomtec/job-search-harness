@@ -1,0 +1,47 @@
+{
+  "title": "Product Owner / CPO (Cybersecurity)",
+  "company": "CyberYozh",
+  "sources": [
+    "https://hirify.me/jobs/1630312-product-owner-cpo-cybersecurity",
+    "https://hirify.me/jobs/1617959-product-owner-cpo-cybersecurity"
+  ],
+  "added_at": "2026-12-19",
+  "status": "закрыто",
+  "claimed_by": "",
+  "stage_dates": {},
+  "contacts": [],
+  "vacancy": {
+    "salary": "не указана",
+    "location": "remote (global)",
+    "format": "remote",
+    "employment": "fulltime",
+    "apply": {
+      "channel": "hirify",
+      "contact": "https://hirify.me/jobs/1630312-product-owner-cpo-cybersecurity"
+    },
+    "requirements": "Опыт PO/TPM/CPO с B2C/B2B SaaS на зарубежных рынках; запуск/масштабирование продукта; техническое образование; английский разговорный",
+    "full_text": "Product Owner / CPO в CyberYozh. Развивать продукты и нести полную ответственность за продуктовые метрики; доводить фичи до продакшена; управлять изменениями; контролировать качество; выстраивать взаимодействие разработки, маркетинга и поддержки. CyberYozh App - решения для управления аккаунтами, масштабирования проектов, скрапинга и автоматизации; аудитория - прокси, онлайн-приватность, мультиаккаунтинг; глобальный рынок. Требования: опыт PO/TPM/CPO с B2C/B2B SaaS на зарубежных рынках, запуск/масштабирование продукта с цифрами, высшее техническое образование или сильный технический бэкграунд, активное использование AI-инструментов, разговорный английский. Полностью удаленный формат, зарплата в валюте, контракт с европейским юрлицом. Контакт в описании зашифрован (%contact_placeholder%).",
+    "published_at": "2026-12-17T05:04:16"
+  },
+  "company_info": "",
+  "hirify_id": 1630312,
+  "analysis": {
+    "score": 0,
+    "green_flags": [],
+    "red_flags": [
+      "Чисто продуктовая роль без engineering-мандата (rating 0)",
+      "Продукт - прокси/мультиаккаунтинг/скрапинг: серый домен, близко к арбитражу трафика"
+    ],
+    "pitfalls": [],
+    "salary_estimate": "",
+    "cover_letter": "",
+    "cover_letter_lang": "",
+    "form_answers": ""
+  },
+  "notes": [
+    "19.12.2026: прогон hirify. Анализ: rating 0 -> archive.",
+    "Дубль в ленте 81933 (id 1617959) - та же вакансия, источники объединены."
+  ],
+  "archived_at": "2026-12-19",
+  "reason": "rating 0: чисто продуктовая роль без ответственности за engineering/технологии"
+}

@@ -1,0 +1,47 @@
+{
+  "title": "Fractional CTO",
+  "company": "Empirical",
+  "sources": [
+    "https://hirify.me/jobs/507324-fractional-cto"
+  ],
+  "hirify_id": 507324,
+  "added_at": "2026-12-08",
+  "status": "закрыто",
+  "stage_dates": {},
+  "contacts": [],
+  "vacancy": {
+    "salary": "не указана",
+    "location": "US / LATAM only",
+    "format": "remote",
+    "employment": "parttime",
+    "apply": {
+      "channel": "hirify",
+      "contact": "https://hirify.me/jobs/507324-fractional-cto"
+    },
+    "requirements": "Fractional CTO для клиентов агентства",
+    "full_text": "Text:\n\n/\n\nTL;DR\n\nFractional CTO (AI): Providing executive-level technology leadership for high-growth startups to align engineering with business strategy with an accent on scaling product teams and delivery processes. Focus on driving AI implementation, restructuring engineering organizations, and optimizing delivery rhythms for funded startups.\n\nLocation: Remote (**Must be based in the U.S. or Latin America**)\n\n### Company\n\nhirify.global empowers early- and growth-stage tech companies to build the right products through strategic leadership and high-performing engineering talent.\n\n### What you will do\n\n*   Serve as a Fractional CTO for one or more high-growth tech companies.\n*   Align engineering efforts with business strategy, product priorities, and growth goals.\n*   Build or optimize engineering organizational structures, delivery processes, and hiring plans.\n*   Partner with founders and executive teams to increase clarity, speed, and innovation.\n*   Lead and advise on Gen AI initiatives, including opportunity mapping and pilot builds.\n*   Collaborate with internal teams to integrate additional engineers or delivery teams as needed.\n\n### Requirements\n\n*   **Must be based in the U.S. or Latin America**.\n*   10+ years of experience in software or product engineering.\n*   3+ years in leadership roles.\n*   Proven track record of scaling product/engineering teams in startup or growth-stage environments.\n*   Strong executive presence and communication skills for interacting with founders and boards.\n*   **English: Proficiency required (written and spoken)**.\n\n### Nice to have\n\n*   Deep knowledge or passion for real-world AI implementation.\n\n### Culture & Benefits\n\n*   Access to a curated network of high-caliber, values-driven tech leaders.\n*   Opportunity to perform meaningful strategic work on your own terms without burnout.\n*   Integration into a community of engineering talent and a shared knowledge base.\n*   Work environment focused on outcomes and velocity rather than billable hours.\n\n## Categories"
+  },
+  "company_info": "Empirical - консалтинг. Из текста вакансии.",
+  "analysis": {
+    "score": 3,
+    "green_flags": [
+      "Fractional-формат гибкий"
+    ],
+    "red_flags": [
+      "Только US/LATAM локации",
+      "Агентская модель (работа на клиентов)"
+    ],
+    "pitfalls": "",
+    "salary_estimate": "",
+    "cover_letter": "",
+    "cover_letter_lang": "",
+    "form_answers": ""
+  },
+  "notes": [
+    "Локация US/LATAM only",
+    "17.12.2026: Дмитрий дал вердикт \"в архив\"; файл перенесен в archive/."
+  ],
+  "archived_at": "17.12.2026",
+  "reason": "не проходим по локации (только US/LATAM); агентская part-time модель",
+  "claimed_by": "razbor-chat1"
+}

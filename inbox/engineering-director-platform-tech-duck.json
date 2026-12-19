@@ -1,0 +1,46 @@
+{
+  "title": "Engineering Director (Platform)",
+  "company": "Tech Duck",
+  "sources": [
+    "https://hh.ru/vacancy/139589303"
+  ],
+  "added_at": "2026-12-17",
+  "status": "не-отлик",
+  "claimed_by": "",
+  "stage_dates": {},
+  "contacts": [],
+  "vacancy": {
+    "salary": "",
+    "location": "Кипр",
+    "format": "remote",
+    "employment": "full",
+    "apply": {
+      "channel": "",
+      "contact": ""
+    },
+    "requirements": "",
+    "full_text": "{\n  \"id\": \"139589303\",\n  \"url\": \"https://hh.ru/vacancy/139589303\",\n  \"title\": \"Engineering Director (Platform)\",\n  \"company\": \"Tech Duck\",\n  \"area\": \"Кипр\",\n  \"salary\": \"\",\n  \"experience\": \"between3And6\",\n  \"employment\": \"FULL\",\n  \"work_format\": [\n    \"REMOTE\"\n  ],\n  \"key_skills\": [],\n  \"published_at\": \"2026-11-17T19:26:56.59+03:00\",\n  \"description\": \"Мы ищем Engineering Director (Platform) в международную технологическую компанию в сфере Crypto / Web3, который возглавит развитие платформенного направления компании.\\n На этой позиции вы будете отвечать за технологическую стратегию, архитектуру, надёжность и развитие общей платформы, обеспечивающей работу нескольких продуктов компании.\\n Важная часть роли — не только стабильность инфраструктуры, но и влияние платформы на скорость развития продуктов и бизнеса. Вы будете тесно взаимодействовать с продуктовыми руководителями, General Managers и C-level, а также формировать сильную инженерную организацию.\\n Мы придерживаемся AI-first подхода и используем AI-инструменты и агентов в повседневной работе команд.\\n Обязанности:\\n   Определять технологическую стратегию и архитектуру общей платформы экосистемы GoMining.\\n \\n  Развивать платформенные компоненты для нескольких продуктов: инфраструктуру, аутентификацию и двухфакторную авторизацию (2FA), интеграции и аналитику.\\n \\n  Обеспечивать надёжность, масштабируемость и эффективность платформенных решений.\\n \\n  Выстраивать взаимодействие с продуктовыми командами, General Managers и C-level, согласовывать технические решения с бизнес-приоритетами.\\n \\n  Руководить платформенной инженерной организацией: формировать команды, участвовать в найме, развивать структуру и инженерную культуру.\\n \\n  Повышать эффективность разработки и скорость вывода продуктовых изменений.\\n \\n  Развивать AI-first подход и использование AI-инструментов и агентов в работе инженерных команд.\\n \\n \\n Требования:   Опыт на руководящих инженерных позициях уровня Engineering Director, Head of Platform, VP Engineering, CTO или аналогичных.\\n \\n  Сильный технический бэкграунд и глубокое понимание архитектуры сложных платформенных решений.\\n \\n  Практический опыт разработки, развития или масштабирования сложных платформ и высоконагруженных систем.\\n \\n  Опыт управления инженерными командами, формирования организационной структуры и развития инженерной культуры.\\n \\n  Способность выстраивать технологическую стратегию с учётом продуктовых и бизнес-приоритетов.\\n \\n  Опыт взаимодействия с продуктовыми руководителями и топ-менеджментом.\\n\\nБудет преимуществом:\\n \\n  Опыт в FinTech, Payments, Crypto, Marketplaces, Gaming или других высоконагруженных продуктовых средах.\\n \\n  Практический опыт использования AI-инструментов и агентов в инженерных процессах.\\n \\n \\n Условия:   Удалённый или гибридный формат работы на Кипре.\\n \\n  Гибкий рабочий график.\\n \\n  Работа над платформой, объединяющей несколько продуктов экосистемы.\\n \\n  Влияние на технологическую стратегию, инженерную организацию и развитие бизнеса.\"\n}\n"
+  },
+  "company_info": "Международная crypto/web3 компания (через рекрутера Tech Duck), платформа под несколько продуктов. Кипр/remote.",
+  "analysis": {
+    "score": 7,
+    "green_flags": [
+      "Director of Engineering - целевая роль",
+      "Платформа для нескольких продуктов - точный тезис профиля",
+      "Кипр, группа 1",
+      "Удаленка",
+      "AI-first подход"
+    ],
+    "red_flags": [
+      "Crypto/Web3 домен - волатильность"
+    ],
+    "pitfalls": [],
+    "salary_estimate": "Не указана. Рынок Engineering Director Platform в web3: $15-25K net/мес.",
+    "cover_letter": "Hi.\n\nPlatform engineering for multiple products is what I've been doing for the last 15 years: at IYNO I rebuilt the architecture of a B2B SaaS platform and took it from an unstable early stage to production - x39 user base, x2000 data growth, TTM cut by 40%, migration AWS to Yandex.Cloud with zero downtime. Common platform for several products is my default mode - gosuslugi.ru, zakupki.gov.ru, IYNO, AgroDigital.\n\n17+ years in IT, 11+ in management, 7+ at c-level, teams up to 150+. I care about platform reliability exactly because it sets the speed of every product built on top of it.\n\nLinkedIn: https://www.linkedin.com/in/dmitry-samovaroff/\nTelegram: @DSamovaroff",
+    "cover_letter_lang": "en",
+    "form_answers": ""
+  },
+  "notes": [],
+  "archived_at": "",
+  "reason": ""
+}

@@ -1,0 +1,46 @@
+{
+  "title": "AI & Technology Transformation Lead",
+  "company": "Alfaleads Group",
+  "sources": [
+    "https://hh.ru/vacancy/140620338"
+  ],
+  "added_at": "2026-12-17",
+  "status": "не-отлик",
+  "claimed_by": "razbor-z7k1",
+  "stage_dates": {},
+  "contacts": [],
+  "vacancy": {
+    "salary": "",
+    "location": "Сербия",
+    "format": "remote,hybrid",
+    "employment": "full",
+    "apply": {
+      "channel": "",
+      "contact": ""
+    },
+    "requirements": "AI, LLM, AI-агенты, Автоматизация, AI Engineering, DWH, BI",
+    "full_text": "{\n  \"id\": \"140620338\",\n  \"url\": \"https://hh.ru/vacancy/140620338\",\n  \"title\": \"AI & Technology Transformation Lead\",\n  \"company\": \"Alfaleads Group\",\n  \"area\": \"Сербия\",\n  \"salary\": \"\",\n  \"experience\": \"between3And6\",\n  \"employment\": \"FULL\",\n  \"work_format\": [\n    \"REMOTE\",\n    \"HYBRID\"\n  ],\n  \"key_skills\": [\n    \"AI\",\n    \"LLM\",\n    \"AI-агенты\",\n    \"Автоматизация\",\n    \"AI Engineering\",\n    \"DWH\",\n    \"BI\"\n  ],\n  \"published_at\": \"2026-12-17T15:27:58.842+03:00\",\n  \"description\": \"О компании\\n Мы международная команда в сфере performance-маркетинга, более 10 лет на рынке. Мы в поисках технического лидера, который проведет аудит текущей инфраструктуры, спроектирует целевую архитектуру и перестроит IT-функцию в более автоматизированную и эффективную модель.\\n Основные задачи:\\n   Провести аудит IT-инфраструктуры, бизнес-систем, интеграций, DWH и BI.\\n \\n  Внедрить AI-инструменты, AI-агентов и автоматизацию для сокращения ручного труда в разработке, поддержке и аналитике.\\n \\n  Определить, какие системы и сервисы можно объединить, заменить или оптимизировать.\\n \\n  Спроектировать целевую архитектуру и упростить взаимодействие между системами.\\n \\n  Обеспечить стабильность важных бизнес-процессов и ориентировать технические решения на рост прибыли и коммерческих показателей.\\n \\n \\n Кого ищем:\\n   CTO, Head of Engineering, AI Engineering Lead или сильного Solution Architect с опытом технической трансформации.\\n \\n  Практика с сильной технической базой, который способен самостоятельно погружаться в архитектуру, код и инфраструктуру, а не только управлять командой.\\n \\n  С опытом аудита и оптимизации сложных систем, облачной инфраструктуры, интеграций и data-платформ.\\n \\n  С реальным опытом внедрения AI в разработку и бизнес-процессы: LLM, AI-агенты, автоматизация, API-интеграции.\\n \\n  С пониманием экономики IT: стоимости владения системами, оптимизации расходов и окупаемости технических решений.\\n \\n  С высокой автономностью, ориентацией на результат и опытом работы в условиях ограниченных ресурсов.\\n \\n \\n Большое преимущество: Опыт в трафике. Рассматриваем кандидата с опытом в AdTech, affiliate, MarTech или performance-компании, который понимает, что технические решения влияют на деньги: трекинг конверсий, атрибуцию, передачу данных, интеграции с партнерами, аналитику и скорость запуска кампаний. Это поможет не оптимизировать инфраструктуру в отрыве от бизнеса.\\n Текущий технологический стек: Odoo (на Python), 1С, PHP, SQL, HubSpot, Affise, AppsFlyer, AppMetrica, DWH, Power BI, Google Cloud, API-интеграции.\\n Что предлагаем:\\n   Ключевую роль в трансформации технологической функции международного бизнеса.\\n \\n  Прямое взаимодействие с CЕО и возможность влиять на технологическую стратегию и техническую команду.\\n \\n  Широкую зону ответственности и реальную свободу в выборе архитектуры, инструментов и подходов.\\n \\n  Возможность внедрять современные AI-технологии и выстраивать новую модель работы технической функции.\\n \\n  Офис в Белграде, гибридный или удаленный формат работы.\\n \\n  Конкурентную компенсацию, соответствующую уровню экспертизы.\"\n}\n"
+  },
+  "company_info": "Alfaleads Group - международная performance-маркетинговая команда, 10+ лет на рынке. Локация Сербия/remote.",
+  "analysis": {
+    "score": 6,
+    "green_flags": [
+      "AI-мандат трансформации (ядро профиля)",
+      "Сербия, группа 1",
+      "Удаленка",
+      "Роль по сути CTO/Head of Eng по описанию"
+    ],
+    "red_flags": [
+      "Уровень Lead, не C-level",
+      "Домен performance-маркетинг"
+    ],
+    "pitfalls": [],
+    "salary_estimate": "Не указана. Рынок трансформационного технического лидера в performance: $12-20K net/мес.",
+    "cover_letter": "Hi.\n\nAudit, target architecture and rebuilding an IT function into an automated, AI-driven model is what I do now. At IYNO I ran a full AI transformation of the SDLC: AI-assisted requirements, spec-driven development with agents, auto-generated tests and AI code review in CI/CD - TTM down 40%. I also migrated the whole platform AWS to Yandex.Cloud with zero downtime while cutting infrastructure costs ~15%.\n\n17+ years in IT, 11+ in management, 7+ at c-level, teams up to 150+. Performance marketing is a data- and integration-heavy business - my background in high-load transactional platforms maps directly.\n\nLinkedIn: https://www.linkedin.com/in/dmitry-samovaroff/\nTelegram: @DSamovaroff",
+    "cover_letter_lang": "en",
+    "form_answers": ""
+  },
+  "notes": [],
+  "archived_at": "",
+  "reason": ""
+}

@@ -1,0 +1,69 @@
+{
+  "title": "Head of AI Engineering (Fintech)",
+  "company": "Gitmax",
+  "sources": [
+    "https://hirify.me/jobs/631033-head-of-ai-engineering-fintech"
+  ],
+  "hirify_id": 631033,
+  "added_at": "2026-12-08",
+  "status": "откликнулся",
+  "stage_dates": {
+    "откликнулся": "2026-12-17"
+  },
+  "contacts": [
+    {
+      "name": "Gitmax",
+      "role": "Внешняя форма отклика",
+      "contact": "https://gitmax.com/vacancy/head-of-ai-engineering"
+    },
+    {
+      "name": "Gitmax",
+      "role": "LinkedIn компании",
+      "contact": "https://www.linkedin.com/company/gitmax/"
+    }
+  ],
+  "vacancy": {
+    "salary": "не указана",
+    "location": "Релокация Кипр / Сербия / Испания с поддержкой",
+    "format": "onsite",
+    "employment": "fulltime",
+    "apply": {
+      "channel": "form",
+      "contact": "https://gitmax.com/vacancy/head-of-ai-engineering"
+    },
+    "requirements": "Построение AI-направления с нуля, найм AI-команды, ML в продакшене, бизнес-кейсы",
+    "full_text": "Text:\n\nHirify AI/Original \n\nTL;DR\n\nHead of AI Engineering (Fintech): Leading the AI stream from the ground up, defining strategy, architecture, and production implementation with an accent on scaling AI initiatives across multiple domains. Focus on building high-performing teams, establishing best practices for model deployment, and aligning technical AI roadmaps with business goals.\n\nLocation: Flexible work from one of our offices or remote. **Relocation support provided to Cyprus, Serbia, or Spain.**\n\n### Company\n\nhirify.global is a recruitment and talent solutions provider focused on delivering results for international clients.\n\n### What you will do\n\n*   Build and lead multiple AI directions within a unified strategy.\n*   Define and own the overall AI roadmap and priorities across domains.\n*   Design scalable AI and ML architectures suitable for production.\n*   Translate business needs into practical and impactful AI solutions.\n*   Hire, mentor, and grow teams and technical leaders across AI streams.\n*   Establish best practices for data, model development, deployment, and monitoring.\n\n### Requirements\n\n*   **English proficiency at B2 level or higher required.**\n*   Proven experience leading multiple teams or domains in AI, ML, or data-driven engineering.\n*   Strong technical background in AI and ML systems and production deployments.\n*   Experience building and scaling teams or new technical directions from scratch.\n*   Solid understanding of scalable system and platform design.\n*   Ability to combine strategic thinking with ownership of execution.\n\n### Culture & Benefits\n\n*   Relocation support to Cyprus, Serbia, or Spain for the employee and their family.\n*   Flexible work arrangements (office or remote).\n*   Comprehensive healthcare coverage.\n*   Education budget for language lessons, training, and certifications.\n*   Wellness budget for mental health and fitness activities.\n*   20 days of annual leave plus paid sick leave."
+  },
+  "company_info": "Gitmax - рекрутинговое агентство; клиент - fintech-компания. Из текста вакансии. LinkedIn компании: https://www.linkedin.com/company/gitmax/",
+  "analysis": {
+    "score": 5,
+    "green_flags": [
+      "Релокация Кипр/Сербия/Испания с поддержкой - география группы 1, целевые страны",
+      "Построение AI-направления с нуля - повторяющийся кейс (AgroDigital, IYNO)",
+      "Fintech-домен"
+    ],
+    "red_flags": [
+      "Gitmax - агентство, вакансия для клиента; условия оформления и работодатель неясны",
+      "Вакансия открыта с июня - полгода на рынке",
+      "Зарплата не указана"
+    ],
+    "pitfalls": [
+      "Уточнить у агентства: кто клиент, вилка, тип контракта"
+    ],
+    "salary_estimate": "Не указана; Head of AI Engineering на Кипре ориентировочно EUR 90-140k/год",
+    "cover_letter": "Hi,\n\nI build AI directions from zero to production: at AgroDigital I created ML pipelines on satellite and IoT data (crop classification, yield forecasting, ~85% accuracy in production) as founding CTO; at IYNO I built the LLM stack - RAG over document corpora, matching and normalization engines, multi-agent development workflows - under strict security constraints with on-prem models. I hire and grow AI teams and leaders, and I connect every AI initiative to a business case with measurable impact. Relocation to Cyprus, Serbia or Spain is exactly what I am looking for.\n\nLinkedIn: https://www.linkedin.com/in/dmitry-samovaroff/\nTelegram: @DSamovaroff",
+    "cover_letter_lang": "en",
+    "form_answers": "Поля формы (извлечены со страницы gitmax.com 17.12.2026):\nName *: Dmitry Samovaroff\nEmail *: d.samovaroff@gmail.com\nPhone number: +7 915 484-67-46\nCV Link: https://www.linkedin.com/in/dmitry-samovaroff/\nMessage: Hi, I build AI directions from zero to production: at AgroDigital I created ML pipelines on satellite and IoT data (crop classification, yield forecasting, ~85% accuracy in production) as founding CTO; at IYNO I built the LLM stack - RAG over document corpora, matching and normalization engines, multi-agent development workflows - under strict security constraints with on-prem models. I hire and grow AI teams and leaders, and I connect every AI initiative to a business case with measurable impact. Relocation to Cyprus, Serbia or Spain is exactly what I am looking for.\nUpload your resume: прикрепить resume/DSamovaroff-CTO-CV.pdf\nCheckbox (обяз.): I made sure my CV is available for public viewing - Дмитрий проверяет, что LinkedIn/CV открыт\nCheckbox: I agree to the terms of the Data Processing Policy - согласен"
+  },
+  "notes": [
+    "Вакансия с июня 2026 - проверить актуальность",
+    "14.12.2026: канал отклика и доступные контакты раскрыты через Hirify; автоматический отклик не отправлялся.",
+    "14.12.2026: внешняя форма проверена, подготовлены ответы на доступные поля; автоматический отклик не отправлялся.",
+    "17.12.2026: форма отклика извлечена со страницы gitmax.com (Tilda-форма, поля подгружаются скриптом): Name*, Email*, Phone, CV Link, Message, Upload resume, 2 checkbox. Ответы подготовлены (razbor-chat2).",
+    "17.12.2026: отклик отправлен Дмитрием через форму gitmax.com (razbor-chat2); резюме DSamovaroff-CTO-CV.pdf, CV Link + Message из карточки, оба чекбокса.",
+    "2026-12-19: всплыла снова в ленте hirify h81932 (id 631033)"
+  ],
+  "archived_at": "",
+  "reason": "",
+  "claimed_by": "razbor-chat2"
+}

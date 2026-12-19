@@ -1,0 +1,47 @@
+{
+  "title": "CTO",
+  "company": "Digital Factory",
+  "sources": [
+    "https://hirify.me/jobs/1352028-cto"
+  ],
+  "hirify_id": 1352028,
+  "added_at": "2026-12-08",
+  "status": "закрыто",
+  "stage_dates": {},
+  "contacts": [],
+  "vacancy": {
+    "salary": "equity-only",
+    "location": "не указана",
+    "format": "",
+    "employment": "fulltime",
+    "apply": {
+      "channel": "hirify",
+      "contact": "https://hirify.me/jobs/1352028-cto"
+    },
+    "requirements": "не указаны",
+    "full_text": "Text:\n\n/\n\nTL;DR\n\nChief Technology Officer (CTO, AI): Leading the development, evolution, and commercialization of complex technology products with an accent on software architecture, AI, cloud environments, and engineering leadership. Focus on connecting technology and product strategy to customer value, revenue generation, market differentiation, and enterprise value creation.\n\nLocation: **Remote**\n\n### Company\n\nhirify.global is building a global talent engine and scaling its technology and workforce strategy.\n\n### What you will do\n\n*   Lead product development from concept and development through production, continuous evolution, and commercialization.\n*   Lead engineering teams and senior technical professionals while developing senior technical leaders.\n*   Evaluate software architecture, code quality, technical debt, engineering tradeoffs, and technology decisions.\n*   Connect technology and product strategy to customer value, revenue generation, market differentiation, and enterprise value creation.\n*   Partner with executive leadership on workforce design and scaling strategy.\n\n### Requirements\n\n*   10+ years of progressive software engineering and technology experience, including extensive hands-on software development and progression into senior technology and executive leadership.\n*   Bachelor’s degree in Computer Science, Software Engineering, Computer Engineering, Information Technology, or a related technical discipline, or equivalent demonstrated technical expertise.\n*   Deep hands-on engineering expertise and experience as a CTO, VP Engineering, Head of Engineering, Chief Architect, or comparable senior technology leader.\n*   Deep technical expertise across modern software architecture, application development, APIs, databases, cloud environments, DevOps, CI/CD, and software development lifecycle practices.\n*   Strong knowledge of AI, machine learning, data-driven products, and emerging technologies, with the ability to evaluate their practical and commercial application.\n*   Demonstrated success in startup, scale-up, entrepreneurial, or resource-conscious environments.\n*   Exceptional executive leadership and communication skills, including the ability to influence across functions and translate complex technology decisions into clear business implications.\n\n### Nice to have\n\n*   Relevant technical certifications, including AWS Certified Solutions Architect or comparable cloud certifications.\n\n### Culture & Benefits\n\n*   Equity-based opportunity with no salary or hourly compensation at this time.\n*   Strategic role shaping company growth and talent strategy.\n*   Partnership with executive leadership on workforce design and scaling.\n*   Creative, inclusive culture focused on innovation, clarity, purpose, mutual respect, and equal employment opportunity."
+  },
+  "company_info": "Digital Factory. Из текста вакансии.",
+  "analysis": {
+    "score": 1,
+    "green_flags": [
+      "Роль относится к управленческому IT-треку; итоговый рейтинг отражает перечисленные красные флаги."
+    ],
+    "red_flags": [
+      "Оплата только equity без зарплаты - жесткий блокер"
+    ],
+    "pitfalls": "",
+    "salary_estimate": "",
+    "cover_letter": "",
+    "cover_letter_lang": "",
+    "form_answers": ""
+  },
+  "notes": [
+    "Equity-only - жесткий блокер",
+    "17.12.2026: разбор razbor-chat3 - в архив по правилу (equity-only).",
+    "2026-12-19: всплыла снова в ленте hirify h81932 (id 1352028)"
+  ],
+  "archived_at": "2026-12-17",
+  "reason": "отклонено при разборе: equity-only без зарплаты - жесткое вето",
+  "claimed_by": "razbor-chat3"
+}

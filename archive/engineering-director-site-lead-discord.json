@@ -1,0 +1,49 @@
+{
+  "title": "Engineering Director, Site Lead",
+  "company": "Discord",
+  "sources": [
+    "https://hirify.me/jobs/1087588-engineering-director-site-lead"
+  ],
+  "hirify_id": 1087588,
+  "added_at": "2026-12-08",
+  "status": "закрыто",
+  "stage_dates": {},
+  "contacts": [],
+  "vacancy": {
+    "salary": "не указана",
+    "location": "Лиссабон, Португалия",
+    "format": "onsite",
+    "employment": "fulltime",
+    "apply": {
+      "channel": "hirify",
+      "contact": "https://hirify.me/jobs/1087588-engineering-director-site-lead"
+    },
+    "requirements": "Лидерство площадки, крупная инженерная организация",
+    "full_text": "Text:\n\n/\n\nTL;DR\n\nEngineering Director & Site Lead (Distributed Systems/Gaming): Building and leading Discord’s Lisbon engineering hub, including hiring the founding engineering team, defining technical direction, and establishing site operations with an accent on backend systems, architecture, and engineering leadership. Focus on scaling a new engineering site from zero, making credible architecture decisions across Rust, Python, React, React Native, and C++, and coordinating technical delivery across time zones.\n\nLocation: **Lisbon, Portugal; candidates must reside in or be willing to relocate to the Lisbon area and attend the office 3-4 days a week.**\n\n### Company\n\nDiscord is a gaming-focused communication platform used by millions of daily active users, with an engineering headquarters in San Francisco and a new engineering hub in Lisbon.\n\n### What you will do\n\n*   Own the Lisbon engineering site end to end, including hiring plans, technical oversight, operational readiness, culture, onboarding, and local HR escalations.\n*   Build and lead the first cohort of engineers in partnership with central Recruiting.\n*   Set architecture and technical direction for Lisbon-based work across Discord’s core technology stack.\n*   Review design documents, participate in technical interview debriefs, and unblock architecture decisions.\n*   Partner with US engineering leadership to define team charters and coordinate work across time zones.\n*   Represent Discord in Lisbon’s technology ecosystem through universities, meetups, and Web Summit, while reporting site health, hiring progress, delivery, and risks to leadership.\n\n### Requirements\n\n*   Experience building or scaling an engineering site from zero.\n*   5+ years of software engineering experience with a strong backend and distributed systems background, plus 5+ years of management experience.\n*   Working fluency in part of the core stack: Rust, Python, React, React Native, or C++.\n*   Familiarity with European hiring norms and the ability to operate autonomously while local functions are being established.\n*   **Eligibility to work in Portugal.**\n*   **Fluency in English is required; Portuguese is strongly preferred.**\n\n### Nice to have\n\n*   2+ years of experience managing managers.\n*   Experience representing a company at conferences, universities, or in the local press.\n\n### Culture & Benefits\n\n*   Founding role in a new engineering hub with meaningful technical ownership.\n*   Opportunity to establish a distinct Lisbon site identity while maintaining close integration with Discord’s engineering organization.\n*   Discord is committed to inclusion and provides reasonable accommodations during the interview process."
+  },
+  "company_info": "Discord. Из текста вакансии.",
+  "analysis": {
+    "score": 3,
+    "green_flags": [
+      "Португалия - группа 1",
+      "Discord - сильный бренд"
+    ],
+    "red_flags": [
+      "Требуется право на работу в Португалии (спонсорства нет)",
+      "Португальский язык preferred"
+    ],
+    "pitfalls": "",
+    "salary_estimate": "",
+    "cover_letter": "",
+    "cover_letter_lang": "",
+    "form_answers": ""
+  },
+  "notes": [
+    "Нет визового спонсорства - блокер",
+    "17.12.2026: Дмитрий дал вердикт \"в архив\" - нет права на работу в Португалии и португальского; файл перенесен в archive/.",
+    "2026-12-19: всплыла снова в ленте hirify h81934 (id 1087588)"
+  ],
+  "archived_at": "17.12.2026",
+  "reason": "нет права на работу в Португалии, спонсорства нет; португальский не знаем",
+  "claimed_by": "razbor-chat1"
+}

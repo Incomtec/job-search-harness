@@ -1,0 +1,70 @@
+{
+  "title": "CTO (Technical Strategy & Implementation)",
+  "company": "Beresnev Games",
+  "sources": [
+    "https://hirify.me/jobs/162930-cto-technical-strategy-implementation",
+    "https://beresnev.games/en/careers/67"
+  ],
+  "hirify_id": 162930,
+  "added_at": "2026-12-08",
+  "status": "откликнулся",
+  "stage_dates": {
+    "откликнулся": "17.12.2026"
+  },
+  "contacts": [
+    {
+      "name": "Beresnev games",
+      "role": "Внешняя форма отклика",
+      "contact": "https://beresnev.games/en/careers/67"
+    },
+    {
+      "name": "Beresnev games",
+      "role": "LinkedIn компании",
+      "contact": "https://www.linkedin.com/company/beresnev-games/people/"
+    }
+  ],
+  "vacancy": {
+    "salary": "не указана",
+    "location": "Удаленка, потенциальная релокация в Прагу",
+    "format": "remote",
+    "employment": "fulltime",
+    "apply": {
+      "channel": "form",
+      "contact": "https://beresnev.games/en/careers/67"
+    },
+    "requirements": "5+ лет senior leadership, C#/Python, мобильная игровая разработка, техническая стратегия",
+    "full_text": "Text:\n\n/\n\nTL;DR\n\nCTO: Developing and implementing technical strategies, managing product architecture, and coordinating engineering teams with an accent on driving innovation and managing budgets efficiently. Focus on building cloud architectures, optimizing infrastructure, and delivering large-scale projects from scratch.\n\nLocation: Remote work opportunities with potential relocation to **Prague**.\n\n### Company\n\nWe are looking for a CTO to lead the technical development of our company.\n\n### What you will do\n\n*   Develop long-term technical strategies aligned with business goals and market trends.\n*   Manage and optimize the company’s technical budget, including infrastructure and hiring costs.\n*   Design and oversee architectural solutions for all products and internal infrastructure.\n*   Research new technologies and methods to improve product quality, implementing modern solutions in development processes.\n*   Organize and monitor server infrastructure, cloud services, and development tools.\n*   Develop and implement effective management processes for the development and testing of company products.\n\n### Requirements\n\n*   At least 5 years of experience in senior technical leadership roles.\n*   Deep understanding of architectural solutions, DevOps practices, and development processes.\n*   Proven track record of delivering large-scale projects, including developing and launching products from scratch.\n*   Expert-level knowledge in one or more programming ecosystems (preferably C# and Python).\n*   Experience in building cloud architectures, preferably in AWS (Cloud Architect certification is a plus).\n*   **English level: Upper-Intermediate (B2+) or higher.**\n\n### Nice to have\n\n*   Experience in game development is a plus.\n\n### Culture & Benefits\n\n*   A warm and friendly working environment.\n*   Paid vacation, sick leave, and sick days."
+  },
+  "company_info": "Beresnev Games - небольшая чешская студия мобильных игр. Из текста вакансии. LinkedIn компании: https://www.linkedin.com/company/beresnev-games/people/",
+  "analysis": {
+    "score": 5,
+    "green_flags": [
+      "Удаленка + потенциальная Прага (ЕС)",
+      "C#/Python - стек совпадает",
+      "Роль с полным техническим scope в маленькой команде"
+    ],
+    "red_flags": [
+      "Маленькая студия - масштаб и, вероятно, деньги ниже целевых",
+      "Зарплата не указана",
+      "Вакансия открыта с октября 2025 - год+ на рынке",
+      "Геймдев-домен не родной"
+    ],
+    "pitfalls": [
+      "Студия маленькая, финансовая устойчивость под вопросом; запрашивать вилку сразу"
+    ],
+    "salary_estimate": "Не указана; CTO маленькой игровой студии в ЕС реалистично EUR 6-9k/мес",
+    "cover_letter": "Hi,\n\nI am a hands-on CTO who has built products from zero to production several times: a real-time guide-booking marketplace, an AgriTech platform with ML in production as founding CTO, and a BIM SaaS platform that I took from an unstable early stage to enterprise customers - growing the team to 48 in-house and cutting release cycles by 40%. My stack covers C#, Python, Go and Node.js, with cloud architecture on AWS and Yandex.Cloud. I own technical budgets and strategy, and I enjoy building engineering culture in small, ambitious teams.\n\nLinkedIn: https://www.linkedin.com/in/dmitry-samovaroff/\nTelegram: @DSamovaroff",
+    "cover_letter_lang": "en",
+    "form_answers": "Full name: Dmitry Samovaroff\nEmail: d.samovaroff@gmail.com\nPhone: +7 915 484-67-46\nTelegram: @DSamovaroff\nLinkedIn: https://www.linkedin.com/in/dmitry-samovaroff/\nLocation: Moscow, Russia; open to relocation\nEnglish: B2-C1\nAvailability: almost immediately; no notice period\nResume: attach resume/DSamovaroff-CTO-CV.pdf\nПоля и вопросы формы:\nName *: No verified answer to this question is recorded in my profile.\nE-mail *: d.samovaroff@gmail.com\nLink toÂ your CV: Attach resume/DSamovaroff-CTO-CV.pdf\nÂ Upload Attach file with CV: Attach resume/DSamovaroff-CTO-CV.pdf\nMessage: Hi,\n\nI am a hands-on CTO who has built products from zero to production several times: a real-time guide-booking marketplace, an AgriTech platform with ML in production as founding CTO, and a BIM SaaS platform that I took from an unstable early stage to enterprise customers - growing the team to 48 in-house and cutting release cycles by 40%. My stack covers C#, Python, Go and Node.js, with cloud architecture on AWS and Yandex.Cloud. I own technical budgets and strategy, and I enjoy building engineering culture in small, ambitious teams.\n\nLinkedIn: https://www.linkedin.com/in/dmitry-samovaroff/\nTelegram: @DSamovaroff\nIÂ agree to: No verified answer to this question is recorded in my profile.\nСопроводительное письмо:\nHi,\n\nI am a hands-on CTO who has built products from zero to production several times: a real-time guide-booking marketplace, an AgriTech platform with ML in production as founding CTO, and a BIM SaaS platform that I took from an unstable early stage to enterprise customers - growing the team to 48 in-house and cutting release cycles by 40%. My stack covers C#, Python, Go and Node.js, with cloud architecture on AWS and Yandex.Cloud. I own technical budgets and strategy, and I enjoy building engineering culture in small, ambitious teams.\n\nLinkedIn: https://www.linkedin.com/in/dmitry-samovaroff/\nTelegram: @DSamovaroff"
+  },
+  "notes": [
+    "Вакансия с октября 2025 - проверить актуальность",
+    "14.12.2026: канал отклика и доступные контакты раскрыты через Hirify; автоматический отклик не отправлялся.",
+    "14.12.2026: внешняя форма проверена, подготовлены ответы на доступные поля; автоматический отклик не отправлялся.",
+    "17.12.2026: Дмитрий дал вердикт \"откликнулся\" (форма beresnev.games); файл перенесен в tracker/.",
+    "2026-12-19: всплыла снова в ленте hirify h81932 (id 162930)"
+  ],
+  "archived_at": "",
+  "reason": "",
+  "claimed_by": "razbor-chat1"
+}

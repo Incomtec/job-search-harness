@@ -1,0 +1,110 @@
+{
+  "note": "Единственный реестр источников. Перед каждой загрузкой читать этот файл. Команда «загружай вакансии» = загрузка из ВСЕХ источников с active=true; пропуск активного источника = БРАК ПРОГОНА. hh собирается одной командой: bash sources/hh/run_hh.sh (три поиска, точка отсчета автоматически).",
+  "sources": [
+    {
+      "name": "hirify",
+      "active": true,
+      "type": "mcp",
+      "tools": "mcp__plugin-hirify_hirify__hirify_*",
+      "profile_id": 1,
+      "profile": "Dmitry Samovaroff (completed, open)",
+      "searches": [
+        {
+          "feed_id": 81932,
+          "name": "CTO - Удаленка (весь мир)",
+          "query": "CTO / CIO / CPO / CPTO / VP of Engineering / Head of Engineering / Director of Engineering / Head of Product / Head of AI / Chief Architect / Технический директор",
+          "geo": "my_location=russia ИЛИ worldwide_remote=true",
+          "excluded_work_format": ["hybrid", "onsite"]
+        },
+        {
+          "feed_id": 81934,
+          "name": "CTO - Релокация (любая страна)",
+          "query": "CTO / CIO / CPO / CPTO / VP of Engineering / Head of Engineering / Director of Engineering / Head of Product / Head of AI / Chief Architect",
+          "any_relocation": true
+        },
+        {
+          "feed_id": 81933,
+          "name": "CTO - Москва (офис + гибрид)",
+          "query": "CTO, IT-директор, Технический директор, Директор по разработке, Руководитель разработки, Директор по цифровизации, CPO, CPTO и др.",
+          "city": "moscow",
+          "excluded_work_format": ["remote"]
+        }
+      ],
+      "common_exclusions": {
+        "grade": ["trainee", "junior", "middle", "senior"],
+        "specializations": ["engineering", "cybersecurity", "finance", "sales"],
+        "language": "вакансии на ua/uk (кроме выборки Москва)",
+        "note": "Офис/гибрид за пределами Москвы без релокации сознательно не собираем."
+      },
+      "control_feed": {
+        "feed_id": 98832,
+        "active": false,
+        "name": "Контроль - IT management (все)",
+        "reglament": "Раз в неделю: отобрать релевантные профилю, проверить покрытие тремя рабочими выборками; непокрытая релевантная -> выяснить, какой фильтр отрезал, доложить Дмитрию."
+      },
+      "limits": { "vacancy_opens_per_day": 1000, "contacts": 100, "applies": 100, "requests": 5000 },
+      "notes": [
+        "apply только после явного подтверждения Дмитрия на каждую вакансию",
+        "reveal_contact - дефицитный ресурс, использовать экономно",
+        "Никаких ограничений по зарплате и валюте (решение 2026-12-08)",
+        "Старая выборка (созданная через Claude) выключена самим hirify"
+      ]
+    },
+    {
+      "name": "hh",
+      "active": true,
+      "type": "mcp",
+      "tools": "mcp__plugin-hh_hh__hh_search, mcp__plugin-hh_hh__hh_fetch, mcp__plugin-hh_hh__hh_state",
+      "note": "Локальный MCP-плагин hh (персональный маркет). Никаких shell-команд - сбор только через MCP-инструменты.",
+      "why_not_api": "С 15.12.2025 hh закрыл applicant-API и анонимный поиск для новых приложений; регистрацию приложения не делаем (решение 2026-12-08).",
+      "searches": [
+        {
+          "name": "Релокация",
+          "cmd": "search --role 26 --role 36 --role 125 --role 104 --area 236 --area 146 --area 1001 --area 28 --area 27 --area 65 --area 208",
+          "comment": "CEO/CIO/CTO/Рук. группы разработки; Кипр/Сербия/Другие регионы/Грузия/Германия/Нидерланды/ОАЭ; без зарплатного фильтра"
+        },
+        {
+          "name": "Москва",
+          "cmd": "search --role 26 --role 36 --role 125 --role 104 --area 1 --salary 500000",
+          "comment": "только Москва, з/п от 500 тыс (отсекает мусорных CTO ~250 тыс)"
+        },
+        {
+          "name": "РФ удаленка",
+          "cmd": "search --role 26 --role 36 --role 125 --role 104 --area 113 --schedule remote --salary 500000",
+          "comment": "удаленка по РФ, з/п от 500 тыс; salary-фильтр hh отсекает только вакансии с явно указанной зарплатой ниже порога"
+        }
+      ],
+      "incremental": "date_from берется из состояния MCP-сервера (hh_state) автоматически; commit_state=true только на ПОСЛЕДНЕМ из трех поисков прогона; упал посередине = дата не сдвинулась, ничего не потеряно. Ручной режим: period=30. Если состояния нет (hh_state вернул last_run=null) - сбор идет с period=30.",
+      "roles_map": { "26": "CEO", "36": "CIO", "125": "CTO", "104": "Руководитель группы разработки", "industry_7": "IT", "area_1": "Москва", "area_113": "Россия" },
+      "commands": {
+        "search": "список: id, url, title, company, salary, area, published_at (50/страница, --pages N)",
+        "fetch": "полная вакансия: поля + description чистым текстом"
+      },
+      "notes": [
+        "вежливый режим: браузерные заголовки, пауза HH_DELAY=1.5с; при капче честно падает - чиним сами",
+        "отклики вручную по ссылке из трекера; статусы Дмитрий сообщает устно"
+      ]
+    },
+    {
+      "name": "openings-mcp",
+      "active": false,
+      "suspended": "2026-12-14: протестирован, работает, не включаем в сбор",
+      "type": "local_mcp",
+      "binary": "/opt/homebrew/bin/openings-mcp",
+      "github": "amikai/openings-mcp",
+      "mode": "по требованию: поднять на 127.0.0.1:8080 в начале прогона, pkill после; постоянно не крутится (мак перегружен)",
+      "capabilities": [
+        "linkedin_search_jobs (гостевой поиск; лимит 1-2 запроса на прогон, пауза >=60с, при 429 пропускаем до следующего прогона)",
+        "linkedin_get_job_detail",
+        "indeed_search_jobs (hours_old исключает прочие фильтры; отдает вилку)",
+        "indeed_get_job_detail",
+        "search_jobs_by_company и др. - карьерные сайты 41k+ компаний на ATS"
+      ],
+      "notes": [
+        "трафик с домашнего IP через Happ",
+        "дедуп по стандартным правилам проекта",
+        "отклики вручную"
+      ]
+    }
+  ]
+}

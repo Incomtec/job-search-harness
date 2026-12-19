@@ -1,0 +1,67 @@
+{
+  "title": "VP of Engineering (AI)",
+  "company": "Counterpart",
+  "sources": [
+    "https://hirify.me/jobs/948548"
+  ],
+  "hirify_id": 948548,
+  "added_at": "2026-12-14",
+  "status": "откликнулся",
+  "stage_dates": {
+    "откликнулся": "2026-12-16"
+  },
+  "contacts": [
+    {
+      "name": "Counterpart",
+      "role": "Внешняя форма отклика",
+      "contact": "https://job-boards.greenhouse.io/counterpart/jobs/4364580005"
+    },
+    {
+      "name": "Counterpart",
+      "role": "LinkedIn компании",
+      "contact": "https://www.linkedin.com/company/yourcounterpart"
+    }
+  ],
+  "vacancy": {
+    "salary": "",
+    "location": "Remote and work from anywhere; the company is fully distributed with no office and meets in person a couple of times per year.",
+    "format": "remote",
+    "employment": "fulltime",
+    "apply": {
+      "channel": "form",
+      "contact": "https://job-boards.greenhouse.io/counterpart/jobs/4364580005"
+    },
+    "requirements": "* 12+ years of engineering leadership experience, including leading organizations through multiple company-stage transitions. * Experience operating at a scale involving boards, investors, and executive leadership. * Strong perspective on AI-native engineering and how AI changes engineering roles, organizations, and software delivery economics. * Deep technical fluency in system architecture, AI and data infrastructure, and deployment pipelines. * Customer empathy and product sense, with the ability to connect business and technology decisions. * Experience leading fully distributed teams with high trust and accountability.",
+    "full_text": "Text:\n\n/\n\nTL;DR\n\nVP of Engineering (AI): Leading a distributed engineering organization building AI-native infrastructure, context systems, and agent-enabled development capabilities with an accent on technical vision, engineering operations, and talent strategy. Focus on scaling engineering with AI, allocating people and agents across initiatives, and ensuring reliability, observability, security, and regulatory compliance.\n\nLocation: **Remote and work from anywhere**; the company is fully distributed with no office and meets in person a couple of times per year.\n\n### Company\n\nhirify.global is an AI-native insurance company providing management and professional liability underwriting and claims services for small businesses.\n\n### What you will do\n\n*   Lead the flat-by-design engineering organization and evolve its operating model for an AI-native environment.\n*   Set the technical vision and partner with the CEO, engineering leaders, and technical product managers on software development strategy.\n*   Allocate engineering staff and agents across initiatives while maintaining engineering standards, delivery quality, and technical coherence.\n*   Own developer experience, AI and data platforms, and system infrastructure.\n*   Lead hiring, performance management, compensation, and talent development across Engineering.\n*   Ensure reliability, observability, security, and compliance with SOC 2, HIPAA, and NYC cybersecurity regulations.\n\n### Requirements\n\n*   12+ years of engineering leadership experience, including leading organizations through multiple company-stage transitions.\n*   Experience operating at a scale involving boards, investors, and executive leadership.\n*   Strong perspective on AI-native engineering and how AI changes engineering roles, organizations, and software delivery economics.\n*   Deep technical fluency in system architecture, AI and data infrastructure, and deployment pipelines.\n*   Customer empathy and product sense, with the ability to connect business and technology decisions.\n*   Experience leading fully distributed teams with high trust and accountability.\n\n### Nice to have\n\n*   Experience in regulated industries such as insurance, fintech, healthcare, or similar.\n*   Knowledge of SOC 2, HIPAA, and state cybersecurity regulations as part of system design.\n\n### Culture & Benefits\n\n*   Fully remote, distributed workplace with work-from-anywhere flexibility.\n*   Unlimited vacation and the opportunity to take birthdays off.\n*   Stock options, health, dental, and vision coverage, and a 401(k) retirement plan.\n*   Parental leave, home office allowance, wellness stipend, and book stipend.\n*   Professional development reimbursement and charitable contribution matching.\n*   Inclusive workplace focused on respect, support, and connection."
+  },
+  "company_info": "При раскрытии контакта Hirify указана компания Counterpart. Название работодателя не раскрыто в доступном описании. По тексту вакансии: VP of Engineering (AI): Leading a distributed engineering organization building AI-native infrastructure, context systems, and agent-enabled development capabilities with an accent on technical vision, engineering operations, and talent strategy. Focus on scaling engineering with AI, allocating people and agents across initiatives, and ensuring reliability, observability, security, and regulatory compliance. LinkedIn компании: https://www.linkedin.com/company/yourcounterpart",
+  "analysis": {
+    "score": 8,
+    "green_flags": [
+      "Целевой управленческий уровень и прямое пересечение с технологическим или продуктовым лидерством.",
+      "В профиле есть production AI, построение команд, масштабные платформы и измеримые результаты трансформации."
+    ],
+    "red_flags": [
+      "Ожидается опыт нескольких стадий роста и работы с board/investors."
+    ],
+    "pitfalls": [
+      "Перед откликом или первым звонком проверить географию оформления, компенсацию и фактический масштаб полномочий."
+    ],
+    "salary_estimate": "No salary is stated. Indicative estimate for this seniority: $120,000-$220,000 gross per year, adjusted for region and company stage. This is a market estimate, not an employer range.",
+    "cover_letter": "Hi,\n\nAt IYNO I owned the architecture and delivery of a production AI platform: LLM, RAG, agents, enterprise integrations, evaluation and observability. I also wrote latency-critical Go services and built the Kubernetes operating model.\n\nI introduced an AI-native SDLC with specifications, coding agents, independent test generation and AI review in CI/CD. It cut delivery cycles by 40% and infrastructure costs by 15%. I led up to 48 in-house engineers and 150 people including external staff.\n\nLinkedIn: https://www.linkedin.com/in/dmitry-samovaroff/\nTelegram: @DSamovaroff",
+    "cover_letter_lang": "en",
+    "form_answers": "Full name: Dmitry Samovaroff\nEmail: d.samovaroff@gmail.com\nPhone: +7 915 484-67-46\nTelegram: @DSamovaroff\nLinkedIn: https://www.linkedin.com/in/dmitry-samovaroff/\nLocation: Moscow, Russia; open to relocation\nEnglish: B2-C1\nAvailability: almost immediately; no notice period\nResume: attach resume/DSamovaroff-CTO-CV.pdf\nПоля и вопросы формы:\nFirst Name: Dmitry\nLast Name: Samovaroff\nEmail: d.samovaroff@gmail.com\nPhone: +7 915 484-67-46\nResume/CV: Attach resume/DSamovaroff-CTO-CV.pdf\nCover Letter: Hi,\n\nAt IYNO I owned the architecture and delivery of a production AI platform: LLM, RAG, agents, enterprise integrations, evaluation and observability. I also wrote latency-critical Go services and built the Kubernetes operating model.\n\nI introduced an AI-native SDLC with specifications, coding agents, independent test generation and AI review in CI/CD. It cut delivery cycles by 40% and infrastructure costs by 15%. I led up to 48 in-house engineers and 150 people including external staff.\n\nLinkedIn: https://www.linkedin.com/in/dmitry-samovaroff/\nTelegram: @DSamovaroff\nLinkedIn Profile: https://www.linkedin.com/in/dmitry-samovaroff/\nFive-minute Loom: A Loom recording of up to five minutes is required. Talk track: At Counterpart I would focus on scaling an AI-native engineering organization without losing reliability and talent density. At IYNO I rebuilt a high-load platform and its engineering organization: throughput increased 2000x and reliability tripled. I introduced production LLM/RAG and agents, plus an AI-native SDLC with specifications, coding agents, independent test generation and AI review in CI/CD. Release cycles fell by 40% and infrastructure costs by 15%. I led up to 48 in-house engineers and 150 people including external staff. I am proud of combining hands-on architecture, leadership development and measurable operating results. The Loom URL must be added after recording; no recording has been created automatically.\nWhat are your salary expectations?: Around USD 300,000 per year, depends on responsibility level and total compensation.\nСопроводительное письмо:\nHi,\n\nAt IYNO I owned the architecture and delivery of a production AI platform: LLM, RAG, agents, enterprise integrations, evaluation and observability. I also wrote latency-critical Go services and built the Kubernetes operating model.\n\nI introduced an AI-native SDLC with specifications, coding agents, independent test generation and AI review in CI/CD. It cut delivery cycles by 40% and infrastructure costs by 15%. I led up to 48 in-house engineers and 150 people including external staff.\n\nLinkedIn: https://www.linkedin.com/in/dmitry-samovaroff/\nTelegram: @DSamovaroff"
+  },
+  "notes": [
+    "14.12.2026: собрано из Hirify feeds [81932]; полный текст сохранен.",
+    "14.12.2026: выполнен анализ; автоматический отклик не отправлялся.",
+    "14.12.2026: канал отклика и доступные контакты раскрыты через Hirify; автоматический отклик не отправлялся.",
+    "14.12.2026: внешняя форма проверена, подготовлены ответы на доступные поля; автоматический отклик не отправлялся.",
+    "16.12.2026: ответ про зарплату в анкете заменен на короткий размытый по правилу (around X, depends on responsibility level).",
+    "16.12.2026: отклик через форму Greenhouse (письмо из analysis.cover_letter, резюме DSamovaroff-CTO-CV.pdf, Loom записан Дмитрием самостоятельно).",
+    "2026-12-19: всплыла снова в ленте hirify h81932 (id 948548)"
+  ],
+  "archived_at": "",
+  "reason": "",
+  "claimed_by": "razbor-chat3"
+}

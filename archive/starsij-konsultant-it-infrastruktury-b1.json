@@ -1,0 +1,41 @@
+{
+  "title": "Старший консультант по ИТ инфраструктуре, Отдел управления ИТ и технологическими рисками",
+  "company": "Б1 (B1)",
+  "sources": [
+    "https://hh.ru/vacancy/136162614"
+  ],
+  "added_at": "2026-12-19",
+  "status": "закрыто",
+  "claimed_by": "",
+  "stage_dates": {},
+  "contacts": [],
+  "vacancy": {
+    "salary": "",
+    "location": "Москва",
+    "format": "",
+    "employment": "",
+    "apply": {
+      "channel": "",
+      "contact": ""
+    },
+    "requirements": "",
+    "full_text": ""
+  },
+  "company_info": "",
+  "hirify_id": null,
+  "analysis": {
+    "score": "",
+    "green_flags": [],
+    "red_flags": [],
+    "pitfalls": [],
+    "salary_estimate": "",
+    "cover_letter": "",
+    "cover_letter_lang": "",
+    "form_answers": ""
+  },
+  "notes": [
+    "2026-12-19: скрининг прогона - мимо. IC-консалтинг, не управленческая роль"
+  ],
+  "archived_at": "2026-12-19",
+  "reason": "скрининг: IC-консалтинг, не управленческая роль"
+}

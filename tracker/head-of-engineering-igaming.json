@@ -1,0 +1,66 @@
+{
+  "title": "Head of Engineering (iGaming)",
+  "company": "SoftSwiss",
+  "sources": [
+    "https://hirify.me/jobs/218958"
+  ],
+  "hirify_id": 218958,
+  "added_at": "2026-12-14",
+  "status": "откликнулся",
+  "stage_dates": {
+    "откликнулся": "2026-12-16"
+  },
+  "contacts": [
+    {
+      "name": "SoftSwiss",
+      "role": "Внешняя форма отклика",
+      "contact": "https://careers.softswiss.com/vacancies/head-of-engineering"
+    },
+    {
+      "name": "SoftSwiss",
+      "role": "LinkedIn компании",
+      "contact": "https://www.linkedin.com/company/softswiss/people/"
+    }
+  ],
+  "vacancy": {
+    "salary": "",
+    "location": "Worldwide",
+    "format": "",
+    "employment": "fulltime",
+    "apply": {
+      "channel": "form",
+      "contact": "https://careers.softswiss.com/vacancies/head-of-engineering"
+    },
+    "requirements": "* 10+ years of software engineering experience, including 5+ years in senior leadership at Head, Director, or VP level. * Proven success scaling engineering teams from approximately 30 to 100+ engineers and restoring structure and transparency in complex organizations. * Deep expertise in building and operating high-load distributed systems with strict SLA requirements. * Strong technical background in cloud-native architectures, including microservices, Kubernetes, and event-driven systems. * Experience with open-source technology stacks similar to Go, PostgreSQL, Redis, Kafka, and Elasticsearch. * Excellent stakeholder management and communication skills, plus experience with geographically distributed teams. * Background in betting, gaming, or other high-traffic, high-availability environments. * **Native Russian and fluent English, written and spoken, are required.**",
+    "full_text": "Text:\n\n/\n\nTL;DR\n\nHead of Engineering (iGaming): Scaling the engineering organization and technical infrastructure for high-load distributed systems with an accent on organizational structure, cloud-native architecture, and system reliability. Focus on growing teams from approximately 30 to 100+ engineers, developing middle management, and maintaining performance, availability, and strict SLA standards.\n\nLocation: Worldwide\n\n### Company\n\nhirify.global operates in betting, gaming, iGaming, and other high-traffic, high-availability environments.\n\n### What you will do\n\n*   Translate company goals into an engineering strategy aligned with product and business priorities.\n*   Assess and reorganize the engineering setup, establishing scalable processes, clear accountability, and transparent metrics.\n*   Scale the engineering organization from approximately 30 to 100+ engineers while maintaining quality, ownership, and delivery discipline.\n*   Develop leads, architects, and delivery owners; strengthen collaboration across engineering, product, and delivery teams.\n*   Oversee architecture evolution, cloud infrastructure scalability, technical decisions, system availability, performance, and disaster recovery.\n*   Represent engineering to executives and key partners while building a culture of transparency, accountability, continuous improvement, and knowledge sharing.\n\n### Requirements\n\n*   10+ years of software engineering experience, including 5+ years in senior leadership at Head, Director, or VP level.\n*   Proven success scaling engineering teams from approximately 30 to 100+ engineers and restoring structure and transparency in complex organizations.\n*   Deep expertise in building and operating high-load distributed systems with strict SLA requirements.\n*   Strong technical background in cloud-native architectures, including microservices, Kubernetes, and event-driven systems.\n*   Experience with open-source technology stacks similar to Go, PostgreSQL, Redis, Kafka, and Elasticsearch.\n*   Excellent stakeholder management and communication skills, plus experience with geographically distributed teams.\n*   Background in betting, gaming, or other high-traffic, high-availability environments.\n*   **Native Russian and fluent English, written and spoken, are required.**\n\n### Nice to have\n\n*   Experience with sports betting, iGaming, or fintech platforms.\n*   Hands-on experience with Golang and the Kubernetes ecosystem.\n*   Experience with React or React Native for web and mobile platforms.\n*   Experience with compliance or regulated environments.\n*   Open-source contributions or active participation in engineering communities.\n\n### Culture & Benefits\n\n*   Private health insurance, sports benefits, and a comprehensive mental health program.\n*   Free online English lessons and local language courses.\n*   Paid time off and maternity leave support.\n*   Referral program rewards.\n*   Upskilling, internal workshops, professional conferences, and corporate events.\n\n### Hiring process\n\n*   Recruitment communication is conducted only through official hirify.global channels.\n*   Applicants are never asked to make payments, purchase equipment, share financial details, or transfer money.\n*   Suspicious messages using the hirify.global name should be verified via job@hirify.global.com."
+  },
+  "company_info": "При раскрытии контакта Hirify указана компания SoftSwiss. Название работодателя не раскрыто в доступном описании. По тексту вакансии: Head of Engineering (iGaming): Scaling the engineering organization and technical infrastructure for high-load distributed systems with an accent on organizational structure, cloud-native architecture, and system reliability. Focus on growing teams from approximately 30 to 100+ engineers, developing middle management, and maintaining performance, availability, and strict SLA standards. LinkedIn компании: https://www.linkedin.com/company/softswiss/people/",
+  "analysis": {
+    "score": 7,
+    "green_flags": [
+      "Целевой управленческий уровень и прямое пересечение с технологическим или продуктовым лидерством.",
+      "В профиле есть production AI, построение команд, масштабные платформы и измеримые результаты трансформации."
+    ],
+    "red_flags": [
+      "Опыт betting/iGaming не подтвержден; обязателен fluent English."
+    ],
+    "pitfalls": [
+      "Перед откликом или первым звонком проверить географию оформления, компенсацию и фактический масштаб полномочий."
+    ],
+    "salary_estimate": "No salary is stated. Indicative estimate for this seniority: $120,000-$220,000 gross per year, adjusted for region and company stage. This is a market estimate, not an employer range.",
+    "cover_letter": "Hi,\n\nAt IYNO I rebuilt a high-load platform and its engineering organization: throughput increased 2000x and reliability tripled. I designed the streaming core and personally wrote latency-critical Go services.\n\nI led up to 48 in-house engineers and 150 people including external staff, developing managers, architecture, code review, CI/CD and operations. Our AI-native SDLC reduced release cycles by 40%. I also migrated AWS to Yandex.Cloud with no downtime.\n\nLinkedIn: https://www.linkedin.com/in/dmitry-samovaroff/\nTelegram: @DSamovaroff",
+    "cover_letter_lang": "en",
+    "form_answers": "Full name: Dmitry Samovaroff\nEmail: d.samovaroff@gmail.com\nPhone: +7 915 484-67-46\nTelegram: @DSamovaroff\nLinkedIn: https://www.linkedin.com/in/dmitry-samovaroff/\nLocation: Moscow, Russia; open to relocation\nEnglish: B2-C1\nAvailability: almost immediately; no notice period\nResume: attach resume/DSamovaroff-CTO-CV.pdf\nПоля и вопросы формы:\nYour Email *: d.samovaroff@gmail.com\nYour Name *: Dmitry\nYour Last Name *: Samovaroff\nResume/CV *: Attach resume/DSamovaroff-CTO-CV.pdf\nLink to profile, such as LinkedIn: https://www.linkedin.com/in/dmitry-samovaroff/\nCopy & paste your cover letter, CV link or message: Attach resume/DSamovaroff-CTO-CV.pdf\nBy filling out this form, you agree that your data will be processed by SOFTSWISS for recruitment purposes. You can withdraw your consent to the processing at any time. For more information, please read our Privacy Policy *: I consent to personal-data processing for this application.\nСопроводительное письмо:\nHi,\n\nAt IYNO I rebuilt a high-load platform and its engineering organization: throughput increased 2000x and reliability tripled. I designed the streaming core and personally wrote latency-critical Go services.\n\nI led up to 48 in-house engineers and 150 people including external staff, developing managers, architecture, code review, CI/CD and operations. Our AI-native SDLC reduced release cycles by 40%. I also migrated AWS to Yandex.Cloud with no downtime.\n\nLinkedIn: https://www.linkedin.com/in/dmitry-samovaroff/\nTelegram: @DSamovaroff"
+  },
+  "notes": [
+    "14.12.2026: собрано из Hirify feeds [81932]; полный текст сохранен.",
+    "14.12.2026: выполнен анализ; автоматический отклик не отправлялся.",
+    "14.12.2026: канал отклика и доступные контакты раскрыты через Hirify; автоматический отклик не отправлялся.",
+    "14.12.2026: внешняя форма проверена, подготовлены ответы на доступные поля; автоматический отклик не отправлялся.",
+    "2026-12-16: отклик отправлен Дмитрием через форму careers.softswiss.com (razbor-chat2); резюме DSamovaroff-CTO-CV.pdf, письмо из карточки.",
+    "2026-12-19: всплыла снова в ленте hirify h81932 (id 218958)"
+  ],
+  "archived_at": "",
+  "reason": "",
+  "claimed_by": "razbor-chat2"
+}

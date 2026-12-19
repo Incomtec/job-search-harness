@@ -1,0 +1,46 @@
+{
+  "title": "Director, Software Engineering - Resale, Upgrades & Marketplace",
+  "company": "AXS",
+  "sources": [
+    "https://hirify.me/jobs/1620600-director-software-engineering-marketplace"
+  ],
+  "added_at": "2026-12-19",
+  "status": "закрыто",
+  "claimed_by": "",
+  "stage_dates": {},
+  "contacts": [],
+  "vacancy": {
+    "salary": "$225,000-$260,000 в год + бонус",
+    "location": "Лос-Анджелес / AXS Remote (hybrid, очное собеседование)",
+    "format": "hybrid",
+    "employment": "fulltime",
+    "apply": {
+      "channel": "hirify",
+      "contact": "https://hirify.me/jobs/1620600-director-software-engineering-marketplace"
+    },
+    "requirements": "12+ лет hands-on платформенной разработки, 7+ лет лидерства с продолжением писать продакшн-код; .NET/C#, Java, React, Node; платежи/инвентарь/заказы; 50%+ времени - кодинг",
+    "full_text": "AXS - тикетинговая и live-entertainment платформа. Director SW Engineering: инжиниринг resale/upgrades/Marketplace (инвентарь, ценообразование, заказы, платежи), минимум 50% времени - продакшн-код и дизайны, roadmap с Product, интеграции ресейла с real-time inventory, найм и развитие инженеров. Требования: 12+ лет hands-on, 7+ лет лидерства с кодингом, платежи/инвентарь/order management, .NET/C#/Java/React/Node, CI/CD. Важно: визу не спонсируют (US work authorization required), очное собеседование обязательно, роль строго hands-on (50%+ кодинга).",
+    "published_at": "2026-12-15T20:56:15"
+  },
+  "company_info": "",
+  "hirify_id": 1620600,
+  "analysis": {
+    "score": 0,
+    "green_flags": [],
+    "red_flags": [
+      "Требование US work authorization без спонсорства визы (rating 0)",
+      "Территориальная привязка к США (LA, очное собеседование) (rating 0)",
+      "Роль строго hands-on: 50%+ времени продакшн-кодинг - не профиль c-level"
+    ],
+    "pitfalls": [],
+    "salary_estimate": "",
+    "cover_letter": "",
+    "cover_letter_lang": "",
+    "form_answers": ""
+  },
+  "notes": [
+    "19.12.2026: прогон hirify. Анализ: rating 0 -> archive."
+  ],
+  "archived_at": "2026-12-19",
+  "reason": "rating 0: требование местного права на работу в США без спонсорства + жесткая территориальная привязка к США"
+}

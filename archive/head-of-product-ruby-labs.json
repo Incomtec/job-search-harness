@@ -1,0 +1,46 @@
+{
+  "title": "Head of Product",
+  "company": "Ruby Labs",
+  "sources": [
+    "https://hirify.me/jobs/1470745-head-of-product"
+  ],
+  "hirify_id": 1470745,
+  "added_at": "2026-12-08",
+  "status": "закрыто",
+  "stage_dates": {},
+  "contacts": [],
+  "vacancy": {
+    "salary": "не указана",
+    "location": "не указана",
+    "format": "",
+    "employment": "fulltime",
+    "apply": {
+      "channel": "hirify",
+      "contact": "https://hirify.me/jobs/1470745-head-of-product"
+    },
+    "requirements": "5+ лет D2C подписок обязательно",
+    "full_text": "Text:\n\n/\n\nTL;DR\n\nHead of Product (AI/subscription products): Building and operating a high-volume consumer utility product with an accent on product quality, subscription monetization, retention, and AI-first product development. Focus on designing reliable funnels, running pricing and paywall experiments, analyzing cohorts, and building prototypes and product improvements with Claude Code.\n\nLocation: Remote within the European Union and listed countries, with applicants from any country considered if located within approximately ±4 hours of CET.\n\n### Company\n\nhirify.global creates and operates consumer products across health, education, entertainment, and utility niches.\n\n### What you will do\n\n*   Own production quality, delivery standards, release readiness, regression coverage, and the definition of done for revenue-critical journeys.\n*   Use Claude and Claude Code daily to research, analyze data, prototype flows, write specifications, reproduce bugs, and sometimes ship fixes.\n*   Own the product roadmap based on user research, funnel data, competitor analysis, and collaboration with the Managing Director, CRO, and marketing.\n*   Lead monetization and retention, including D7/D30 ARPU, trial-to-paid conversion, pricing, packaging, paywall experiments, cohort analysis, onboarding, and engagement loops.\n*   Hire, lead, coach, and develop product, QA, and design staff while setting AI-first working standards.\n*   Define product metrics and tracking plans, run discovery with users, and use analytics and experimentation to guide decisions.\n\n### Requirements\n\n*   5+ years in product for D2C subscription products, including 2+ years as a senior or lead product manager and ideally single accountability for one product.\n*   Demonstrated experience taking a buggy or unstable product to reliable operation, including release processes, QA setup, and measurable metrics improvements.\n*   Hands-on builder experience with Claude Code or a similar tool; provide a prototype, internal tool, or shipped feature and explain how AI output was directed and checked.\n*   Daily use of Claude or an equivalent for research, analysis, specifications, and prototyping.\n*   Technical fluency in precise requirements, architecture and trade-off discussions, code review, and bug reproduction.\n*   Measurable ARPU and retention growth through end-to-end pricing, paywall, or packaging experiments.\n*   Deep understanding of consumer funnels including onboarding, paywalls, checkout, and cancellation, with disciplined testing of each step.\n*   Hands-on experience with Mixpanel or similar tools, SQL or BI tools, A/B testing, feature flags, and staged rollouts.\n*   Experience with user discovery, competitor benchmarking, and hiring and leading product, QA, or design teams.\n*   Comfort with radical ownership, quality-focused decision-making, structured analysis, direct communication, and working hands-on without a large support team.\n\n### Nice to have\n\n*   Experience with utility or productivity consumer products or high-traffic SEO-driven products.\n*   Exposure to Meta Ads, Google Ads, and the effect of traffic quality on trial conversion and retention.\n*   Experience with payments, billing, trials, cancellation flows, refunds, and chargeback reduction.\n*   Hands-on experience with Playwright, Cypress, session replay, or error-monitoring tools.\n*   Experience with Claude Design or similar AI design tools.\n\n### Culture & Benefits\n\n*   Remote work with collaboration within approximately ±4 hours of CET.\n*   Unlimited paid time off and paid national holidays.\n*   Company-provided MacBook where needed.\n*   Flexible independent contractor agreement supporting autonomy and work from the contractor’s location.\n*   Fast-moving, high-accountability environment focused on ambition, measurable impact, and continuous growth.\n\n### Hiring process\n\n*   Applications are typically reviewed within 3-5 days, though review may take longer depending on application volume.\n*   Potentially suitable candidates complete a 40-minute recruiter screening, a 90-minute technical interview, and a 60-minute final interview."
+  },
+  "company_info": "Ruby Labs - D2C подписочные продукты. Из текста вакансии.",
+  "analysis": {
+    "score": 3,
+    "green_flags": [
+      "Роль относится к управленческому IT-треку; итоговый рейтинг отражает перечисленные красные флаги."
+    ],
+    "red_flags": [
+      "Обязателен 5+ лет опыт D2C-подписок - отсутствует"
+    ],
+    "pitfalls": "",
+    "salary_estimate": "",
+    "cover_letter": "",
+    "cover_letter_lang": "",
+    "form_answers": ""
+  },
+  "notes": [
+    "Обязательный D2C-подписочный опыт отсутствует",
+    "2026-12-16: архивировано по правилу razbor-chat2: чистые продуктовые роли пропускаем",
+    "2026-12-19: всплыла снова в ленте hirify h81932 (id 1470745)"
+  ],
+  "archived_at": "2026-12-16",
+  "reason": "не соответствует позиционированию - чистая продуктовая роль без технологической составляющей (CPTO-скопа); правило Дмитрия 16.12.2026"
+}

@@ -1,0 +1,69 @@
+{
+  "title": "VP of Engineering",
+  "company": "Improvado",
+  "hirify_id": 1601092,
+  "sources": [
+    "https://hirify.me/jobs/1601092-vp-engineering-ai",
+    "https://improvado.applytojob.com/apply/ApIyUh778Z/VP-Of-Engineering"
+  ],
+  "added_at": "2026-12-14",
+  "status": "откликнулся",
+  "stage_dates": {
+    "откликнулся": "2026-12-14"
+  },
+  "contacts": [
+    {
+      "name": "Improvado",
+      "role": "Форма найма",
+      "contact": "https://improvado.applytojob.com/apply/ApIyUh778Z/VP-Of-Engineering"
+    },
+    {
+      "name": "Improvado",
+      "role": "LinkedIn компании",
+      "contact": "https://www.linkedin.com/company/improvado/people/"
+    }
+  ],
+  "vacancy": {
+    "salary": "",
+    "location": "Worldwide remote, пересечение с PST; опциональная релокация в Латинскую Америку после испытательного срока",
+    "format": "remote",
+    "employment": "fulltime",
+    "apply": {
+      "channel": "form",
+      "contact": "https://improvado.applytojob.com/apply/ApIyUh778Z/VP-Of-Engineering"
+    },
+    "requirements": "7+ лет в software engineering и senior technical leadership; постоянный hands-on coding; одновременная работа с 10+ AI-агентами; внедрение AI-assisted development с измеримым эффектом; data pipelines, orchestrators, graphs, security и AI/LLM; Python предпочтителен, TypeScript плюс; fluent English; работа с пересечением PST.",
+    "full_text": "Location: Remote; ability to work within the PST time zone and flexible hours within US time zone overlap. Optional relocation assistance to Latin America is available after the trial period.\n\nImprovado is a fast-growing Series A startup building a unified marketing intelligence platform for enterprise customers, with $34M raised and $10.3M ARR. Clients named on the application page include T-Mobile, Asus and Colgate.\n\nResponsibilities: own the technology stack end to end, including architecture, technical priorities, execution control and alignment with the CTO and senior leadership; remain hands-on by coding critical parts, working directly with team leads and engineers, setting priorities, reviewing work and assessing technical decisions; lead the AI-native transformation of engineering, making agentic coding the default and owning AI tooling, impact metrics and an automated AI software factory; build and enforce a Secure SDLC covering security by design, code review, CI/CD, release management, incident response, testing, quality and security gates; identify the most important problems across a broad technology stack and parallel initiatives.\n\nRequirements: 7+ years in software engineering with senior technical leadership experience as a VP of Engineering, CTO, founder, Principal Engineer, Head Architect or similar; constantly code and build critical parts of the product directly; run 10+ AI agents simultaneously in daily work; strong decision-making with concrete results; rolled out AI-assisted development across engineering teams with measurable delivery impact; data pipelines are strongly preferred, along with orchestrators, graphs, security and AI/LLM systems; Python preferred, TypeScript a plus; outstanding growth or impact; pragmatic, product-minded, comfortable with ambiguity and high-velocity shifting priorities; fluent English; ability to work within PST.\n\nNice to have: MarTech, AdTech or B2B SaaS; top-tier technology company; top-tier university.\n\nBenefits: stock options, equipment and learning budgets, AI tools budget, remote-first work with flexible hours within US time zone overlap, 20 PTO days, US holidays, paid sick leave, optional relocation assistance to Latin America after the trial period."
+  },
+  "company_info": "Improvado - американская B2B SaaS-компания, развивающая платформу marketing intelligence: объединяет данные из рекламных, CRM и аналитических источников, нормализует их и предоставляет BI/AI-аналитику для средних и крупных компаний. По тексту вакансии: Series A, $34M инвестиций, $10.3M ARR. Публичные отзывы сотрудников на Glassdoor на дату анализа: 4.4/5, 88% рекомендуют работодателя.",
+  "analysis": {
+    "score": 7,
+    "green_flags": [
+      "Почти дословное совпадение по AI-native SDLC: в IYNO внедрены spec-driven AI-агенты, автогенерация тестов, AI code review и LLMOps-контур качества; циклы релизов сокращены на 40%.",
+      "Прямое пересечение по data pipelines и платформенной архитектуре: Kafka, Redis Streams, ClickHouse, Spark, распределенные системы и высокая нагрузка.",
+      "Есть сочетание стартап-масштабирования, архитектуры и личного hands-on: Дмитрий писал latency-critical сервисы на Go и развивал in-house команду до 48 человек.",
+      "B2B SaaS и enterprise-клиенты соответствуют текущему позиционированию; удаленка открыта глобально, есть опцион и бюджет на AI-инструменты."
+    ],
+    "red_flags": [
+      "На странице отклика роль прямо названа technical leadership, not a people-management one: постоянное кодирование и личная техническая реализация занимают больше места, чем в целевой управленческой роли Дмитрия.",
+      "Нужна работа с пересечением PST: из Москвы это преимущественно вечерние и ночные часы."
+    ],
+    "pitfalls": [
+      "Требование запускать одновременно 10+ AI-агентов очень конкретное; на интервью понадобится живой пример личного workflow и измеримого результата.",
+      "Python назван предпочтительным языком, а основной продакшен-стек последней платформы Дмитрия - Node.js/Nest.js и Go; Python есть в опыте, но акцент придется обосновать."
+    ],
+    "salary_estimate": "Текущая витрина этой вакансии указывает $180,000-$270,000 gross в год, то есть $15,000-$22,500 gross в месяц, плюс опцион. Для обязательного поля формы выбрано $20,000 USD gross в месяц ($240,000 в год). Источник диапазона: https://www.jobleads.com/us/job/vp-of-engineering--united-states--ecc4e38e52cbc4123b90e1ceafcba37ab",
+    "cover_letter": "Hi Improvado team,\n\nI bring 17+ years in IT, including 7 years in CTO/CIO roles, with data-heavy B2B platforms and teams of up to 150 people. At IYNO, I introduced AI-native SDLC across engineering, analytics, QA and DevOps: spec-driven multi-agent development, generated tests, AI code review and LLMOps controls. Release cycles became 40% shorter.\n\nI also designed streaming architecture with Kafka, ClickHouse and Spark and personally wrote latency-critical Go services. This mix of architecture, hands-on work and measurable AI adoption matches Improvado's next stage.\n\nLinkedIn: https://www.linkedin.com/in/dmitry-samovaroff/\nTelegram: @DSamovaroff",
+    "cover_letter_lang": "en",
+    "form_answers": "First Name: Dmitry\nLast Name: Samovaroff\nEmail Address: d.samovaroff@gmail.com\nPhone: +7 915 484-67-46\nAddress: не заполнять, необязательное поле\nCity: Moscow\nState/Province: Moscow\nPostal: не заполнять, необязательное поле\nResume: прикрепить DSamovaroff-CTO-CV.pdf\nWhat are your salary expectations for the role? (USD, Gross, per month): around 20K, depends on responsibility level\nAre you fluent in English (speaking, writing, reading)?: yes\nAre you ready to work in PST time?: yes\nHuman Check: пройти reCAPTCHA вручную"
+  },
+  "notes": [
+    "14.12.2026: вакансия собрана из Hirify, полный текст сверен с формой работодателя; канал отклика раскрыт и проверен.",
+    "Форма проверена 14.12.2026: три обязательных вопроса, адрес необязателен, резюме до 5 MB.",
+    "14.12.2026: Дмитрий откликнулся через форму Improvado. На вопрос о salary ответил: around 20K, depends on responsibility level.",
+    "14.12.2026: правило обновлено - в анкетах на вопросы о salary давать размытые ответы вместо точной одиночной цифры.",
+    "2026-12-19: всплыла снова в ленте hirify h81932 (id 1601092)"
+  ],
+  "archived_at": "",
+  "reason": ""
+}

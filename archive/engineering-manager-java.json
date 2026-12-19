@@ -1,0 +1,41 @@
+{
+  "title": "Engineering Manager (Java)",
+  "company": "noname",
+  "sources": [
+    "https://hirify.me/jobs/1037694"
+  ],
+  "hirify_id": 1037694,
+  "added_at": "2026-12-14",
+  "status": "закрыто",
+  "stage_dates": {},
+  "contacts": [],
+  "vacancy": {
+    "salary": "$190,000-$220,000 per year plus benefits.",
+    "location": "Remote, hybrid, or onsite from the Santa Barbara office; employees must reside in California, Illinois, Texas, Minnesota, Colorado, Georgia, New York, Massachusetts, or Connecticut and be eligible to work in the United States.",
+    "format": "remote",
+    "employment": "fulltime",
+    "apply": {
+      "channel": "hirify",
+      "contact": "https://hirify.me/jobs/1037694"
+    },
+    "requirements": "* 7+ years of professional software engineering experience with hands-on ownership of production systems. * 3+ years at Senior Engineer level or above and 3+ years of engineering management experience leading a team of at least four engineers. * 5+ years of Java experience with web frameworks, including production Java work within the last 12 months. * 2+ years running Scrum ceremonies as Scrum Master or the accountable equivalent. * Experience with hiring, onboarding, performance reviews, coaching, and employee development. * **Must reside in one of the specified US states and verify eligibility to work in the United States.**",
+    "full_text": "Text:\n\n/\n\nTL;DR\n\nEngineering Manager (Java/Payments): Leading a software engineering team building and operating payment platform services with an accent on technical direction, production Java development, delivery predictability, and PCI DSS compliance. Focus on designing payment systems, managing production services and incident response, running Scrum ceremonies, and developing engineers through code reviews and coaching.\n\nLocation: Remote, hybrid, or onsite from the Santa Barbara office; employees must reside in **California, Illinois, Texas, Minnesota, Colorado, Georgia, New York, Massachusetts, or Connecticut** and be eligible to work in the United States.\n\nSalary: $190,000-$220,000 per year plus benefits.\n\n### Company\n\nhirify.global provides payment processing solutions for businesses and developers, processing more than $12 billion annually.\n\n### What you will do\n\n*   Lead the team's technical vision, roadmap, design reviews, and technical risk management for a payments platform.\n*   Run Scrum ceremonies and protect sprint scope to make delivery predictable.\n*   Partner with Product to scope, phase, size, and prioritize initiatives.\n*   Set quality standards for testing, code review, documentation, and definition of done.\n*   Ship production Java, write design documents, and review frontend changes in HTML, JavaScript, and Angular.\n*   Own production services, including monitoring, alerting, deployments, incident response, PCI DSS, and security requirements.\n\n### Requirements\n\n*   7+ years of professional software engineering experience with hands-on ownership of production systems.\n*   3+ years at Senior Engineer level or above and 3+ years of engineering management experience leading a team of at least four engineers.\n*   5+ years of Java experience with web frameworks, including production Java work within the last 12 months.\n*   2+ years running Scrum ceremonies as Scrum Master or the accountable equivalent.\n*   Experience with hiring, onboarding, performance reviews, coaching, and employee development.\n*   **Must reside in one of the specified US states and verify eligibility to work in the United States.**\n\n### Nice to have\n\n*   Production Linux experience, ideally Ubuntu.\n*   Payments, B2B SaaS, PCI DSS, or another regulated engineering environment experience.\n*   Bachelor's degree in Computer Science or equivalent senior-level engineering experience.\n\n### Culture & Benefits\n\n*   Remote, in-office, or hybrid work with company-provided equipment and a home office allowance.\n*   Company-paid health, dental, and vision coverage for employees and dependents.\n*   401(k) with a 6% match, FSAs, disability coverage, paid holidays, and paid time off.\n*   Annual learning stipend and quarterly budgets for team bonding.\n*   People-first culture focused on long-term relationships, collaboration, integrity, and professional growth."
+  },
+  "company_info": "Название работодателя не раскрыто в доступном описании. По тексту вакансии: Engineering Manager (Java/Payments): Leading a software engineering team building and operating payment platform services with an accent on technical direction, production Java development, delivery predictability, and PCI DSS compliance. Focus on designing payment systems, managing production services and incident response, running Scrum ceremonies, and developing engineers through code reviews and coaching.",
+  "analysis": {
+    "score": "",
+    "green_flags": [],
+    "red_flags": [],
+    "pitfalls": [],
+    "salary_estimate": "",
+    "cover_letter": "",
+    "cover_letter_lang": "",
+    "form_answers": ""
+  },
+  "notes": [
+    "14.12.2026: собрано из Hirify feeds [81933]; полный текст сохранен.",
+    "2026-12-19: всплыла снова в ленте hirify h81933 (id 1037694)"
+  ],
+  "archived_at": "2026-12-14",
+  "reason": "Обязательное право на работу и проживание в указанных штатах США; production Java за последний год не подтвержден."
+}

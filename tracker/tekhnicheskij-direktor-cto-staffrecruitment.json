@@ -1,0 +1,27 @@
+{
+  "title": "Технический директор (CTO)",
+  "company": "StaffRecruitment",
+  "sources": [
+    "https://hh.ru/vacancy/139765075"
+  ],
+  "hirify_id": null,
+  "added_at": "2026-12-17",
+  "status": "закрыто",
+  "stage_dates": {
+    "закрыто": "2026-11-25"
+  },
+  "contacts": [],
+  "vacancy": {
+    "apply": {
+      "channel": "hh.ru",
+      "contact": "https://hh.ru/vacancy/139765075"
+    }
+  },
+  "company_info": "",
+  "analysis": {},
+  "notes": [
+    "2026-11-25: отказ по почте hh.ru («Работодатель не готов пригласить вас»). Отклик размещён напрямую на hh.ru вне разбора; карточка создана постфактум."
+  ],
+  "archived_at": "",
+  "reason": "отказ компании 2026-11-25: работодатель не готов пригласить (hh.ru)"
+}

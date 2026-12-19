@@ -1,0 +1,48 @@
+{
+  "title": "VP of Engineering",
+  "company": "VendueTech",
+  "sources": [
+    "https://hirify.me/jobs/1250492-vp-engineering"
+  ],
+  "hirify_id": 1250492,
+  "added_at": "2026-12-08",
+  "status": "закрыто",
+  "stage_dates": {},
+  "contacts": [],
+  "vacancy": {
+    "salary": "только equity (ESOP)",
+    "location": "не указана",
+    "format": "remote",
+    "employment": "parttime",
+    "apply": {
+      "channel": "hirify",
+      "contact": "https://hirify.me/jobs/1250492-vp-engineering"
+    },
+    "requirements": "PropTech, part-time",
+    "full_text": "Text:\n\n/\n\nTL;DR\n\nVP of Engineering (PropTech): Defining the technical vision and leading the development of the Bidsale™ MVP into a production-ready, scalable real estate auction platform with an accent on infrastructure modernization, security, scalability, and observability. Focus on writing code, guiding implementation, aligning engineering with business and EU grant milestones, and building the engineering team.\n\nLocation: **Fully remote; work from anywhere**. Part-time commitment of 10-20 hours per week.\n\n### Company\n\nhirify.global develops AI and data-driven solutions for real estate auctions through the Bidsale™ platform.\n\n### What you will do\n\n*   Define and drive the technical vision for the Bidsale™ platform.\n*   Lead the development of the MVP into a production-ready, scalable platform.\n*   Modernize infrastructure in collaboration with AWS partner SnapSoft in Hungary.\n*   Prioritize development work with product and design using ClickUp.\n*   Provide hands-on technical leadership through coding, pull request reviews, and implementation guidance.\n*   Align engineering with business milestones and EU R&D grant deliverables while supporting hiring, mentoring, and stakeholder meetings.\n\n### Requirements\n\n*   6+ years of software engineering experience and at least 4 years in technical leadership.\n*   Experience leading platform-scale projects in startups.\n*   Proficiency in Python, FastAPI, PostgreSQL, React, Next.js, Docker, CI/CD, and AWS.\n*   Strategic thinking and strong cross-functional collaboration skills.\n*   Experience working remotely, maintaining project timelines, communicating through digital channels, and working across time zones.\n\n### Nice to have\n\n*   Experience in legal tech, real estate, AI/ML, or EU grant-funded projects.\n\n### Culture & Benefits\n\n*   Consulting agreement with equity-based compensation through the hirify.global Ltd ESOP Trust.\n*   Equity allocation is based on hours worked and achievements.\n*   Clear career progression toward the CTO position.\n*   Flexible remote work with a globally distributed team.\n*   Opportunity to contribute to AI and data-driven proptech solutions with direct business impact."
+  },
+  "company_info": "VendueTech - PropTech стартап. Из текста вакансии.",
+  "analysis": {
+    "score": 2,
+    "green_flags": [
+      "Роль относится к управленческому IT-треку; итоговый рейтинг отражает перечисленные красные флаги."
+    ],
+    "red_flags": [
+      "Оплата только equity - жесткий блокер",
+      "Part-time"
+    ],
+    "pitfalls": "",
+    "salary_estimate": "",
+    "cover_letter": "",
+    "cover_letter_lang": "",
+    "form_answers": ""
+  },
+  "notes": [
+    "Equity-only + part-time",
+    "17.12.2026: разбор razbor-chat3 - в архив по правилу (equity-only).",
+    "2026-12-19: всплыла снова в ленте hirify h81932 (id 1250492)"
+  ],
+  "archived_at": "2026-12-17",
+  "reason": "отклонено при разборе: оплата только equity (ESOP), part-time - жесткое вето на equity-only",
+  "claimed_by": "razbor-chat3"
+}

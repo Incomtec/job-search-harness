@@ -1,0 +1,63 @@
+{
+  "title": "Head of Product",
+  "company": "Jackson Hogg",
+  "sources": [
+    "https://hirify.me/jobs/857425"
+  ],
+  "hirify_id": 857425,
+  "added_at": "2026-12-14",
+  "status": "закрыто",
+  "stage_dates": {},
+  "contacts": [
+    {
+      "name": "Jackson Hogg",
+      "role": "Внешняя форма отклика",
+      "contact": "https://www.jacksonhogg.com/jobs/head-of-product-16644"
+    },
+    {
+      "name": "Jackson Hogg",
+      "role": "LinkedIn компании",
+      "contact": "https://www.linkedin.com/company/jacksonhoggrec/people/"
+    }
+  ],
+  "vacancy": {
+    "salary": "",
+    "location": "не указана",
+    "format": "",
+    "employment": "fulltime",
+    "apply": {
+      "channel": "form",
+      "contact": "https://www.jacksonhogg.com/jobs/head-of-product-16644"
+    },
+    "requirements": "* Senior Product Management or Product Leadership experience. * Experience managing product teams. * Experience developing and prioritising product roadmaps. * Strong stakeholder engagement and communication skills. * Ability to work effectively across business and technology functions.",
+    "full_text": "Text:\n\nHirify AI/Original \n\nTL;DR\n\nHead of Product (Digital Products and Business Systems): Defining and delivering product strategy, roadmaps, and scalable solutions that support business growth and transformation with an accent on product leadership, business requirements, and operational improvement. Focus on managing Product Owners and Business Analysts, prioritising backlogs, coordinating with technology and operations stakeholders, and driving adoption across the organisation.\n\n### What you will do\n\n*   Define and deliver product strategy, roadmap priorities, and product backlogs.\n*   Lead Product Owners and Business Analysts.\n*   Translate business needs into structured product requirements and scalable solutions.\n*   Support digital transformation and operational improvement initiatives.\n*   Work with development teams and senior stakeholders across Technology, Operations, and Change.\n*   Drive product adoption and monitor industry trends and emerging technologies.\n\n### Requirements\n\n*   Senior Product Management or Product Leadership experience.\n*   Experience managing product teams.\n*   Experience developing and prioritising product roadmaps.\n*   Strong stakeholder engagement and communication skills.\n*   Ability to work effectively across business and technology functions.\n\n### Nice to have\n\n*   Financial Services or regulated industry experience.\n*   Digital product and transformation experience.\n*   Understanding of enterprise systems and workflow platforms."
+  },
+  "company_info": "При раскрытии контакта Hirify указана компания Jackson Hogg. Название работодателя не раскрыто в доступном описании. По тексту вакансии: Head of Product (Digital Products and Business Systems): Defining and delivering product strategy, roadmaps, and scalable solutions that support business growth and transformation with an accent on product leadership, business requirements, and operational improvement. Focus on managing Product Owners and Business Analysts, prioritising backlogs, coordinating with technology and operations stakeholders, and driving adoption across the organisation. LinkedIn компании: https://www.linkedin.com/company/jacksonhoggrec/people/",
+  "analysis": {
+    "score": 3,
+    "green_flags": [
+      "Целевой управленческий уровень и прямое пересечение с технологическим или продуктовым лидерством.",
+      "В профиле есть production AI, построение команд, масштабные платформы и измеримые результаты трансформации."
+    ],
+    "red_flags": [
+      "Описание очень общее; компания, продукт и география не раскрыты."
+    ],
+    "pitfalls": [
+      "Перед откликом или первым звонком проверить географию оформления, компенсацию и фактический масштаб полномочий."
+    ],
+    "salary_estimate": "No salary is stated. Indicative estimate for this seniority: $120,000-$220,000 gross per year, adjusted for region and company stage. This is a market estimate, not an employer range.",
+    "cover_letter": "Hi,\n\nAs founding CTO of AgroDigital I helped build a product from zero: strategy, customer problems, engineering, launch and unit economics. At TOP CASE I led customer development, pricing and margins for enterprise initiatives.\n\nI connect product discovery with delivery: business-value prioritization, roadmaps, metrics and team development. My background in launching platforms and AI systems helps turn hypotheses into reliable products with manageable economics.\n\nLinkedIn: https://www.linkedin.com/in/dmitry-samovaroff/\nTelegram: @DSamovaroff",
+    "cover_letter_lang": "en",
+    "form_answers": "Full name: Dmitry Samovaroff\nEmail: d.samovaroff@gmail.com\nPhone: +7 915 484-67-46\nTelegram: @DSamovaroff\nLinkedIn: https://www.linkedin.com/in/dmitry-samovaroff/\nLocation: Moscow, Russia; open to relocation\nEnglish: B2-C1\nAvailability: almost immediately; no notice period\nResume: attach resume/DSamovaroff-CTO-CV.pdf\nСпециальные вопросы в доступной версии страницы формы не обнаружены.\nСопроводительное письмо:\nHi,\n\nAs founding CTO of AgroDigital I helped build a product from zero: strategy, customer problems, engineering, launch and unit economics. At TOP CASE I led customer development, pricing and margins for enterprise initiatives.\n\nI connect product discovery with delivery: business-value prioritization, roadmaps, metrics and team development. My background in launching platforms and AI systems helps turn hypotheses into reliable products with manageable economics.\n\nLinkedIn: https://www.linkedin.com/in/dmitry-samovaroff/\nTelegram: @DSamovaroff"
+  },
+  "notes": [
+    "14.12.2026: собрано из Hirify feeds [81932]; полный текст сохранен.",
+    "14.12.2026: выполнен анализ; автоматический отклик не отправлялся.",
+    "14.12.2026: канал отклика и доступные контакты раскрыты через Hirify; автоматический отклик не отправлялся.",
+    "14.12.2026: внешняя форма проверена, подготовлены ответы на доступные поля; автоматический отклик не отправлялся.",
+    "2026-12-16: архивировано по правилу razbor-chat2: чистые продуктовые роли пропускаем",
+    "2026-12-19: всплыла снова в ленте hirify h81932 (id 857425)"
+  ],
+  "archived_at": "2026-12-16",
+  "reason": "не соответствует позиционированию - чистая продуктовая роль без технологической составляющей (CPTO-скопа); правило Дмитрия 16.12.2026"
+}

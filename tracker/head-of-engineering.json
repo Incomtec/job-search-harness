@@ -1,0 +1,66 @@
+{
+  "title": "Head of Engineering",
+  "company": "Adaptyv",
+  "sources": [
+    "https://hirify.me/jobs/1283963"
+  ],
+  "hirify_id": 1283963,
+  "added_at": "2026-12-14",
+  "status": "откликнулся",
+  "stage_dates": {
+    "откликнулся": "2026-12-16"
+  },
+  "contacts": [
+    {
+      "name": "Adaptyv",
+      "role": "Внешняя форма отклика",
+      "contact": "https://jobs.ashbyhq.com/adaptyv/d2f42399-54b0-4262-bf85-d173cb21bbaf"
+    },
+    {
+      "name": "Adaptyv",
+      "role": "LinkedIn компании",
+      "contact": "https://www.linkedin.com/company/adaptyvbio/people/"
+    }
+  ],
+  "vacancy": {
+    "salary": "",
+    "location": "Lausanne, hybrid or remote",
+    "format": "remote",
+    "employment": "fulltime",
+    "apply": {
+      "channel": "form",
+      "contact": "https://jobs.ashbyhq.com/adaptyv/d2f42399-54b0-4262-bf85-d173cb21bbaf"
+    },
+    "requirements": "* Several years of experience shipping production software and a desire to continue building code while leading. * Previous experience hiring, managing, and developing engineers in a startup or high-growth environment, with at least one team built to a high delivery and quality standard. * Experience owning or significantly shaping an engineering roadmap, including decisions about what to build, defer, or stop. * Strong architectural judgment across frontend, backend, data, and infrastructure, with the ability to decide when to go deep and when to delegate. * Experience building with AI agents and coding tools, plus a clear perspective on their impact on team structure, tooling, and workflow. * Genuine interest in biology and enthusiasm for software that runs experiments in the physical world. * High autonomy, strong prioritization, and a founder mindset.",
+    "full_text": "Text:\n\n/\n\nTL;DR\n\nHead of Engineering (AI/biotech): Building and scaling the software infrastructure for an automated laboratory that enables AI agents to run biology experiments, with an accent on technical leadership, architecture, and AI-assisted development. Focus on owning the engineering roadmap, shipping code across frontend, backend, data, and lab-hardware integration, and growing a high-output engineering team.\n\nLocation: Lausanne, hybrid or remote\n\n### Company\n\nhirify.global is building an automated laboratory that enables AI agents to run biology experiments through integrated software, hardware, data pipelines, and AI systems.\n\n### What you will do\n\n*   Own the engineering roadmap, deciding what to build, defer, or stop while maintaining pragmatic scope and delivery trade-offs.\n*   Set technical direction and architecture across frontend, backend, data pipelines, infrastructure, and lab-hardware integration.\n*   Ship production code on high-leverage problems while remaining actively hands-on.\n*   Lead, hire, develop, and scale a small engineering team responsible for reliable software supporting physical biology experiments and customer outcomes.\n*   Build AI-assisted development practices that improve the team's speed, tooling, workflow, and structure.\n\n### Requirements\n\n*   Several years of experience shipping production software and a desire to continue building code while leading.\n*   Previous experience hiring, managing, and developing engineers in a startup or high-growth environment, with at least one team built to a high delivery and quality standard.\n*   Experience owning or significantly shaping an engineering roadmap, including decisions about what to build, defer, or stop.\n*   Strong architectural judgment across frontend, backend, data, and infrastructure, with the ability to decide when to go deep and when to delegate.\n*   Experience building with AI agents and coding tools, plus a clear perspective on their impact on team structure, tooling, and workflow.\n*   Genuine interest in biology and enthusiasm for software that runs experiments in the physical world.\n*   High autonomy, strong prioritization, and a founder mindset.\n\n### Culture & Benefits\n\n*   Hybrid or remote work based in or around Lausanne.\n*   Hands-on player-coach role with continued individual contribution alongside technical and team leadership.\n*   High-autonomy environment with open access to company context and vision.\n*   Opportunity to work on AI-driven wet-lab experimentation for biopharmas, AI labs, and techbio companies.\n\n### Hiring process\n\n*   Applications are reviewed on a rolling basis."
+  },
+  "company_info": "При раскрытии контакта Hirify указана компания Adaptyv. Название работодателя не раскрыто в доступном описании. По тексту вакансии: Head of Engineering (AI/biotech): Building and scaling the software infrastructure for an automated laboratory that enables AI agents to run biology experiments, with an accent on technical leadership, architecture, and AI-assisted development. Focus on owning the engineering roadmap, shipping code across frontend, backend, data, and lab-hardware integration, and growing a high-output engineering team. LinkedIn компании: https://www.linkedin.com/company/adaptyvbio/people/",
+  "analysis": {
+    "score": 6,
+    "green_flags": [
+      "Целевой управленческий уровень и прямое пересечение с технологическим или продуктовым лидерством.",
+      "В профиле есть production AI, построение команд, масштабные платформы и измеримые результаты трансформации."
+    ],
+    "red_flags": [
+      "Биология и лабораторная автоматизация требуют погружения; формат hybrid/remote нужно уточнить."
+    ],
+    "pitfalls": [
+      "Перед откликом или первым звонком проверить географию оформления, компенсацию и фактический масштаб полномочий."
+    ],
+    "salary_estimate": "No salary is stated. Indicative estimate for this seniority: $120,000-$220,000 gross per year, adjusted for region and company stage. This is a market estimate, not an employer range.",
+    "cover_letter": "Hi,\n\nAt IYNO I owned the architecture and delivery of a production AI platform: LLM, RAG, agents, enterprise integrations, evaluation and observability. I also wrote latency-critical Go services and built the Kubernetes operating model.\n\nI introduced an AI-native SDLC with specifications, coding agents, independent test generation and AI review in CI/CD. It cut delivery cycles by 40% and infrastructure costs by 15%. I led up to 48 in-house engineers and 150 people including external staff.\n\nLinkedIn: https://www.linkedin.com/in/dmitry-samovaroff/\nTelegram: @DSamovaroff",
+    "cover_letter_lang": "en",
+    "form_answers": "Full name: Dmitry Samovaroff\nEmail: d.samovaroff@gmail.com\nPhone: +7 915 484-67-46\nTelegram: @DSamovaroff\nLinkedIn: https://www.linkedin.com/in/dmitry-samovaroff/\nLocation: Moscow, Russia; open to relocation\nEnglish: B2-C1\nAvailability: almost immediately; no notice period\nResume: attach resume/DSamovaroff-CTO-CV.pdf\nСпециальные вопросы в доступной версии страницы формы не обнаружены.\nСопроводительное письмо:\nHi,\n\nAt IYNO I owned the architecture and delivery of a production AI platform: LLM, RAG, agents, enterprise integrations, evaluation and observability. I also wrote latency-critical Go services and built the Kubernetes operating model.\n\nI introduced an AI-native SDLC with specifications, coding agents, independent test generation and AI review in CI/CD. It cut delivery cycles by 40% and infrastructure costs by 15%. I led up to 48 in-house engineers and 150 people including external staff.\n\nLinkedIn: https://www.linkedin.com/in/dmitry-samovaroff/\nTelegram: @DSamovaroff"
+  },
+  "notes": [
+    "14.12.2026: собрано из Hirify feeds [81933]; полный текст сохранен.",
+    "14.12.2026: выполнен анализ; автоматический отклик не отправлялся.",
+    "14.12.2026: канал отклика и доступные контакты раскрыты через Hirify; автоматический отклик не отправлялся.",
+    "14.12.2026: внешняя форма проверена, подготовлены ответы на доступные поля; автоматический отклик не отправлялся.",
+    "16.12.2026: отклик через форму Ashby (письмо из analysis.cover_letter, резюме DSamovaroff-CTO-CV.pdf).",
+    "2026-12-19: всплыла снова в ленте hirify h81933 (id 1283963)"
+  ],
+  "archived_at": "",
+  "reason": "",
+  "claimed_by": "razbor-chat3"
+}

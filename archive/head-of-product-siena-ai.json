@@ -1,0 +1,64 @@
+{
+  "title": "Head of Product (AI)",
+  "company": "Siena AI",
+  "sources": [
+    "https://hirify.me/jobs/1522996-head-product-ai"
+  ],
+  "hirify_id": 1522996,
+  "added_at": "2026-12-08",
+  "status": "закрыто",
+  "stage_dates": {},
+  "contacts": [
+    {
+      "name": "Siena AI",
+      "role": "Внешняя форма отклика",
+      "contact": "https://jobs.ashbyhq.com/siena/34b5d0af-65d8-4db5-900a-ac6e64ce19d9"
+    },
+    {
+      "name": "Siena AI",
+      "role": "LinkedIn компании",
+      "contact": "https://www.linkedin.com/company/siena-ai/people/"
+    }
+  ],
+  "vacancy": {
+    "salary": "не указана",
+    "location": "Удаленка (US East Coast / Europe)",
+    "format": "remote",
+    "employment": "fulltime",
+    "apply": {
+      "channel": "form",
+      "contact": "https://jobs.ashbyhq.com/siena/34b5d0af-65d8-4db5-900a-ac6e64ce19d9"
+    },
+    "requirements": "Продуктовое лидерство, лично собранный продукт за последний год, работа с coding agents, work samples",
+    "full_text": "Text:\n\n/\n\nTL;DR\n\nHead of Product (AI): Owning Siena's AI-powered customer experience product from initial idea through customer adoption, with an accent on product quality, deployment, onboarding, and time to value. Focus on building alongside the team, developing PMs, making evidence-based product decisions, and turning customer needs into shipped products.\n\nLocation: **North America - East Coast; remote opportunities in Europe**. Workplace type: Remote.\n\n### Company\n\nhirify.global builds an Agent of Record for customer experience, using a connected multi-agent stack and shared intelligence layer to support sales, customer service, social, voice, and customer insight workflows for consumer brands.\n\n### What you will do\n\n*   Own the product end to end, from initial ideas through live deployment and customer adoption.\n*   Set product quality standards and maintain platform coherence as the product portfolio grows.\n*   Own setup, onboarding, deployment, and time-to-value as core product surfaces.\n*   Shape product planning, decision-making, and shipping processes while maintaining a high delivery pace.\n*   Prototype, build, test, and ship alongside the team; remove blockers and empower product team members.\n*   Lead and develop PMs, hire future product talent, make day-to-day product decisions, and partner with sales, marketing, and deployment leaders.\n\n### Requirements\n\n*   Must have built and shipped a product personally within the last year and be fluent with coding agents; work samples are required.\n*   Must demonstrate strong product judgment and explain decisions behind products of high quality.\n*   Must use analytical, first-principles thinking and provide an example of a decision that changed a real business metric.\n*   Must have directly managed PMs and be able to identify senior PMs who improved under your leadership.\n*   Must be willing to build alongside the team rather than lead only through roadmaps, PRDs, and delegation.\n\n### Nice to have\n\n*   Experience shipping products with AI at their core, including understanding where those products broke.\n*   Experience owning products beyond launch through deployment and customer adoption.\n*   Experience with product marketing or close collaboration with product marketing.\n*   Ability to change direction based on new evidence, make clear calls, resolve disagreement early, and re-plan quickly.\n*   Comfort making product decisions with sales and marketing leaders.\n*   Design background or experience with complex enterprise software.\n\n### Culture & Benefits\n\n*   Remote, fully distributed, async-first work environment with low bureaucracy and high ownership.\n*   Competitive salary plus equity or stock grants.\n*   Learning budget and premium AI tool accounts, including ChatGPT, Claude, Perplexity Pro, Cursor, and Lovable, plus a quarterly budget for new tools.\n*   Customer-focused work on an emerging Agent of Record category with production AI and complex unsolved problems.\n*   Direct communication, high standards, fast execution, and shared learning through AI workflow demonstrations and discussions.\n\n### Hiring process\n\n*   AI-assisted screening tools are used during hiring, while final decisions are made by humans.\n*   Applicants may request a human-only review by contacting talent@siena.cx.\n*   Applicants should be prepared to show products they built and shipped, explain product decisions, and demonstrate business impact and PM development experience."
+  },
+  "company_info": "Siena AI - стартап, автономный AI-агент для клиентского опыта в e-commerce. Из текста вакансии. LinkedIn компании: https://www.linkedin.com/company/siena-ai/people/",
+  "analysis": {
+    "score": 3,
+    "green_flags": [
+      "Hands-on работа с coding agents - ежедневная практика Дмитрия (Claude Code, MCP)",
+      "AI-продукт для CX - LLM-ассистент поддержки IYNO рядом",
+      "Удаленка, европейские часовые пояса подходят"
+    ],
+    "red_flags": [
+      "Продуктовая роль; требуют managed PMs - слабое место",
+      "Требуют work samples и лично собранный продукт - есть, но не как PM-артефакты",
+      "Зарплата не указана"
+    ],
+    "pitfalls": [
+      "Продуктовая позиция в AI-стартапе - высокий шанс equity-компоненты; уточнить фикс"
+    ],
+    "salary_estimate": "Не указана; Head of Product в AI-стартапах ориентировочно $130-180k/год + equity",
+    "cover_letter": "Hi Siena team,\n\nI build and ship with coding agents every day: my recent hands-on work includes multi-agent pipelines and LLM tooling in production at IYNO, where I also led the platform to 39x user growth as CTO. I have owned products end to end - from strategy and customer development to delivery and unit economics at AgroDigital (founding team) and TOP CASE. I make product calls from first principles and data, and I have grown senior product and engineering leaders. Happy to show working prototypes and walk through decisions.\n\nLinkedIn: https://www.linkedin.com/in/dmitry-samovaroff/\nTelegram: @DSamovaroff",
+    "cover_letter_lang": "en",
+    "form_answers": "Full name: Dmitry Samovaroff\nEmail: d.samovaroff@gmail.com\nPhone: +7 915 484-67-46\nTelegram: @DSamovaroff\nLinkedIn: https://www.linkedin.com/in/dmitry-samovaroff/\nLocation: Moscow, Russia; open to relocation\nEnglish: B2-C1\nAvailability: almost immediately; no notice period\nResume: attach resume/DSamovaroff-CTO-CV.pdf\nСпециальные вопросы в доступной версии страницы формы не обнаружены.\nСопроводительное письмо:\nHi Siena team,\n\nI build and ship with coding agents every day: my recent hands-on work includes multi-agent pipelines and LLM tooling in production at IYNO, where I also led the platform to 39x user growth as CTO. I have owned products end to end - from strategy and customer development to delivery and unit economics at AgroDigital (founding team) and TOP CASE. I make product calls from first principles and data, and I have grown senior product and engineering leaders. Happy to show working prototypes and walk through decisions.\n\nLinkedIn: https://www.linkedin.com/in/dmitry-samovaroff/\nTelegram: @DSamovaroff"
+  },
+  "notes": [
+    "14.12.2026: канал отклика и доступные контакты раскрыты через Hirify; автоматический отклик не отправлялся.",
+    "14.12.2026: внешняя форма проверена, подготовлены ответы на доступные поля; автоматический отклик не отправлялся.",
+    "2026-12-16: архивировано по правилу razbor-chat2: чистые продуктовые роли пропускаем",
+    "2026-12-19: всплыла снова в ленте hirify h81932 (id 1522996)"
+  ],
+  "archived_at": "2026-12-16",
+  "reason": "не соответствует позиционированию - чистая продуктовая роль без технологической составляющей (CPTO-скопа); правило Дмитрия 16.12.2026"
+}

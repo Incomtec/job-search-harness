@@ -1,0 +1,41 @@
+{
+  "title": "Director, Software Engineering (SaaS)",
+  "company": "noname",
+  "sources": [
+    "https://hirify.me/jobs/1311516"
+  ],
+  "hirify_id": 1311516,
+  "added_at": "2026-12-14",
+  "status": "закрыто",
+  "stage_dates": {},
+  "contacts": [],
+  "vacancy": {
+    "salary": "$276,000-$345,000 per year, plus eligible short-term and long-term incentive programs and benefits.",
+    "location": "Pleasanton, United States of America; remote work is available. Candidates within a reasonable commute to a hirify.global office work in the office at least 3 days a week.",
+    "format": "remote",
+    "employment": "fulltime",
+    "apply": {
+      "channel": "hirify",
+      "contact": "https://hirify.me/jobs/1311516"
+    },
+    "requirements": "* **8+ years of experience managing software engineering teams, internal infrastructure, developer tools, or distributed computing infrastructure.** * **3+ years of direct Engineering Management or DevOps experience, including continuous builds and deployments, continuous integration, log collection and analysis, performance monitoring and tuning, and security.** * **5+ years of experience with Agile methodologies, processes, and best practices.** * **7+ years in supervisory positions directing and managing employees directly or through subordinate managers.** * **Recent director-level experience overseeing software engineering in large-scale Web Applications or SaaS organizations, with significant tenure at a US product company and experience with global engineering practices.** * Excellent leadership, strategic planning, communication, mentoring, prioritization, and organizational development skills, including the ability to distinguish tactical and strategic thinking. * Hands-on technical experience with C# preferred, C++, Java, Python, Go, or equivalent languages; previous development experience with C#, ASP.NET, Node, JavaScript, MSSQL, performance optimization, and tuning. * **At least 5 years of experience with a significant subset of HTML, CSS, XML, SOAP/REST, Node, JavaScript, IIS, MSSQL, ADFS, PowerShell, WMI, Java, Apache, Tomcat, SSL, and Go.** * Experience with distributed big data technologies and providers, Machine Learning/AI technologies and providers, clustering, load balancing, web caching, CDN or Memcached, and modern source code versioning tools such as Git or Mercurial. * Bachelor’s degree in computer science or a related discipline, or equivalent experience.",
+    "full_text": "Text:\n\n/\n\nTL;DR\n\nDirector, Software Engineering (SaaS): Leading the technical strategy and execution for Studio 360, a SaaS platform for financial automation, with an accent on engineering excellence, platform capabilities, APIs, and delivery quality. Focus on managing frontend and backend engineering organizations, driving CI/CD, testing, observability, and performance improvements, and solving complex challenges in high-volume distributed systems.\n\nLocation: Pleasanton, United States of America; remote work is available. Candidates within a reasonable commute to a hirify.global office work in the office at least 3 days a week.\n\nSalary: $276,000-$345,000 per year, plus eligible short-term and long-term incentive programs and benefits.\n\n### Company\n\nhirify.global is a technology-based product company focused on financial automation and SaaS solutions.\n\n### What you will do\n\n*   Own the technical strategy and execution for Studio 360 and align its long-term vision and roadmap with product management, design, and business leaders.\n*   Lead frontend and backend engineers, Scrum Masters, and managers while prioritizing quality, delivery, customer needs, and organizational performance.\n*   Oversee platform capabilities, SaaS components, APIs, engineering tools, automated processes, and development lifecycle improvements.\n*   Drive best practices in architecture, code health, testing, CI/CD, maintainability, deliverability, and engineering productivity.\n*   Define and measure KPIs for engineering throughput, quality, predictability, flow, and velocity; partner with Technical Operations on platform availability and performance.\n*   Develop engineering talent through mentoring, coaching, leadership growth, performance management, and collaboration with internal and external partners.\n\n### Requirements\n\n*   **8+ years of experience managing software engineering teams, internal infrastructure, developer tools, or distributed computing infrastructure.**\n*   **3+ years of direct Engineering Management or DevOps experience, including continuous builds and deployments, continuous integration, log collection and analysis, performance monitoring and tuning, and security.**\n*   **5+ years of experience with Agile methodologies, processes, and best practices.**\n*   **7+ years in supervisory positions directing and managing employees directly or through subordinate managers.**\n*   **Recent director-level experience overseeing software engineering in large-scale Web Applications or SaaS organizations, with significant tenure at a US product company and experience with global engineering practices.**\n*   Excellent leadership, strategic planning, communication, mentoring, prioritization, and organizational development skills, including the ability to distinguish tactical and strategic thinking.\n*   Hands-on technical experience with C# preferred, C++, Java, Python, Go, or equivalent languages; previous development experience with C#, ASP.NET, Node, JavaScript, MSSQL, performance optimization, and tuning.\n*   **At least 5 years of experience with a significant subset of HTML, CSS, XML, SOAP/REST, Node, JavaScript, IIS, MSSQL, ADFS, PowerShell, WMI, Java, Apache, Tomcat, SSL, and Go.**\n*   Experience with distributed big data technologies and providers, Machine Learning/AI technologies and providers, clustering, load balancing, web caching, CDN or Memcached, and modern source code versioning tools such as Git or Mercurial.\n*   Bachelor’s degree in computer science or a related discipline, or equivalent experience.\n\n### Nice to have\n\n*   Significant experience with modern open-source platforms, technologies, development methodologies, and processes.\n*   Proven success architecting, developing, and implementing robust distributed online solutions.\n*   Master’s degree in computer science or a related discipline.\n*   Experience guiding teams through Agile transformations.\n*   Experience developing on major cloud providers such as Azure, AWS, or GCP, and leading cloud transformation initiatives.\n*   Ability to drive success with passion, compassion, and empathy.\n\n### Culture & Benefits\n\n*   Kind, open, accepting, and inclusive culture with diverse perspectives and affinity groups.\n*   Professional development seminars and support for continued learning and growth.\n*   Short-term and long-term incentive programs based on eligibility.\n*   Benefits and wellness plans are available.\n*   Workplace combines virtual and in-person collaboration to support communication and culture."
+  },
+  "company_info": "Название работодателя не раскрыто в доступном описании. По тексту вакансии: Director, Software Engineering (SaaS): Leading the technical strategy and execution for Studio 360, a SaaS platform for financial automation, with an accent on engineering excellence, platform capabilities, APIs, and delivery quality. Focus on managing frontend and backend engineering organizations, driving CI/CD, testing, observability, and performance improvements, and solving complex challenges in high-volume distributed systems.",
+  "analysis": {
+    "score": "",
+    "green_flags": [],
+    "red_flags": [],
+    "pitfalls": [],
+    "salary_estimate": "",
+    "cover_letter": "",
+    "cover_letter_lang": "",
+    "form_answers": ""
+  },
+  "notes": [
+    "14.12.2026: собрано из Hirify feeds [81933]; полный текст сохранен.",
+    "2026-12-19: всплыла снова в ленте hirify h81933 (id 1311516)"
+  ],
+  "archived_at": "2026-12-14",
+  "reason": "Обязателен недавний director-опыт в крупной US product company; география и профиль не совпадают."
+}

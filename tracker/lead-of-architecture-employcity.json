@@ -1,0 +1,27 @@
+{
+  "title": "Lead of Architecture",
+  "company": "Employcity",
+  "sources": [
+    "https://hh.ru/vacancy/139705383"
+  ],
+  "hirify_id": null,
+  "added_at": "2026-12-17",
+  "status": "закрыто",
+  "stage_dates": {
+    "закрыто": "2026-11-27"
+  },
+  "contacts": [],
+  "vacancy": {
+    "apply": {
+      "channel": "hh.ru",
+      "contact": "https://hh.ru/vacancy/139705383"
+    }
+  },
+  "company_info": "",
+  "analysis": {},
+  "notes": [
+    "2026-11-27: отказ по почте hh.ru («Работодатель не готов пригласить вас»). Отклик размещён напрямую на hh.ru вне разбора; карточка создана постфактум."
+  ],
+  "archived_at": "",
+  "reason": "отказ компании 2026-11-27: работодатель не готов пригласить (hh.ru)"
+}

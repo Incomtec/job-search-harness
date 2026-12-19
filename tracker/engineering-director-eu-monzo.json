@@ -1,0 +1,53 @@
+{
+  "title": "Engineering Director (Fintech)",
+  "company": "Monzo",
+  "sources": [
+    "https://hirify.me/jobs/676464-engineering-director-fintech",
+    "https://job-boards.greenhouse.io/monzo/jobs/8025854"
+  ],
+  "hirify_id": 676464,
+  "added_at": "2026-12-08",
+  "status": "откликнулся",
+  "stage_dates": {
+    "откликнулся": "2026-12-14"
+  },
+  "contacts": [],
+  "vacancy": {
+    "salary": "170000-225000 GBP/год + equity",
+    "location": "UK (remote-friendly) или релокация, визовое спонсорство есть",
+    "format": "remote",
+    "employment": "fulltime",
+    "apply": {
+      "channel": "форма Greenhouse",
+      "contact": "https://job-boards.greenhouse.io/monzo/jobs/8025854"
+    },
+    "requirements": "Опыт руководства крупными инженерными организациями через менеджеров, регулируемый финтех, работа с рисками и комплаенсом",
+    "full_text": "Monzo - британский challenger bank (миссия 'make money work for everyone'), запустился в Ирландии и расширяется по Европе: строит multi-market европейский банк. Роль: Engineering Director, EU. EU-организация инженерии не владеет одним продуктом, а работает горизонтально: партнерство с Payments, Core Banking, Growth, Wealth, Customer Operations, Fincrime, Platform для вывода продуктов на новые рынки. Задачи: руководство распределенной инженерной организацией (UK, Испания, удаленка) через Engineering Managers и Senior EM; развитие лидеров; партнерство с Product, Design, Data, Operations, Risk, Compliance и топ-менеджментом; стратегия европейской экспансии, локализация, регуляторика; влияние без прямых полномочий; оргдизайн и операционные модели; баланс краткосрочной поставки и долгосрочных инвестиций. Ожидания: опыт руководства крупными инженерными организациями через лидеров; работа в сложных организациях с кросс-командной коллаборацией; влияние без авторитета; масштабирование в периоды роста; решение организационных и бизнес-проблем. Процесс: 30 мин рекрутер, 1 час с senior engineering leader, луп из 4 интервью (4 часа: техническое упражнение, execution, leadership); 3-4 недели. Условия: Лондон или удаленка в UK, или гибрид Барселона; релокация в UK или Испанию, визовое спонсорство только UK; гибкие часы, learning budget 1000 GBP/год. Отклик: форма Greenhouse, вопросы tech-hiring@monzo.com."
+  },
+  "company_info": "Monzo - один из крупнейших цифровых банков Великобритании, 12+ млн клиентов. Из текста вакансии.",
+  "analysis": {
+    "score": 5,
+    "green_flags": [
+      "GBP 170-225k + equity - сильный пакет",
+      "Визовое спонсорство прямо заявлено - легализует релокацию в UK (группа 2)",
+      "Регулируемый финтех, деньги, комплаенс - знакомый контур",
+      "Бренд уровня top-tier"
+    ],
+    "red_flags": [
+      "Требуют extensive experience leading large orgs through leaders - масштаб Monzo (тысячи инженеров) сильно больше опыта Дмитрия (150)",
+      "Очень высокий бар и конкурс на роль"
+    ],
+    "pitfalls": [
+      "Вероятен отсев на ранних этапах по масштабу; стоит откликнуться - цена попытки нулевая"
+    ],
+    "salary_estimate": "Указана: GBP 170-225k/год + equity + визовое спонсорство",
+    "cover_letter": "Hi Monzo team,\n\nI have scaled engineering organizations through growth stages for over a decade: at IYNO I built the leadership layer and grew engineering from a small team to 48 in-house and 150+ with contractors, with 2-3% attrition; at TOP CASE I ran five cross-functional teams through leads. My domain is money-critical systems: national procurement platforms with trillions of rubles in annual transactions and thousands of RPS at peak. I am comfortable operating in regulated environments and influencing across product, risk and compliance. Relocation to the UK is a deliberate goal.\n\nLinkedIn: https://www.linkedin.com/in/dmitry-samovaroff/\nTelegram: @DSamovaroff",
+    "cover_letter_lang": "en"
+  },
+  "notes": [
+    "2026-12-14: отклик через форму Greenhouse (Engineering Director, EU), письмо из analysis.cover_letter",
+    "2026-12-19: всплыла снова в ленте hirify h81934 (id 676464)"
+  ],
+  "archived_at": "",
+  "reason": ""
+}

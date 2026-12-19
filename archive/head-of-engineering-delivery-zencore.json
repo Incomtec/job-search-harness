@@ -1,0 +1,48 @@
+{
+  "title": "Head of Engineering Delivery",
+  "company": "Zencore",
+  "sources": [
+    "https://hirify.me/jobs/1193654-head-of-engineering-delivery"
+  ],
+  "hirify_id": 1193654,
+  "added_at": "2026-12-08",
+  "status": "закрыто",
+  "stage_dates": {},
+  "contacts": [],
+  "vacancy": {
+    "salary": "не указана",
+    "location": "не указана",
+    "format": "",
+    "employment": "fulltime",
+    "apply": {
+      "channel": "hirify",
+      "contact": "https://hirify.me/jobs/1193654-head-of-engineering-delivery"
+    },
+    "requirements": "7+ лет в professional services (GCP-консалтинг)",
+    "full_text": "Text:\n\n/\n\nTL;DR\n\nHead of Engineering & Delivery (Google Cloud/AI): Defining technology strategy and scaling global professional-services delivery across cloud, data engineering, and agentic AI with an accent on Google Cloud architecture, delivery governance, and enterprise partnerships. Focus on building multi-geographic delivery operations, shaping complex co-sell pursuits, managing P&L and margins, and expanding strategic AI and managed-service accounts.\n\nLocation: **Remote**\n\n### Company\n\nhirify.global is a Premier Google Cloud Partner founded by former Google Cloud leaders and engineers, helping enterprise clients reduce risk and deliver cloud, data, and agentic AI initiatives.\n\n### What you will do\n\n*   Define hirify.global’s technology vision, solution architecture standards, and innovation roadmap across Google Cloud, data engineering, and agentic AI.\n*   Develop proprietary assets, repeatable frameworks, and productized professional-services offerings.\n*   Scale and govern an agile, multi-geographic delivery organization across North America, LATAM, and EMEA, ensuring consistent quality and cross-geo resourcing.\n*   Establish portfolio governance, quality gates, RAID management, project health reviews, and executive sponsorship for strategic enterprise engagements.\n*   Lead complex enterprise pre-sales, including technical architecture, SOW scoping, technical pitches, and deal shaping.\n*   Build Google Cloud ecosystem relationships and expand accounts from modernization projects into long-term AI and managed-service engagements.\n\n### Requirements\n\n*   15+ years of experience leading complex technology programs, including 7+ years in an engineering leadership role within a professional-services firm, systems integrator, or cloud consultancy.\n*   Hands-on technical background and deep architectural expertise in Google Cloud Platform, modern data platforms, and enterprise AI/GenAI implementations.\n*   Ownership of professional-services operations and P&L, including revenue, billable utilization, gross-margin optimization, blended rate-card management, and delivery-risk management.\n*   Experience navigating cloud-partner ecosystems, co-selling with field-sales teams, and using partner incentive programs such as Google RAMP/MDF.\n*   Direct experience building and leading remote, distributed delivery organizations across onshore, nearshore, and offshore regions, including the US, LATAM, and EMEA.\n*   Executive presence with the ability to advise CTOs, CIOs, and CDOs and translate complex technical trade-offs into business outcomes.\n\n### Nice to have\n\n*   Leadership experience at Google Cloud, a Premier Google Cloud Partner, or an enterprise systems integrator.\n*   Active Google Cloud certification such as Professional Cloud Architect, Professional Data Engineer, or AI/ML Specialist.\n*   Experience with private-equity governance, reporting, and value-creation milestones.\n\n### Culture & Benefits\n\n*   Remote workplace within a global delivery model.\n*   Hands-on expertise focused on complex cloud and AI challenges.\n*   Culture emphasizing candor, empathy, structured playbooks, and direct client trust.\n*   Opportunity to connect enterprise clients with Google Cloud innovation and lead high-impact modernization and AI initiatives."
+  },
+  "company_info": "Zencore - GCP-консалтинг. Из текста вакансии.",
+  "analysis": {
+    "score": 3,
+    "green_flags": [
+      "Роль относится к управленческому IT-треку; итоговый рейтинг отражает перечисленные красные флаги."
+    ],
+    "red_flags": [
+      "Консалтинг/professional services - аутстаф-смежная модель",
+      "Требуют 7+ лет именно в professional services"
+    ],
+    "pitfalls": "",
+    "salary_estimate": "",
+    "cover_letter": "",
+    "cover_letter_lang": "",
+    "form_answers": ""
+  },
+  "notes": [
+    "Консалтинговая модель",
+    "17.12.2026: Дмитрий уточнил: по консалтинговому опыту проходит (10+ лет в интеграторах), блокеры - GCP и sales на английском C2. Вердикт \"в архив\".",
+    "2026-12-19: всплыла снова в ленте hirify h81932 (id 1193654)"
+  ],
+  "archived_at": "17.12.2026",
+  "reason": "не проходим по GCP и по сути продажи на английском (нужен C2); консалтинговый опыт - проходим (10+ лет в интеграторах)",
+  "claimed_by": "razbor-chat1"
+}

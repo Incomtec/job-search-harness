@@ -1,0 +1,65 @@
+{
+  "title": "Software Engineering Director",
+  "company": "Canonical",
+  "sources": [
+    "https://hirify.me/jobs/265521-software-engineering-director"
+  ],
+  "hirify_id": 265521,
+  "added_at": "2026-12-08",
+  "status": "закрыто",
+  "stage_dates": {},
+  "contacts": [
+    {
+      "name": "Canonical",
+      "role": "Внешняя форма отклика",
+      "contact": "https://canonical.com/careers/5211861"
+    },
+    {
+      "name": "Canonical",
+      "role": "LinkedIn компании",
+      "contact": "https://www.linkedin.com/company/canonical/people/"
+    }
+  ],
+  "vacancy": {
+    "salary": "не указана",
+    "location": "Удаленка worldwide, 2 командировки в год",
+    "format": "remote",
+    "employment": "fulltime",
+    "apply": {
+      "channel": "form",
+      "contact": "https://canonical.com/careers/5211861"
+    },
+    "requirements": "10+ лет руководства инженерией, Linux, найм и развитие инженеров, распределенные команды",
+    "full_text": "Text:\n\n/\n\nTL;DR\n\nSoftware Engineering Director (Engineering Management): Leading multiple engineering teams across time zones with an accent on managing engineering managers and staff engineers, driving high-quality software development and organizational practices. Focus on setting high standards, coaching, mentoring, and ensuring team productivity and delivery in a remote, global environment.\n\nLocation: **Remote, worldwide with required global travel twice per year**\n\n### Company\n\nCanonical is a pioneering tech firm known for Ubuntu and leading open source projects in AI, IoT, and cloud, operating as a remote-first company since 2004.\n\n### What you will do\n\n*   Lead multiple engineering teams ranging from graduate to senior levels\n*   Develop engineering managers and maintain company culture\n*   Hire staff engineers for specialized roles like performance and quality\n*   Coach, mentor, and provide career development feedback\n*   Implement and defend disciplined engineering processes and benchmarks\n*   Collaborate with leadership and represent products to stakeholders\n\n### Requirements\n\n*   **Excellent English communication skills required**\n*   **Extensive management experience with high expectations**\n*   **Outstanding Linux-based software engineering background**\n*   **Ability to travel globally twice a year for up to two weeks**\n*   Undergraduate degree in Computer Science or STEM or equivalent experience\n*   Experience leading, coaching, and mentoring software developers\n\n### Nice to have\n\n*   Developer advocacy or community leadership experience\n*   Open source community engagement\n*   Operations and system administration experience\n*   Performance engineering and security experience\n\n### Culture & Benefits\n\n*   Distributed work environment with biannual in-person team sprints\n*   Personal learning and development budget of USD 2,000 per year\n*   Annual compensation review and performance-driven bonus\n*   Annual holiday, maternity and paternity leave\n*   Employee Assistance Programme and travel upgrades for company events"
+  },
+  "company_info": "Canonical - компания за Ubuntu, fully remote, глобальная команда. Из текста вакансии. LinkedIn компании: https://www.linkedin.com/company/canonical/people/",
+  "analysis": {
+    "score": 5,
+    "green_flags": [
+      "Полная удаленка worldwide - реально из РФ (Canonical исторически нанимает глобально)",
+      "Руководство через менеджеров, найм и культура - точный профиль (2-3% текучесть в IYNO)",
+      "Сильный инженерный бренд"
+    ],
+    "red_flags": [
+      "Очень высокий бар Canonical (многоэтапные интервью, тесты)",
+      "Зарплата в Canonical традиционно умеренная для рынка - может не дотянуть до цели",
+      "Без AI-фокуса - меньше совпадение с позиционированием"
+    ],
+    "pitfalls": [
+      "Процесс найма Canonical длинный и формализованный - инвестиция времени"
+    ],
+    "salary_estimate": "Не указана; Engineering Director в Canonical ориентировочно $130-180k/год (по публичным вилкам компании)",
+    "cover_letter": "Hi Canonical team,\n\nI have led engineering organizations for over a decade - teams of up to 150 people, through managers, with a strong culture of hiring, coaching and career development (2-3% attrition at IYNO against the market's double digits). My engineering foundation is Linux-based systems work: from real-time trading platforms to cloud migrations with zero downtime. I set disciplined engineering processes and quality benchmarks, and I defend them with data. Distributed, remote-first leadership across time zones is how I have worked for the last six years.\n\nLinkedIn: https://www.linkedin.com/in/dmitry-samovaroff/\nTelegram: @DSamovaroff",
+    "cover_letter_lang": "en",
+    "form_answers": "Full name: Dmitry Samovaroff\nEmail: d.samovaroff@gmail.com\nPhone: +7 915 484-67-46\nTelegram: @DSamovaroff\nLinkedIn: https://www.linkedin.com/in/dmitry-samovaroff/\nLocation: Moscow, Russia; open to relocation\nEnglish: B2-C1\nAvailability: almost immediately; no notice period\nResume: attach resume/DSamovaroff-CTO-CV.pdf\nПоля и вопросы формы:\nSearch: No verified answer to this question is recorded in my profile.\nFirst Name: Dmitry\nLast Name: Samovaroff\nEmail: d.samovaroff@gmail.com\nPhone: +7 915 484-67-46\nResume: Attach resume/DSamovaroff-CTO-CV.pdf\nCover Letter: Hi Canonical team,\n\nI have led engineering organizations for over a decade - teams of up to 150 people, through managers, with a strong culture of hiring, coaching and career development (2-3% attrition at IYNO against the market's double digits). My engineering foundation is Linux-based systems work: from real-time trading platforms to cloud migrations with zero downtime. I set disciplined engineering processes and quality benchmarks, and I defend them with data. Distributed, remote-first leadership across time zones is how I have worked for the last six years.\n\nLinkedIn: https://www.linkedin.com/in/dmitry-samovaroff/\nTelegram: @DSamovaroff\nDuring this application process I agree to use only my own words. I understand that plagiarism, the use of AI or other generated content will disqualify my application.: No verified answer to this question is recorded in my profile.\nIn which programming languages would you consider yourself an expert capable of setting an example for the team when subtle or tricky dynamics are at play, to ensure performance, correctness, test depth or memory efficiency?: No verified answer to this question is recorded in my profile.\nIn which of your employers did you feel you progressed the most in your career? What did you learn there, and how were you recognised? Outline the way promotion grew your responsibility there.: IYNO. I took over an early, unstable platform as CTO and rebuilt its architecture, delivery system and engineering organization. Throughput increased 2000x, the user base grew 39x and reliability tripled. My responsibility expanded across architecture, operations, AI, budgets and an organization of up to 48 in-house engineers and 150 people including external staff.\nWhat experience has been most beneficial to you in growing your confidence as a manager?: Building and developing leaders at IYNO and TOP CASE was most valuable. I managed five cross-functional teams at TOP CASE and later scaled IYNO while reducing attrition to 2-3% through motivation and development programs. Feedback from 360-degree reviews most often described me as an effective leader and innovator.\nWhat has been your greatest span of control (number of people reporting up to you directly and through your reports) and which different functions were represented in that span?: Up to 150 people including external staff, with 48 in-house employees at IYNO. The scope covered engineering, architecture, data/AI and delivery. The exact number of direct reports is not separately recorded in my current CV.\nHow did you perform in mathematics at high school?: My high-school mathematics result is not recorded in my current CV.\nHow did you perform in your native language at high school?: My high-school Russian-language result is not recorded in my current CV.\nPlease share your rationale or evidence for the high school performance selections above. Make reference to provincial, state or nation-wide scoring systems, rankings, or recognition awards, or to competitive or selective college entrance results such as SAT or ACT scores, JAMB, matriculation results, IB results etc. We recognise every system is different but we will ask you to justify your selections above.: No verified answer to this question is recorded in my profile.\nWhat was your bachelor's university degree result, or expected result if you have not yet graduated? Please include the grading system to help us understand your result e.g. ‘85 out of 100’, ‘2:1 (Grading system: first class, 2:1, 2:2, third class)’ or ‘GPA score of 3.8/4.0 (predicted)’. We have hired outstanding individuals who did not attend or complete university. If this describes you, please continue with your application and enter ‘no degree’.: The bachelor-degree result and grading scale are not recorded in my current CV. I hold a master's degree in Information Technology from Yaroslavl State University, awarded in 2002.\nWe require all colleagues to meet in person 2-4 times a year, at internal company events lasting between 1-2 weeks. We try to pick new and interesting locations that will likely require international travel and entry requirement visas and vaccinations. Are you willing and able to commit to this?: Moscow, Russia; open to relocation.\nWebsite: https://www.linkedin.com/in/dmitry-samovaroff/\nLinkedIn Profile: https://www.linkedin.com/in/dmitry-samovaroff/\nPlease confirm that you have read and agree to Canonical's Recruitment Privacy Notice and Privacy Policy.: I consent to personal-data processing for this application.\nIn which country do you currently work?: Russia\nIn the past ten years, looking only at the time since you graduated your first undergraduate degree, how many companies have you worked for?: No verified answer to this question is recorded in my profile.\nWhich gender do you identify as?: Prefer not to say\nPlease indicate your nationality:: No verified answer to this question is recorded in my profile.\nPlease indicate your race or ethnicity:: Prefer not to say\nСопроводительное письмо:\nHi Canonical team,\n\nI have led engineering organizations for over a decade - teams of up to 150 people, through managers, with a strong culture of hiring, coaching and career development (2-3% attrition at IYNO against the market's double digits). My engineering foundation is Linux-based systems work: from real-time trading platforms to cloud migrations with zero downtime. I set disciplined engineering processes and quality benchmarks, and I defend them with data. Distributed, remote-first leadership across time zones is how I have worked for the last six years.\n\nLinkedIn: https://www.linkedin.com/in/dmitry-samovaroff/\nTelegram: @DSamovaroff"
+  },
+  "notes": [
+    "14.12.2026: канал отклика и доступные контакты раскрыты через Hirify; автоматический отклик не отправлялся.",
+    "14.12.2026: внешняя форма проверена, подготовлены ответы на доступные поля; автоматический отклик не отправлялся.",
+    "17.12.2026: вердикт Дмитрия: в архив, требование Linux-based engineering background не закрыто.",
+    "2026-12-19: всплыла снова в ленте hirify h81932 (id 265521)"
+  ],
+  "archived_at": "17.12.2026",
+  "reason": "не прохожу по требованиям: outstanding Linux-based engineering background",
+  "claimed_by": "razbor-chat1"
+}

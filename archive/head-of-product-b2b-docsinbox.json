@@ -1,0 +1,44 @@
+{
+  "title": "СРО / Head of Product (B2B)",
+  "company": "Доксинбокс (DocsInBox)",
+  "sources": [
+    "https://hirify.me/jobs/1398380-head-of-product-b2b-saas"
+  ],
+  "added_at": "2026-12-19",
+  "status": "закрыто",
+  "claimed_by": "",
+  "stage_dates": {},
+  "contacts": [],
+  "vacancy": {
+    "salary": "не указана (оклад + бонус)",
+    "location": "Санкт-Петербург / удаленно по РФ",
+    "format": "remote",
+    "employment": "fulltime",
+    "apply": {
+      "channel": "hirify",
+      "contact": "https://hirify.me/jobs/1398380-head-of-product-b2b-saas"
+    },
+    "requirements": "CPO/Head of Product/Lead Product с зоной за несколько продуктов; 6+ лет в продуктовом B2B IT; ответственность за денежную метрику направления",
+    "full_text": "DocsInBox - B2B SaaS для ресторанного бизнеса (госсервисы, документооборот, закупки; 15 000+ ресторанов, 10 лет). СРО/Head of Product: стратегия гостеха, контроль стоимости/выручки/инвестиций по направлениям, рост MRR и доли рынка, снижение churn, координация PO-экспертов, подчинение CEO. Требования: CPO/Head of Product опыт, 6+ лет, ответственность за стратегию и денежную метрику, AI-инструменты. Офис в СПб или удаленка, ТК РФ.",
+    "published_at": "2026-11-11T13:16:50"
+  },
+  "company_info": "",
+  "hirify_id": 1398380,
+  "analysis": {
+    "score": 0,
+    "green_flags": [],
+    "red_flags": [
+      "Чисто продуктовая роль без engineering-мандата (rating 0)"
+    ],
+    "pitfalls": [],
+    "salary_estimate": "",
+    "cover_letter": "",
+    "cover_letter_lang": "",
+    "form_answers": ""
+  },
+  "notes": [
+    "19.12.2026: прогон hirify. Анализ: rating 0 -> archive."
+  ],
+  "archived_at": "2026-12-19",
+  "reason": "rating 0: чисто продуктовая роль без ответственности за engineering"
+}

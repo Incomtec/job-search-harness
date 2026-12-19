@@ -1,0 +1,46 @@
+{
+  "title": "VP Engineering",
+  "company": "iSpot.tv",
+  "sources": [
+    "https://hirify.me/jobs/1077692-vp-engineering"
+  ],
+  "hirify_id": 1077692,
+  "added_at": "2026-12-08",
+  "status": "закрыто",
+  "stage_dates": {},
+  "contacts": [],
+  "vacancy": {
+    "salary": "не указана",
+    "location": "US",
+    "format": "",
+    "employment": "fulltime",
+    "apply": {
+      "channel": "hirify",
+      "contact": "https://hirify.me/jobs/1077692-vp-engineering"
+    },
+    "requirements": "не указаны",
+    "full_text": "Text:\n\n/\n\nTL;DR\n\nVP, Engineering (AI): Leading engineering execution and AI innovation across a data-intensive advertising measurement SaaS platform with an accent on scalable systems, customer-facing AI capabilities, and organizational leadership. Focus on building reliable data pipelines and services, productionizing machine learning and agentic workflows, and translating product strategy into measurable customer and business outcomes.\n\nLocation: **Bellevue, WA, United States**. Hybrid schedule of 1-3 office days per week for employees near the Bellevue or New York offices; fully remote work is available for eligible employees located farther from company offices. **Applicants must already be authorized to work in the United States.**\n\nTarget cash compensation: **$226,300-$296,450 USD annually**, including base salary, variable commission for eligible roles, and annual bonus targets.\n\n### Company\n\nhirify.global develops advertising measurement technology for brands, agencies, publishers, and platforms across linear, streaming, and digital ecosystems.\n\n### What you will do\n\n*   Own engineering execution, delivery quality, reliability, and cost across the Creative, Audience, and Outcomes product portfolio.\n*   Define technical direction and architectural standards for scalable, secure systems, data pipelines, services, and customer-facing applications.\n*   Lead the development and commercialization of AI capabilities, including generative AI, agentic systems, machine learning, creative intelligence, audience measurement, and outcome attribution.\n*   Build and develop engineering and AI organizations through hiring, performance management, succession planning, and talent development.\n*   Partner with Product Management, Data Science, Platform, and Go-to-Market teams to establish roadmaps, productionize models, and deliver measurable customer value.\n*   Drive operational excellence across incident response, observability, data quality, security, privacy, governance, cloud spend, and engineering metrics.\n\n### Requirements\n\n*   Bachelor’s degree in Computer Science, Engineering, Data Science, or a related technical field.\n*   15+ years of technology leadership experience, including 5+ years leading engineering organizations through managers.\n*   Experience shipping and operating large-scale, data-intensive SaaS products in production.\n*   Strong background in distributed systems, cloud infrastructure, modern data platforms, data pipelines, AI, machine learning, and customer-facing technology.\n*   Experience leading cross-functional organizations across engineering, product management, and data science while remaining technically hands-on.\n*   **Current United States work authorization is required; visa sponsorship and transfer of employment visa sponsorship are not available.**\n\n### Nice to have\n\n*   Experience in advertising technology, media measurement, marketing technology, or consumer insights.\n*   Experience with streaming ingestion, data warehousing, identity resolution, MLOps, cloud-native AI platforms, or agentic AI systems in production.\n*   Experience leading platform migrations, replatforming, post-acquisition technical integration, or creating AI-enabled products and revenue streams.\n*   Advanced technical degree.\n\n### Culture & Benefits\n\n*   Hybrid and flexible workplace options based on location and work responsibilities.\n*   Full-time employees are eligible for standard benefits and participation in the company equity plan.\n*   Leadership culture combines organizational ownership with hands-on architecture review, prototyping, incident response, and technical evaluation.\n*   Compensation packages may include base salary, variable commission, annual bonus targets, equity, and pre-approved overtime for non-exempt roles."
+  },
+  "company_info": "iSpot.tv - измерение ТВ-рекламы. Из текста вакансии.",
+  "analysis": {
+    "score": 2,
+    "green_flags": [
+      "Роль относится к управленческому IT-треку; итоговый рейтинг отражает перечисленные красные флаги."
+    ],
+    "red_flags": [
+      "Явно указано: US work authorization required, no sponsorship - блокер"
+    ],
+    "pitfalls": "",
+    "salary_estimate": "",
+    "cover_letter": "",
+    "cover_letter_lang": "",
+    "form_answers": ""
+  },
+  "notes": [
+    "US-авторизация, без спонсорства",
+    "17.12.2026: разбор razbor-chat3 - в архив по правилу (US-remote, не worldwide)."
+  ],
+  "archived_at": "2026-12-17",
+  "reason": "отклонено при разборе: удаленка только при наличии US work authorization, спонсорства нет - блокер по правилу США",
+  "claimed_by": "razbor-chat3"
+}

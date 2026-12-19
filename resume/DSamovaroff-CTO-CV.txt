@@ -1,0 +1,130 @@
+Dmitry Samovaroff 
+Chief Technology Officer (CTO)
+d.samovaroff@gmail.com  |  Telegram: @DSamovaroff  |  +7 915 484-67-46
+linkedin.com/in/dmitry-samovaroff  |  Open to relocation
+SUMMARY 
+“The most business-oriented CTO I've ever seen” - Anastasia Morozova, CEO at IYNO, ex‑Head of Autodesk CIS
+“Turns chaos into order and complex tasks into clear solutions” - Ekaterina Dzhabarova, G-Tech
+“Global vision of the software development and IT systems market” - Varvara Posokhova, Kontur
+11+ years in CTO and CIO roles. Platforms for 100M+ users, systems with transactions of hundreds of billions of 
+dollars per year. Teams of 150+ people, budgets $7M+. FinTech, GovTech, Retail, AgriTech, ConTech - from 
+startup to federal scale.
+I always take into work the most effective things on the market: microservices, digital twins, distributed 
+databases. And today this is, of course, AI/ML. In products: LLM solutions with RAG and AI agents, ML models on 
+satellite and IoT data. In development: AI-native SDLC with agents, spec-driven approach and LLMOps quality 
+contour (evals, observability, inference cost control), which made delivery faster by 24%.
+Every pain of the team I lived through on my own skin: wrote code myself, brought fallen prod back up, and once 
+even tested whole night before release. Because of this I find solutions where company gets result and team does 
+not burn out.
+In 360° reviews colleagues most often called me de facto leader and innovator, and noted my effectiveness and 
+honesty.
+WORK EXPERIENCE 
+IYNO — Chief Technology Officer (CTO) 
+Remote | 03/2022 - Present
+Tech startup: cloud BIM platform for construction project management. Took over development on early, unstable 
+stage: team needed to be rebuilt, product was not ready for market yet. Rebuilt architecture, organization and 
+delivery process, brought platform through growth phase to production operation at enterprise clients.
+Key achievements:
+-High-load low-latency real-time platform: 1000+ RPS per user, up to 5 GB of data per session. Throughput 
+x2000, user base x39, reliability +300%.
+-Embedded AI into product: LLM processing of construction documentation on RAG, AI analytics on project 
+data, recommendation systems.
+-Built AI-native SDLC on all stages: AI-assisted analytics and formalization of requirements into specifications, 
+spec-driven development with AI agents, independent test autogeneration and AI code review in CI/CD, 
+automatic updating of documentation, LLM assistant on first line of helpdesk.
+-Designed streaming and data core (Kafka, Redis Streams, ClickHouse, Spark) with multi-zone autoscaling and 
+fault tolerance; personally wrote latency-critical services on Go.
+-Migrated platform from AWS to Yandex.Cloud without downtime (Kubernetes, Terraform, GitOps).
+-Reduced release cycles by 40% and infrastructure costs by ~15%.
+-Led team of up to 48 people in staff and ~150 with outstaff on peak; reduced attrition to 2-3% through own 
+motivation programs IYNO.Thanks and IYNO.Incubator.
+Stack: Go, Node.js, Nest.js, Python, React, PostgreSQL, Kafka, Redis Streams, ClickHouse, Spark, Superset, 
+Kubernetes, Terraform, AWS, Yandex.Cloud, LLM, RAG, AI agents, GitHub/GitLab, Jira, PCI DSS, GDPR.
+
+
+AgroDigital — Founding CTO / Head of Development 
+Remote | 09/2018 - 02/2022
+As a Founding Core Team member built AgriTech startup from zero - from product strategy to whole development: 
+architecture, processes, team, delivery from MVP to full platform. Platform united IoT telemetry, satellite and drone 
+imagery and corporate systems into one digital contour for agribusiness and reduced operational costs of clients 
+by 15%.
+Key achievements:
+-Distributed event-driven platform: receiving and processing data in real time from dozens of heterogeneous 
+sources - IoT sensors, satellite and drone imagery, weather data, geodata, ERP .
+-Built geospatial pipeline which processes over 500 TB of multispectral imagery per season.
+-Brought to production ML models on satellite and drone imagery with ~85% accuracy: crop classification, NDVI 
+calculation, diagnostics of diseases and pests, yield forecast.
+-Built hybrid in-house/outsource delivery model with engineering practices from first day: CI/CD, IaC, 
+observability, SLA/SLO.
+-Launched module of electronic interaction with regional agriculture authorities, connected through it ~1,500 
+farms and turned this channel into entry point for other products of platform.
+-In two months conducted technical and product due diligence of 8 startups for M&A; two of them were 
+acquired and integrated into business.
+Stack: Java/Kotlin, Go, Python, Node.js, React, Swift, PostgreSQL/PostGIS, RabbitMQ, Redis Streams, Spark, 
+Kubernetes, Terraform, Yandex.Cloud, GCP , GitLab, Jira, ML, Computer Vision. 
+Bain & Company — Expert Consultant (Project-based) 
+Moscow | 06/2018 - 11/2018
+Consulted Aeroflot on transformation of IT and operating model. Worked directly with top and middle 
+management: connected technology strategy with business strategy and brought order into development 
+management.
+Key achievements:
+-Designed target operating model for IT: architecture standards, distribution of responsibility, planning and 
+control of technology initiatives.
+-Linked platform and team KPIs and SLO/SLIs to the airline's operational metrics.
+-Raised release predictability by ~25% and reduced incident response time by ~18% through scaling of Agile 
+and reducing of cross-team dependencies.
+Focus: Target Operating Model, IT Strategy, KPI/SLO Design, Agile, Tech Debt Management 
+TOP CASE — Head of Innovation 
+Moscow | 03/2014 - 05/2018
+Built department of innovative development: five cross-functional teams (50-60 specialists) and full delivery cycle. 
+Was responsible for customer development and architecture of strategic initiatives in GovTech and enterprise.
+Key achievements:
+-Designed and developed state information system "Unified Information Environment" for the Federal Treasury.
+-Developed modules of the Unified Procurement Information System (zakupki.gov.ru): capital repair, catalog of 
+goods, works and services, supplier account - on platform with 3M+ tenders and 20+ trillion rubles per year, 
+200,000+ customers and peaks of 1500+ RPS.
+-Built guide booking service on Uber model: fixed tariffs and matching in real time.
+-Owned project economics across the portfolio: cost models, contract pricing, margin and payback control.
+Stack: Java, React/Vue.js, PostgreSQL, RabbitMQ, Redis, Bitbucket, Jira
+
+
+AT Consulting — Head of Architecture & Technology Support 
+Moscow | 09/2011 - 03/2014
+Led architecture and technology strategy of Russian E-Government systems on TOGAF and GOST 34 standards, 
+conducted expert review of key technical decisions.
+Key achievements:
+-Architected core of E-Government infrastructure - gosuslugi.ru, ESIA, SMEV: national identity and interagency 
+backbone for 10M+ citizens at that time, with 1M+ authentications per day.
+-Designed and modernized EGISZ (Unified State Healthcare Information System) and its integration subsystem.
+-Co-authored Concept of E-Government Development for the Ministry of Communications (now Ministry of 
+Digital Development).
+-Introduced event-driven architecture and concept of cloud digital signature into state infrastructure.
+Stack: Java, Oracle, Spring, PL/SQL, SOAP/REST, XML/XSD, SOA, ESB, BPMN, TOGAF , PKI 
+LANIT — System Architect 
+Moscow | 04/2010 - 09/2011
+Designed large federal IT systems. Led architecture and integration of zakupki.gov.ru, national public procurement 
+portal, ensuring interoperability with the Federal Treasury, Federal Antimonopoly Service (FAS) and major 
+electronic trading platforms.
+Key achievements:
+-Designed core architecture of EMIAS, Unified Medical Information and Analytical System of Moscow - today it 
+is 660+ clinics, 5M+ patients and 500,000+ doctor appointments per day.
+-Designed integration of zakupki.gov.ru with electronic trading platforms under 94/44-FZ and 223-FZ 
+procurement laws - on platform with 200,000+ customers and thousands of requests per second.
+-Built "Control" system for FAS Russia and offline client for zakupki.gov.ru.
+Stack: Java, Oracle, PL/SQL, Spring, SOAP/REST, XML/XSD, SOA, ESB
+PREVIOUS EXPERIENCE 
+Chief System Architect, Granit-Center (2006-2010) — GovTech. Procurement and city management information 
+systems for Moscow authorities; integration architecture, BPEL process design, lead of architecture team.
+System Architect, Svyaznoy-Zagruzka (2005-2006) — Mobile VAS. Premium-SMS and paid content platform of 
+national scale: ~30M paid transactions per month, peaks ~500 messages per second in mass campaigns, 
+real‑money mechanics, integrations with operators and content providers (Java, .NET).
+.NET Developer, IIG / Netreflector / AVM (2000-2005) — FinTech / SaaS. Credit and operational risk 
+management systems for Alfa-Bank; supply portal for P&G; LiveOffice - full cloud office with collaboration 
+and remote access to applications, 5+ years ahead of Google Workspace. Built high-load trading platform 
+for Moscow Exchange (MICEX): real-time quotes and order processing designed for hundreds of operations 
+per second at peak and thousands of price updates per second (Delphi).
+EDUCATION 
+Master's Degree in Information Technology — Yaroslavl State University, 2002
+CERTIFICATIONS & TRAINING 
+-Data Science, Neural Networks, Machine Learning and AI - University of Artificial Intelligence, 2023
+-Information Security & Technical Protection of Confidential Information (504 hours) - CBI Training Center, 2020

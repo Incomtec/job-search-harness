@@ -1,0 +1,41 @@
+{
+  "title": "Founding Product Manager (AI)",
+  "company": "noname",
+  "sources": [
+    "https://hirify.me/jobs/447756"
+  ],
+  "hirify_id": 447756,
+  "added_at": "2026-12-14",
+  "status": "закрыто",
+  "stage_dates": {},
+  "contacts": [],
+  "vacancy": {
+    "salary": "",
+    "location": "не указана",
+    "format": "",
+    "employment": "fulltime",
+    "apply": {
+      "channel": "hirify",
+      "contact": "https://hirify.me/jobs/447756"
+    },
+    "requirements": "* Proven experience solving open-ended problems in early-stage (0 to 1) startup environments. * Ability to identify critical customer problems and implement solutions with little to no supervision. * Strong background in technical product management, including backlog management and feature prioritization. * Understanding of enterprise security and compliance requirements relevant to insurance. * Excellent communication skills for interviewing users and SMEs to document requirements.",
+    "full_text": "Text:\n\n/\n\nTL;DR\n\nFounding Product Manager (AI): Building AI agents for P&C insurance carriers to automate and optimize claims auditing with an accent on 0->1 product development and defining industry ontologies. Focus on solving enterprise-grade challenges, managing technical requirements for complex AI systems, and translating real-world industry pain into scalable, high-value product features.\n\n### Company\n\nhirify.global is an early-stage startup building AI-native operating layers for insurance carriers to transform how they manage risk, audits, and claims.\n\n### What you will do\n\n*   Define and execute the product roadmap from 0 to 1, focusing on AI agent-driven workflows for claims and premium auditing.\n*   Work directly with founders, engineers, and enterprise customers to translate complex industry pain points into shippable product specs.\n*   Model industry ontologies and integrate with existing carrier systems and standard operating procedures.\n*   Own the product strategy and feature prioritization while maintaining close alignment with business goals.\n*   Collaborate with product design and engineering to ensure security, compliance (SOC2), and data partitioning requirements are met.\n\n### Requirements\n\n*   Proven experience solving open-ended problems in early-stage (0 to 1) startup environments.\n*   Ability to identify critical customer problems and implement solutions with little to no supervision.\n*   Strong background in technical product management, including backlog management and feature prioritization.\n*   Understanding of enterprise security and compliance requirements relevant to insurance.\n*   Excellent communication skills for interviewing users and SMEs to document requirements.\n\n### Nice to have\n\n*   Deep experience in P&C insurance claims or claims auditing.\n*   Comfortable working with large unstructured data files including documents, notes, and media.\n\n### Culture & Benefits\n\n*   Competitive compensation package with stock options.\n*   Comprehensive health insurance coverage.\n*   Flexible Paid Time Off (PTO) policy.\n*   Access to AI tooling and productivity add-ons of choice.\n*   High-ownership environment valuing autonomy, experimentation, and growth."
+  },
+  "company_info": "Название работодателя не раскрыто в доступном описании. По тексту вакансии: Founding Product Manager (AI): Building AI agents for P&C insurance carriers to automate and optimize claims auditing with an accent on 0->1 product development and defining industry ontologies. Focus on solving enterprise-grade challenges, managing technical requirements for complex AI systems, and translating real-world industry pain into scalable, high-value product features.",
+  "analysis": {
+    "score": "",
+    "green_flags": [],
+    "red_flags": [],
+    "pitfalls": [],
+    "salary_estimate": "",
+    "cover_letter": "",
+    "cover_letter_lang": "",
+    "form_answers": ""
+  },
+  "notes": [
+    "14.12.2026: собрано из Hirify feeds [81932]; полный текст сохранен.",
+    "2026-12-19: всплыла снова в ленте hirify h81932 (id 447756)"
+  ],
+  "archived_at": "2026-12-14",
+  "reason": "Нецелевой уровень Founding Product Manager."
+}

@@ -1,0 +1,44 @@
+{
+  "title": "Head of Product",
+  "company": "Т-Банк",
+  "sources": [
+    "https://hirify.me/jobs/1607756-head-of-product"
+  ],
+  "added_at": "2026-12-19",
+  "status": "закрыто",
+  "claimed_by": "",
+  "stage_dates": {},
+  "contacts": [],
+  "vacancy": {
+    "salary": "не указана",
+    "location": "Россия",
+    "format": "unknown",
+    "employment": "fulltime",
+    "apply": {
+      "channel": "hirify",
+      "contact": "https://hirify.me/jobs/1607756-head-of-product"
+    },
+    "requirements": "Управление несколькими продуктовыми командами и продуктовыми лидерами; ответственность за финансовые результаты; масштабирование продуктов",
+    "full_text": "Head of Product в Т-Банк: два продукта - онлайн-бухгалтерия и налоговый аутсорсинг (лидирующие позиции на рынке). Задачи: продуктовая стратегия, P&L направления, управление тремя продуктовыми лидерами. Требования: опыт управления несколькими продуктовыми командами, ответственность за финрезультаты, кейсы масштабирования. Вакансия-карточка из Telegram, контакт рекрутера зашифрован.",
+    "published_at": "2026-12-14T11:01:12"
+  },
+  "company_info": "",
+  "hirify_id": 1607756,
+  "analysis": {
+    "score": 0,
+    "green_flags": [],
+    "red_flags": [
+      "Чисто продуктовая роль без engineering-мандата (rating 0)"
+    ],
+    "pitfalls": [],
+    "salary_estimate": "",
+    "cover_letter": "",
+    "cover_letter_lang": "",
+    "form_answers": ""
+  },
+  "notes": [
+    "19.12.2026: прогон hirify. Анализ: rating 0 -> archive."
+  ],
+  "archived_at": "2026-12-19",
+  "reason": "rating 0: чисто продуктовая роль без ответственности за engineering"
+}

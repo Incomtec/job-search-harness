@@ -1,0 +1,69 @@
+{
+  "title": "VP Engineering (FinTech)",
+  "company": "Consortia",
+  "sources": [
+    "https://hirify.me/jobs/1574022",
+    "https://hirify.me/jobs/1574021"
+  ],
+  "hirify_id": 1574022,
+  "added_at": "2026-12-14",
+  "status": "откликнулся",
+  "stage_dates": {
+    "откликнулся": "2026-12-17"
+  },
+  "contacts": [
+    {
+      "name": "Consortia",
+      "role": "Внешняя форма отклика",
+      "contact": "https://consortia.com/jobs/vp-engineering-j16468"
+    },
+    {
+      "name": "Consortia",
+      "role": "LinkedIn компании",
+      "contact": "https://www.linkedin.com/company/consortiagroup"
+    }
+  ],
+  "vacancy": {
+    "salary": "£110,000-£130,000 per annum",
+    "location": "London, United Kingdom; the listing states on-site work and also offers fully remote work during and after Covid.",
+    "format": "remote",
+    "employment": "fulltime",
+    "apply": {
+      "channel": "form",
+      "contact": "https://consortia.com/jobs/vp-engineering-j16468"
+    },
+    "requirements": "* Experience scaling development teams in a startup. * FinTech understanding or experience. * Experience working on emerging markets. * You do not need to meet every listed requirement to apply.",
+    "full_text": "Text:\n\nHirify AI/Original \n\nTL;DR\n\nVP Engineering (FinTech): Scaling the engineering team and improving financial technology products that aim to improve lives in less-developed countries with an accent on team growth, feature delivery, maintenance efficiency, and architecture. Focus on guiding developers through shipping new features, reducing maintenance effort, solidifying the existing architecture, and working across technical and non-technical teams.\n\nLocation: **London, United Kingdom**; the listing states on-site work and also offers fully remote work during and after Covid.\n\nSalary: £110,000-£130,000 per annum\n\n### Company\n\nhirify.global is a FinTech company focused on improving the lives of people in less-developed countries.\n\n### What you will do\n\n*   Scale the engineering team and collaborate with technical and non-technical members of the company.\n*   Guide the development team through shipping new features.\n*   Improve the time spent on maintenance.\n*   Solidify the existing architecture.\n\n### Requirements\n\n*   Experience scaling development teams in a startup.\n*   FinTech understanding or experience.\n*   Experience working on emerging markets.\n*   You do not need to meet every listed requirement to apply.\n\n### Culture & Benefits\n\n*   Permanent position.\n*   On-site work in London is stated, with the freedom to work fully remotely during and after Covid.\n*   Salary of £110,000-£130,000 per annum."
+  },
+  "company_info": "При раскрытии контакта Hirify указана компания Consortia. Название работодателя не раскрыто в доступном описании. По тексту вакансии: VP Engineering (FinTech): Scaling the engineering team and improving financial technology products that aim to improve lives in less-developed countries with an accent on team growth, feature delivery, maintenance efficiency, and architecture. Focus on guiding developers through shipping new features, reducing maintenance effort, solidifying the existing architecture, and working across technical and non-technical teams. LinkedIn компании: https://www.linkedin.com/company/consortiagroup",
+  "analysis": {
+    "score": 5,
+    "green_flags": [
+      "Целевой управленческий уровень и прямое пересечение с технологическим или продуктовым лидерством.",
+      "В профиле есть production AI, построение команд, масштабные платформы и измеримые результаты трансформации."
+    ],
+    "red_flags": [
+      "Описание противоречиво сочетает London on-site и формулировку про remote после Covid; актуальность нужно проверить."
+    ],
+    "pitfalls": [
+      "Перед откликом или первым звонком проверить географию оформления, компенсацию и фактический масштаб полномочий."
+    ],
+    "salary_estimate": "В вакансии указано: £110,000-£130,000 per annum. Это условие из публикации; порядок выплат и gross/net нужно подтвердить у работодателя.",
+    "cover_letter": "Hi,\n\nI have led engineering teams of up to 150 people and built transaction-heavy systems. At TOP CASE I developed zakupki.gov.ru modules processing RUB 20+ trillion annually at 1500+ RPS peaks. At IYNO I rebuilt a high-load platform and its delivery system.\n\nOur AI-native SDLC cut release cycles by 40% while reliability tripled. I combine hands-on architecture, PCI DSS experience and disciplined operations with pragmatic adoption of AI in coding, testing and review.\n\nLinkedIn: https://www.linkedin.com/in/dmitry-samovaroff/\nTelegram: @DSamovaroff",
+    "cover_letter_lang": "en",
+    "form_answers": "Full name: Dmitry Samovaroff\nEmail: d.samovaroff@gmail.com\nPhone: +7 915 484-67-46\nTelegram: @DSamovaroff\nLinkedIn: https://www.linkedin.com/in/dmitry-samovaroff/\nLocation: Moscow, Russia; open to relocation\nEnglish: B2-C1\nAvailability: almost immediately; no notice period\nResume: attach resume/DSamovaroff-CTO-CV.pdf\nПоля и вопросы формы:\nFirst name *: Dmitry\nSurname *: Samovaroff\nEmail *: d.samovaroff@gmail.com\nPhone *: +7 915 484-67-46\nYour CV: Attach resume/DSamovaroff-CTO-CV.pdf\nNo CV to hand? Add your LinkedIn instead: https://www.linkedin.com/in/dmitry-samovaroff/\nExpected salary *: Employer range: £110,000-£130,000 per annum. Minimum target: equivalent of EUR 6,000 net per month.\nNo, I'd need sponsorship: No foreign work authorization is recorded in my profile; employer support may be required outside Russia.\nWhere are you based? *: Moscow, Russia; open to relocation.\nI'm open to relocating: Open to relocation before starting.\nI've read the privacy notice and agree Consortia can use my details to put me forward for suitable roles. *: I consent to personal-data processing for this application.\nI'm happy to receive email alerts from Consortia.: d.samovaroff@gmail.com\nСопроводительное письмо:\nHi,\n\nI have led engineering teams of up to 150 people and built transaction-heavy systems. At TOP CASE I developed zakupki.gov.ru modules processing RUB 20+ trillion annually at 1500+ RPS peaks. At IYNO I rebuilt a high-load platform and its delivery system.\n\nOur AI-native SDLC cut release cycles by 40% while reliability tripled. I combine hands-on architecture, PCI DSS experience and disciplined operations with pragmatic adoption of AI in coding, testing and review.\n\nLinkedIn: https://www.linkedin.com/in/dmitry-samovaroff/\nTelegram: @DSamovaroff"
+  },
+  "notes": [
+    "14.12.2026: собрано из Hirify feeds [81933]; полный текст сохранен.",
+    "14.12.2026: выполнен анализ; автоматический отклик не отправлялся.",
+    "14.12.2026: объединена повторная публикация Hirify 1574021.",
+    "14.12.2026: канал отклика и доступные контакты раскрыты через Hirify; автоматический отклик не отправлялся.",
+    "14.12.2026: внешняя форма проверена, подготовлены ответы на доступные поля; автоматический отклик не отправлялся.",
+    "17.12.2026: отклик через форму Consortia (письмо из analysis.cover_letter + ответы формы, резюме DSamovaroff-CTO-CV.pdf).",
+    "2026-12-19: всплыла снова в ленте hirify h81933 (id 1574022)",
+    "2026-12-19: всплыла снова в ленте hirify h81933 (id 1574021)"
+  ],
+  "archived_at": "",
+  "reason": "",
+  "claimed_by": "razbor-chat3"
+}

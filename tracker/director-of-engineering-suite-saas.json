@@ -1,0 +1,67 @@
+{
+  "title": "Director of Engineering Suite (SaaS)",
+  "company": "Devop.One",
+  "sources": [
+    "https://hirify.me/jobs/1595592"
+  ],
+  "hirify_id": 1595592,
+  "added_at": "2026-12-14",
+  "status": "откликнулся",
+  "stage_dates": {
+    "откликнулся": "2026-12-16"
+  },
+  "contacts": [
+    {
+      "name": "Devop.One",
+      "role": "Внешняя форма отклика",
+      "contact": "https://www.careers-page.com/devop1/job/Y6VXR8V"
+    },
+    {
+      "name": "Devop.One",
+      "role": "LinkedIn компании",
+      "contact": "https://bg.linkedin.com/company/devop1"
+    }
+  ],
+  "vacancy": {
+    "salary": "",
+    "location": "Work from home or from offices in Prague or Hamburg.",
+    "format": "",
+    "employment": "fulltime",
+    "apply": {
+      "channel": "form",
+      "contact": "https://www.careers-page.com/devop1/job/Y6VXR8V/apply"
+    },
+    "requirements": "* Proven experience managing managers of agile teams, setting goals, and ensuring successful delivery. * Software engineering background with the ability to analyze and reason about complex systems. * Understanding of the requirements for effective software delivery. * Ability to use different leadership styles and situational awareness to guide teams through complex situations. * Effective communication skills to guide and inspire teams.",
+    "full_text": "Text:\n\nHirify AI/Original \n\nTL;DR\n\nDirector of Engineering Suite (SaaS): Growing a newly formed engineering department to 20 members and owning the suite’s technology strategy, roadmap, and delivery with an accent on leadership development, recruitment, and alignment with company goals. Focus on mentoring technical leaders, guiding complex teams, monitoring delivery and processes, and ensuring consistent user experiences across products.\n\nLocation: Work from home or from offices in Prague or Hamburg.\n\n### Company\n\nhirify.global is a growing global SaaS company building a localization platform with an international team across Europe, Japan, and the Americas.\n\n### What you will do\n\n*   Grow the newly formed department to 20 team members.\n*   Own the suite department’s technology strategy and roadmap, aligning goals with company objectives through collaboration with senior management.\n*   Mentor and coach technical leaders and support their professional development.\n*   Recruit new leaders and team members.\n*   Monitor team and process health, advocate for best practices, and ensure timely product delivery with a consistent user experience.\n\n### Requirements\n\n*   Proven experience managing managers of agile teams, setting goals, and ensuring successful delivery.\n*   Software engineering background with the ability to analyze and reason about complex systems.\n*   Understanding of the requirements for effective software delivery.\n*   Ability to use different leadership styles and situational awareness to guide teams through complex situations.\n*   Effective communication skills to guide and inspire teams.\n\n### Nice to have\n\n*   First-hand experience with localization solutions and understanding of the localization domain.\n\n### Culture & Benefits\n\n*   Agile, trust-based, supportive, and open-minded work environment that encourages smart risks and respectful feedback.\n*   Flexible working hours and the opportunity to take responsibility and shape how things are done.\n*   Professional development support, online language classes, conferences, and extensive onboarding.\n*   Modern technical setup with the latest software.\n*   Regular team-building events, including summer camping and winter hiking trips.\n*   Healthy snacks, coffee, and drinks in modern central offices."
+  },
+  "company_info": "При раскрытии контакта Hirify указана компания Devop.One. Название работодателя не раскрыто в доступном описании. По тексту вакансии: Director of Engineering Suite (SaaS): Growing a newly formed engineering department to 20 members and owning the suite’s technology strategy, roadmap, and delivery with an accent on leadership development, recruitment, and alignment with company goals. Focus on mentoring technical leaders, guiding complex teams, monitoring delivery and processes, and ensuring consistent user experiences across products. LinkedIn компании: https://bg.linkedin.com/company/devop1",
+  "analysis": {
+    "score": 6,
+    "green_flags": [
+      "Целевой управленческий уровень и прямое пересечение с технологическим или продуктовым лидерством.",
+      "В профиле есть production AI, построение команд, масштабные платформы и измеримые результаты трансформации."
+    ],
+    "red_flags": [
+      "Нужно подтвердить возможность найма из текущей локации."
+    ],
+    "pitfalls": [
+      "Перед откликом или первым звонком проверить географию оформления, компенсацию и фактический масштаб полномочий."
+    ],
+    "salary_estimate": "No salary is stated. Indicative estimate for this seniority: $120,000-$220,000 gross per year, adjusted for region and company stage. This is a market estimate, not an employer range.",
+    "cover_letter": "Hi,\n\nAt IYNO I rebuilt a high-load platform and its engineering organization: throughput increased 2000x and reliability tripled. I designed the streaming core and personally wrote latency-critical Go services.\n\nI led up to 48 in-house engineers and 150 people including external staff, developing managers, architecture, code review, CI/CD and operations. Our AI-native SDLC reduced release cycles by 40%. I also migrated AWS to Yandex.Cloud with no downtime.\n\nLinkedIn: https://www.linkedin.com/in/dmitry-samovaroff/\nTelegram: @DSamovaroff",
+    "cover_letter_lang": "en",
+    "form_answers": "Full name: Dmitry Samovaroff\nEmail: d.samovaroff@gmail.com\nPhone: +7 915 484-67-46\nTelegram: @DSamovaroff\nLinkedIn: https://www.linkedin.com/in/dmitry-samovaroff/\nLocation: Moscow, Russia; open to relocation\nEnglish: B2-C1\nAvailability: almost immediately; no notice period\nResume: attach resume/DSamovaroff-CTO-CV.pdf\nПоля и вопросы формы:\n[[ field.label ]]: *: No verified answer to this question is recorded in my profile.\nChoose file: No verified answer to this question is recorded in my profile.\n[[ field.files[0].name ]]: No verified answer to this question is recorded in my profile.\nChoose files: No verified answer to this question is recorded in my profile.\n[[ field.files.length ]] [[ field.files.length === 1 ? 'file' : 'files' ]] selected: No verified answer to this question is recorded in my profile.\nI currently work here: No verified answer to this question is recorded in my profile.\n[[ answer ]]: No verified answer to this question is recorded in my profile.\nСопроводительное письмо:\nHi,\n\nAt IYNO I rebuilt a high-load platform and its engineering organization: throughput increased 2000x and reliability tripled. I designed the streaming core and personally wrote latency-critical Go services.\n\nI led up to 48 in-house engineers and 150 people including external staff, developing managers, architecture, code review, CI/CD and operations. Our AI-native SDLC reduced release cycles by 40%. I also migrated AWS to Yandex.Cloud with no downtime.\n\nLinkedIn: https://www.linkedin.com/in/dmitry-samovaroff/\nTelegram: @DSamovaroff"
+  },
+  "notes": [
+    "14.12.2026: собрано из Hirify feeds [81932, 81933]; полный текст сохранен.",
+    "14.12.2026: выполнен анализ; автоматический отклик не отправлялся.",
+    "14.12.2026: канал отклика и доступные контакты раскрыты через Hirify; автоматический отклик не отправлялся.",
+    "14.12.2026: внешняя форма проверена, подготовлены ответы на доступные поля; автоматический отклик не отправлялся.",
+    "16.12.2026: отклик через careers-page (письмо из analysis.cover_letter, резюме DSamovaroff-CTO-CV.pdf).",
+    "16.12.2026: ФАКТ ОТ ДМИТРИЯ: реальная анкета не совпала с подготовленными form_answers - форма при подготовке была прочитана шаблонно, вопросы не соответствовали.",
+    "2026-12-19: всплыла снова в ленте hirify h81932 (id 1595592)"
+  ],
+  "archived_at": "",
+  "reason": "",
+  "claimed_by": "razbor-chat3"
+}

@@ -1,0 +1,44 @@
+{
+  "title": "Директор по продукту (Ситилинк) в группу компаний MERLION",
+  "company": "MERLION",
+  "sources": [
+    "https://hirify.me/jobs/1622720-direktor-po-produktu-sitilink-v-gruppu-kompanii-merlion"
+  ],
+  "added_at": "2026-12-19",
+  "status": "закрыто",
+  "claimed_by": "",
+  "stage_dates": {},
+  "contacts": [],
+  "vacancy": {
+    "salary": "не указана",
+    "location": "Московская область (onsite)",
+    "format": "onsite",
+    "employment": "fulltime",
+    "apply": {
+      "channel": "hirify",
+      "contact": "https://hirify.me/jobs/1622720-direktor-po-produktu-sitilink-v-gruppu-kompanii-merlion"
+    },
+    "requirements": "Сильный CPO: продуктовая стратегия + технологические возможности + бизнес-цели; развитие цифровых продуктов сайта и мобильного приложения",
+    "full_text": "MERLION - крупнейший российский IT-дистрибьютор (собственные торговые марки, ретейл «Ситилинк»/«Позитроника», IT-услуги). Ищут CPO на комплексное управление развитием цифровых продуктов и сервисов сайта и мобильного приложения. Карточка вакансии из Telegram со ссылкой на hh («Лучшее на hh»), детали по ссылке.",
+    "published_at": "2026-12-16T05:01:26"
+  },
+  "company_info": "",
+  "hirify_id": 1622720,
+  "analysis": {
+    "score": 0,
+    "green_flags": [],
+    "red_flags": [
+      "Чисто продуктовая роль без engineering-мандата (rating 0)"
+    ],
+    "pitfalls": [],
+    "salary_estimate": "",
+    "cover_letter": "",
+    "cover_letter_lang": "",
+    "form_answers": ""
+  },
+  "notes": [
+    "19.12.2026: прогон hirify. Анализ: rating 0 -> archive."
+  ],
+  "archived_at": "2026-12-19",
+  "reason": "rating 0: чисто продуктовая роль без ответственности за engineering"
+}

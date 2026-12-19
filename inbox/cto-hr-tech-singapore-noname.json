@@ -1,0 +1,56 @@
+{
+  "title": "Chief Technology Officer (CTO)",
+  "company": "noname (HR tech/SaaS, работодатель под NDA)",
+  "sources": [
+    "прислана Дмитрием вручную из LinkedIn-поста рекрутера 18.12.2026"
+  ],
+  "added_at": "2026-12-18",
+  "status": "не-отлик",
+  "stage_dates": {},
+  "contacts": [
+    {
+      "name": "рекрутер (LinkedIn)",
+      "role": "Личное сообщение / CV",
+      "contact": "LinkedIn DM"
+    }
+  ],
+  "vacancy": {
+    "salary": "",
+    "location": "Сингапур",
+    "format": "не указан",
+    "employment": "fulltime",
+    "apply": {
+      "channel": "linkedin",
+      "contact": "LinkedIn DM рекрутера"
+    },
+    "requirements": "Сеньор-лидерство CTO/VP Eng/SVP; HR SaaS/HRMS/HCM/payroll или enterprise SaaS; большие распределенные engineering/R&D команды; AI/ML product development и коммерциализация; SaaS-архитектура и облака; stakeholder management",
+    "full_text": "We're Hiring | Chief Technology Officer (CTO) | Singapore. Partnering with an established international HR technology and SaaS solutions provider to identify an experienced CTO to lead next phase of technology transformation and AI-driven innovation. Strategic technology leader to shape global product and engineering direction working closely with executive leadership. Requirements: senior tech leadership (CTO/VP Eng/SVP); strong background in HR SaaS, HRMS, HCM, payroll technology or enterprise SaaS platforms; proven experience managing large geographically distributed engineering and R&D teams; demonstrated success in AI/ML product development, AI commercialisation and technology transformation; strong expertise in SaaS architecture, cloud technologies and product engineering; excellent stakeholder management skills. Contact via message or CV."
+  },
+  "company_info": "Established international HR technology and SaaS solutions provider; имя не раскрыто (рекрутерский пост).",
+  "analysis": {
+    "score": 6,
+    "green_flags": [
+      "C-level роль с мандатом на трансформацию и AI-driven innovation - целевой профиль",
+      "Production AI/ML и коммерциализация AI - ядро опыта (IYNO LLM/RAG, AgroDigital ML)",
+      "Большие распределенные команды - до 48 штатных / 150 с аутстафом, мультигеография",
+      "Enterprise SaaS-платформа (IYNO) - близко к запрошенному enterprise SaaS"
+    ],
+    "red_flags": [
+      "HR SaaS/HRMS/HCM-домен в профиле прямо не подтвержден (помечено как ключевое требование)",
+      "Сингапур - группа 2, только с визовой поддержкой компании"
+    ],
+    "pitfalls": [
+      "Работодатель под NDA - вилка, размер компании и структура команды первым вопросом"
+    ],
+    "salary_estimate": "",
+    "cover_letter": "",
+    "cover_letter_lang": "en",
+    "form_answers": ""
+  },
+  "notes": [
+    "18.12.2026: прислана вручную Дмитрием из LinkedIn; разбор razbor-chat2."
+  ],
+  "archived_at": "",
+  "reason": "",
+  "claimed_by": "razbor-chat2"
+}

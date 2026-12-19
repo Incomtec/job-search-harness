@@ -1,0 +1,51 @@
+{
+  "title": "Chief Technology Officer (AI)",
+  "company": "Toptal",
+  "sources": [
+    "https://hirify.me/jobs/1088565-chief-technology-officer-ai",
+    "https://www.toptal.com/careers/chief-tech-officer"
+  ],
+  "hirify_id": 1088565,
+  "added_at": "2026-12-08",
+  "status": "откликнулся",
+  "stage_dates": {
+    "откликнулся": "2026-12-14"
+  },
+  "contacts": [],
+  "vacancy": {
+    "salary": "не указана",
+    "location": "Удаленка (Canada / South America / Europe)",
+    "format": "remote",
+    "employment": "fulltime",
+    "apply": {
+      "channel": "форма toptal.com/careers",
+      "contact": "https://www.toptal.com/careers/chief-tech-officer"
+    },
+    "requirements": "15+ лет engineering leadership, AI-first платформа, агентные системы в matching/vetting/onboarding",
+    "full_text": "Toptal - глобальная сеть фриланс-талантов ($200M+ годовой выручки), крупнейшая fully remote команда в мире. CTO: AI-first трансформация всей платформы, AI - ядро инженерии, а не отдельный workstream. Владение всей технической архитектурой; создание AI-архитектуры и best practices для всей компании: model selection и fine-tuning, harness design, оркестрация, retrieval, context engineering, MCP-интеграции, guardrails, evals, контроль затрат. Агентные системы в продакшене для matching, vetting, onboarding, delivery и внутренних операций - с измеримыми исходами. Измеримость качества AI: evals, регрессионные наборы, review loops. Повышение output на инженера через AI-assisted разработку. Resourcing и workforce planning как дело CTO (не HR): скопинг, размер команд, план найма, планка для каждой роли. Прямой ритм работы с CEO. Ожидания по срокам: неделя 1 - изучить платформу и установить ритм с CEO; месяц 1 - честная оценка инженерии и AI-зрелости, стратегия без запроса; 3 месяца - свой план в исполнении, общий AI-стек и evals, один агентный workflow в продакшене с измеренным результатом; 6 месяцев - бизнес-эффект от агентов минимум в двух ключевых процессах; год - инженерная организация, признанная одной из самых передовых в индустрии. Требования: техническое высшее (advanced degree желательно); 15+ лет engineering leadership включая значительное время как CTO/VP Eng или прямой репорт на масштабе; глубокий hands-on в современном AI-инжиниринге (foundation models, agentic architectures, harness, retrieval, fine-tuning, evals), шиплено и оперировано в проде; агентные системы на масштабе с измеримыми исходами; экономика AI (model routing, hosted vs self-hosted, inference, latency/cost budgets); опережать топов по AI и обучать их; стратегия через доказательства. Удаленка, резюме и коммуникация на английском. Отклик: форма на toptal.com/careers/chief-tech-officer."
+  },
+  "company_info": "Toptal - крупнейшая глобальная платформа фриланс-талантов, $200M+ выручки, fully remote. Из страницы вакансии на toptal.com.",
+  "analysis": {
+    "score": 5,
+    "green_flags": [
+      "AI-first трансформация платформы и операций - точный профиль (7-ступенчатый AI/SDLC, -40% TTM)",
+      "Matching/vetting как агентные workflow - задачи, которые Дмитрий решал",
+      "Полностью remote-культура, глобальный бренд"
+    ],
+    "red_flags": [
+      "Требуют 15+ лет engineering leadership - у Дмитрия 11+, формально недобор",
+      "Локация указана Canada/SA/Europe - РФ под вопросом, уточнять оформление"
+    ],
+    "pitfalls": [
+      "Зарплата не указана; публичные данные по CTO Toptal - $250k+, но и бар соответствующий"
+    ],
+    "salary_estimate": "Не указана; рынок CTO глобальных платформ такого масштаба $250-400k/год",
+    "cover_letter": "Hi Toptal team,\n\nI run engineering as an AI-first discipline in production, not in pilots: at IYNO I built a 7-stage AI/SDLC pipeline with agents across analytics, development, QA and DevOps, on-prem LLM infrastructure for sensitive data, and measurable outcomes - 40% faster time-to-market. I have scaled platforms and teams through stage changes (to 150+ engineers including contractors) and modernized large legacy codebases while keeping the product shipping. Matching, vetting and internal operations as agentic workflows are problems I have solved hands-on.\n\nLinkedIn: https://www.linkedin.com/in/dmitry-samovaroff/\nTelegram: @DSamovaroff",
+    "cover_letter_lang": "en"
+  },
+  "notes": [
+    "2026-12-14: отклик через форму toptal.com/careers/chief-tech-officer, письмо из analysis.cover_letter. Анкета: greatest impact - про IYNO (B2B SaaS, 48 человек, +300% надежности, -40% TTM через AI); top-3 атрибута среды - ownership и доступ к принимающим решения, умные люди и высокая планка, свобода действий без бюрократии."
+  ],
+  "archived_at": "",
+  "reason": ""
+}

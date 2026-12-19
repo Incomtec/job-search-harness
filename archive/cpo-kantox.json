@@ -1,0 +1,48 @@
+{
+  "title": "CPO",
+  "company": "Kantox",
+  "sources": [
+    "https://hirify.me/jobs/1482558-cpo"
+  ],
+  "hirify_id": 1482558,
+  "added_at": "2026-12-08",
+  "status": "закрыто",
+  "stage_dates": {},
+  "contacts": [],
+  "vacancy": {
+    "salary": "не указана",
+    "location": "Барселона, Испания",
+    "format": "hybrid",
+    "employment": "fulltime",
+    "apply": {
+      "channel": "hirify",
+      "contact": "https://hirify.me/jobs/1482558-cpo"
+    },
+    "requirements": "Proven CPO в B2B fintech, английский C1",
+    "full_text": "TL;DR\n\nChief Product Officer (Fintech): Building and transforming a customer-centric, data-driven product organization for treasury and finance professionals with an accent on product strategy, client outcomes, and AI adoption. Focus on defining product vision and roadmaps, developing product analytics and KPIs, coaching product leaders, and coordinating complex fintech delivery with technology, commercial, compliance, and banking stakeholders.\n\nLocation: Barcelona, Catalonia, Spain; remote and hybrid work models are stated, with the role based in the Barcelona office.\n\n### Company\n\nhirify.global is a Barcelona-based fintech building Currency Management Automation software for companies managing foreign exchange processes and international growth. The 200-person company is part of BNP Paribas and serves clients in 75 countries.\n\n### What you will do\n\n*   Set and communicate product vision, strategy, and impact-led roadmaps across payments, integrations, platform, trading, and liquidity.\n*   Build a modern product methodology based on continuous client discovery, measurable outcomes, product analytics, and KPI-driven prioritization.\n*   Balance technical debt, client requests, and strategic investments while aligning delivery forecasts, OKRs, and metrics with the CTO.\n*   Lead and coach 5 Product Managers and 2 Product Designers, organizing the team around business value and developing product capabilities.\n*   Lead AI adoption in the team’s ways of working and explore AI features for clients.\n*   Collaborate with Sales, Product Marketing, Customer Success, Compliance, the CTO, and BNP Paribas stakeholders; represent hirify.global and its product externally.\n\n### Requirements\n\n*   Proven experience as a CPO, VP Product, or Head of Product in a complex B2B or fintech organization with multiple stakeholders.\n*   Strong product methodology covering discovery, prioritization, outcomes, and building or transforming a product function.\n*   Regular client engagement and the ability to turn customer insight into product decisions.\n*   Experience building product analytics and success KPIs from scratch and using data to make decisions.\n*   Hands-on leadership and change-management skills, including coaching and capability building.\n*   Commercial mindset with the ability to sell the product and act as the public face of hirify.global.\n*   Basic technical knowledge, including APIs, cloud platforms such as AWS, and Agile ways of working.\n*   Experience in a regulated environment, financial literacy, and strong communication skills.\n*   **Fluent English required.**\n\n### Nice to have\n\n*   Knowledge of treasury, foreign exchange, or treasury software such as TMS or ERP systems.\n*   Experience in a large group, bank partnership, or post-acquisition structure.\n*   Experience with product marketing and segmentation.\n*   Experience developing AI features for clients.\n\n### Culture & Benefits\n\n*   Innovation, accountability, constructive feedback, and a collaborative, inclusive, multicultural environment.\n*   Opportunities to develop the role, skills, and career.\n*   Competitive salary, sponsored learning budget, and free private health insurance.\n*   Free Spanish, Italian, English, and French lessons.\n*   **Hybrid work model**, 31 annual holiday days, gym discounts, free sports activities, fresh fruit, and unlimited coffee.\n*   Relocation package if needed and an office with 360° views of Barcelona."
+  },
+  "company_info": "Kantox - B2B fintech (FX-риски), Барселона. Из текста вакансии.",
+  "analysis": {
+    "score": 4,
+    "green_flags": [
+      "Испания - группа 1",
+      "B2B fintech - домен"
+    ],
+    "red_flags": [
+      "Требуют proven CPO-опыт в B2B fintech - титула не было",
+      "Английский C1"
+    ],
+    "pitfalls": "",
+    "salary_estimate": "",
+    "cover_letter": "",
+    "cover_letter_lang": "",
+    "form_answers": ""
+  },
+  "notes": [
+    "Требуется proven CPO-трек",
+    "2026-12-14: отклонено при разборе.",
+    "14.12.2026: при проверке канала отклика Hirify вернул 410; вакансия архивирована источником."
+  ],
+  "archived_at": "2026-12-14",
+  "reason": "Hirify вернул 410: вакансия архивирована источником."
+}

@@ -1,0 +1,57 @@
+{
+  "title": "VP of Engineering",
+  "company": "WunderGraph",
+  "sources": [
+    "https://hirify.me/jobs/1529218-vp-engineering-typescript-go",
+    "https://wundergraph.com/jobs/79e3f9ed-e998-46c4-88ef-5d02dbb22840"
+  ],
+  "hirify_id": 1529218,
+  "added_at": "2026-12-08",
+  "status": "откликнулся",
+  "stage_dates": {
+    "откликнулся": "2026-12-08"
+  },
+  "contacts": [],
+  "vacancy": {
+    "salary": "150000-190000 EUR/год + equity",
+    "location": "Удаленка, CET-часы",
+    "format": "remote",
+    "employment": "fulltime",
+    "apply": {
+      "channel": "form",
+      "contact": "https://wundergraph.com/jobs/79e3f9ed-e998-46c4-88ef-5d02dbb22840"
+    },
+    "requirements": "Управление engineering-менеджерами, масштабирование команды через смену стадии, hands-on TypeScript/Go, SaaS/dev infrastructure, бюджеты и хедкаунт, AI-native инженерия, executive English",
+    "full_text": "VP of Engineering, full time, remote, EUR 150-190k + equity. WunderGraph - fast-growing startup, platform to go from sketch to product; Cosmo - open-source GraphQL federation platform. Series A $7.5M (March 2025), backed by eBay, Karma Ventures, Aspenwood Ventures. Own engineering end to end: people, leaders, architecture strategy, delivery cadence, budget, robustness and security of Cosmo. No pure managerial roles: hands-on ~15-20% (design docs, rollout plans, ship code when it matters). Grow engineering managers and staff engineers; build systems for hiring, performance, planning, incidents and security. Voice of engineering on leadership team and board: engineering plan with real numbers (headcount, cost, risk, dates). Report to CEO, part of leadership team; align with CEO (CPO role), Product Delivery Lead, Head of Customer Success, CISO, People Team. Objectives: meet SLA/security/privacy/compliance, audits pass without heroics; ship roadmap on predictable timelines with visible metrics; build leadership layer; keep hiring bar high with repeatable process; build AI into how the org designs/builds/tests/operates software with measurable gains; own engineering spend; deliver technical game-changers. Requirements: led leaders (EMs/tech leads hired/grown/replaced); scaled a team through a stage change; profound current hands-on across the stack ideally TypeScript and Go; GraphQL/federation a bonus; track record building full solutions in SaaS or dev infrastructure, working with customers; owned engineering budget and headcount plan; clear executive communication in English; practical AI-native engineering rolled out to a team; plus: API gateways/proxies/networking, OpenAPI, SOAP, gRPC, open-source, SOC 2 / ISO 27001 audits. Success 6-12 months: org assessment and target structure with CEO, planning/delivery cadence with metrics, budget agreed and tracked, AI adoption live with first measurable results, shipped code/design personally. Benefits: fully remote (CET hours required), co-working options, hardware choice, discretionary PTO, healthcare per location, team retreats. Process: 30 min intro (Mariya, People) -> People Leadership -> Technical Leadership -> Product and Technical Strategy -> Engineering team -> offer; reference and background checks; feedback in 2-3 days between stages. Hiring via Deel EOR except Germany/Florida."
+  },
+  "company_info": "WunderGraph - стартап, open-source платформа Cosmo (GraphQL federation) + Hub (API governance). Series A $7.5M (март 2025), инвесторы eBay, Karma Ventures, Aspenwood Ventures. Fully remote, глобальная команда. Сертификаты: SOC 2 Type II, HIPAA, ISO 27001. Найм через Deel (EOR), кроме Германии и Флориды. Процесс: intro call (People) -> People Leadership -> Technical Leadership -> Product/Tech Strategy -> встреча с командой -> оффер; reference и background checks; фидбек между этапами 2-3 дня. По сайту компании и тексту вакансии.",
+  "analysis": {
+    "score": 8,
+    "green_flags": [
+      "Зарплата 150-190k EUR + equity - в целевом диапазоне",
+      "AI-native инженерия - прямое требование, у Дмитрия это ядро позиционирования (7-ступенчатый AI/SDLC в продакшене)",
+      "Стек совпадает: TypeScript/Node.js (основной стек IYNO), Go, PostgreSQL, Kubernetes",
+      "Полная удаленка, CET-часы, оформление через Deel - реально из РФ",
+      "Задача - построение leadership-слоя и масштабирование команды: кейс IYNO 48->150"
+    ],
+    "red_flags": [
+      "Grade head, а не c_level (но титул VP, scope полный)",
+      "Требуют profound current hands-on 15-20% времени"
+    ],
+    "pitfalls": [
+      "GraphQL federation - nice to have, не блокер; фондық checks и референсы в процессе"
+    ],
+    "salary_estimate": "150-190k EUR/год указано в вакансии; рынок подтверждает (hirify comparable 163-207k USD)",
+    "cover_letter": "Hi WunderGraph team,\n\nI build and scale engineering organizations around developer platforms: at IYNO I grew a B2B SaaS engineering org to 48 in-house (150+ with contractors), rebuilt the platform architecture and cut release cycles by 40% while migrating from AWS to Yandex.Cloud with zero downtime. I run AI-native SDLC in production - AI agents across analytics, development, QA and DevOps - and stay hands-on where it matters (Go services, architecture reviews). My background fits your stack: TypeScript/Node.js platform core, Go, PostgreSQL, Kubernetes, plus deep API and integration architecture from building government API gateways used by millions.\n\nLinkedIn: https://www.linkedin.com/in/dmitry-samovaroff/\nTelegram: @DSamovaroff",
+    "cover_letter_lang": "en"
+  },
+  "notes": [
+    "2026-12-08: reveal_contact показал реальный канал отклика - форма на wundergraph.com (не hirify). Описание обновлено с сайта компании - оно детальнее.",
+    "2026-12-08: Дмитрий начал отклик через форму на wundergraph.com. Анкета: salary expectations, notice period, trait, why WunderGraph.",
+    "2026-12-08: Анкета - НЕ вердикт; вердикт Дмитрий скажет явно. Ответы Дмитрия в анкете: salary '~ EUR 170,000 gross per year. Depends on responsibility', notice 'I am available to start immediately'. Trait и Why WunderGraph - из моих драфтов без изменений.",
+    "2026-12-08: отклик отправлен через форму на wundergraph.com.",
+    "2026-12-19: всплыла снова в ленте hirify h81932 (id 1529218)"
+  ],
+  "archived_at": "",
+  "reason": ""
+}

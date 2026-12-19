@@ -1,0 +1,38 @@
+{
+  "title": "Руководитель отдела управления данными",
+  "company": "БЮРО 1440",
+  "sources": [
+    "https://hh.ru/vacancy/140251115"
+  ],
+  "added_at": "2026-12-17",
+  "status": "закрыто",
+  "claimed_by": "",
+  "stage_dates": {},
+  "contacts": [],
+  "vacancy": {
+    "salary": "",
+    "location": "Москва",
+    "format": "remote,hybrid",
+    "employment": "full",
+    "apply": {
+      "channel": "",
+      "contact": ""
+    },
+    "requirements": "PostgreSQL, Clickhouse, Apache Kafka, Apache Airflow, Grafana",
+    "full_text": "{\n  \"id\": \"140251115\",\n  \"url\": \"https://hh.ru/vacancy/140251115\",\n  \"title\": \"Руководитель отдела управления данными\",\n  \"company\": \"БЮРО 1440\",\n  \"area\": \"Москва\",\n  \"salary\": \"\",\n  \"experience\": \"moreThan6\",\n  \"employment\": \"FULL\",\n  \"work_format\": [\n    \"REMOTE\",\n    \"HYBRID\"\n  ],\n  \"key_skills\": [\n    \"PostgreSQL\",\n    \"Clickhouse\",\n    \"Apache Kafka\",\n    \"Apache Airflow\",\n    \"Grafana\"\n  ],\n  \"published_at\": \"2026-12-08T11:12:22.892+03:00\",\n  \"description\": \"Чем предстоит заниматься:  Разработка архитектуры источников данных и интеграций;\\n Участие в процессе формирования моделей данных и дата-контактов;\\n Взаимодействие с заказчиками и разработчиками;\\n Участие в проектах по развитию DWH;\\n Разработка скриптов на SQL и Python\\n \\n Что мы ожидаем:  Высшее техническое образование;\\n Опыт работы с базами данных в качестве разработчика от 3 лет;\\n Опыт участия в проектах по созданию и развитию DWH - будет плюсом;\\n Свободное владение SQL;\\n Есть опыт работы с PostgreSQL, ClickHouse, Kafka, AirFlow, Grafana;\\n Понимаете теорию СУБД и ETL-процессов.\"\n}\n"
+  },
+  "company_info": "",
+  "analysis": {
+    "score": 0,
+    "green_flags": [],
+    "red_flags": [],
+    "pitfalls": [],
+    "salary_estimate": "",
+    "cover_letter": "",
+    "cover_letter_lang": "ru",
+    "form_answers": ""
+  },
+  "notes": [],
+  "archived_at": "2026-12-17",
+  "reason": "не целевая роль: DBA/DWH-разработка, не управленческая"
+}

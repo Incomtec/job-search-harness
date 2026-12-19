@@ -1,0 +1,47 @@
+{
+  "title": "VP Engineering",
+  "company": "Radar",
+  "sources": [
+    "https://hirify.me/jobs/1559608-vp-engineering"
+  ],
+  "hirify_id": 1559608,
+  "added_at": "2026-12-08",
+  "status": "закрыто",
+  "stage_dates": {},
+  "contacts": [],
+  "vacancy": {
+    "salary": "не указана",
+    "location": "NYC, in-person",
+    "format": "onsite",
+    "employment": "fulltime",
+    "apply": {
+      "channel": "hirify",
+      "contact": "https://hirify.me/jobs/1559608-vp-engineering"
+    },
+    "requirements": "Геолокационная платформа, in-person NYC",
+    "full_text": "Text:\n\n/\n\nTL;DR\n\nVP Engineering, Product (Geolocation): Leading product engineering teams building geofencing, maps, and fraud infrastructure at high API throughput with an accent on distributed systems, AI-enabled software development, and customer-driven product delivery. Focus on recruiting and developing engineering leaders, improving reliability to 99.99%+ uptime, reviewing TypeScript, Rust, Go, and Python systems, and shipping high-scale location products.\n\nLocation: **New York City HQ, United States; US Remote is also listed**. The role involves in-person work at the NYC HQ and a final-round interview there.\n\nSalary: $200K-$300K plus equity.\n\n### Company\n\nhirify.global provides geolocation infrastructure, including geofencing SDKs, maps APIs, and AI-enabled solutions for marketing, fraud, and operations teams.\n\n### What you will do\n\n*   Recruit, coach, and lead engineering managers and product engineers across Geofencing, Maps, and Fraud.\n*   Stay close to architecture and code across TypeScript, Rust, Python, and mobile; review technical specifications, ship code, and maintain high quality standards.\n*   Introduce AI into the software development lifecycle through cloud coding agents, verification loops, risk-based PR approval, and continuous deployment.\n*   Partner with Platform Engineering to build highly available systems targeting 99.99%+ monthly uptime.\n*   Build a culture of ownership, speed, customer empathy, and strong technical standards.\n*   Talk with customers and prospects, convert feedback into product priorities, and support successful adoption.\n\n### Requirements\n\n*   Experience at a high-growth startup using modern AI software-development lifecycle practices.\n*   Experience as a VP of Engineering building and shipping high-throughput distributed systems or data-intensive applications at scale.\n*   Experience managing engineering managers and engineers, including hiring, one-on-ones, performance reviews, career development, and roadmapping.\n*   Strong understanding of distributed systems fundamentals, concurrency, latency optimization, data modeling, and API design.\n*   Comfort reading and reviewing Rust, TypeScript, Go, and Python code and challenging technical assumptions in design reviews.\n\n### Nice to have\n\n*   Experience as a technical co-founder.\n*   Experience with high-throughput, data-intensive applications.\n\n### Culture & Benefits\n\n*   High-performance, entrepreneurial culture focused on rapid shipping, customer interaction, ownership, and technical standards.\n*   In-person collaboration at the NYC HQ, with weekly planning and cross-functional project ownership.\n*   Engineers participate in on-call rotations and dogfood the hirify.global SDK in real-world conditions.\n*   Meaningful stock options, 401(k) with 4% match, unlimited PTO, and 12 weeks of paid parental leave.\n*   Health, dental, and vision insurance with 100% employee coverage, plus commuter, fitness, equipment, and catered-lunch benefits.\n\n### Hiring process\n\n*   Initial call with a Technical Recruiter, followed by technical Zoom interviews covering coding and system design.\n*   Successful candidates attend a final interview at the NYC HQ with a co-founder, someone outside engineering, and additional hirify.global employees."
+  },
+  "company_info": "Radar - геолокационная платформа. Из текста вакансии.",
+  "analysis": {
+    "score": 2,
+    "green_flags": [
+      "Роль относится к управленческому IT-треку; итоговый рейтинг отражает перечисленные красные флаги."
+    ],
+    "red_flags": [
+      "NYC HQ in-person + нужна US-авторизация - блокер"
+    ],
+    "pitfalls": "",
+    "salary_estimate": "",
+    "cover_letter": "",
+    "cover_letter_lang": "",
+    "form_answers": ""
+  },
+  "notes": [
+    "US онсайт без спонсорства",
+    "17.12.2026: вердикт \"в архив\" (Дмитрий, razbor-chat2)",
+    "2026-12-19: всплыла снова в ленте hirify h81933 (id 1559608)"
+  ],
+  "archived_at": "2026-12-17",
+  "reason": "отклонено при разборе - онсайт в NYC без визового спонсорства, жесткий блокер по правилу США",
+  "claimed_by": "razbor-chat2"
+}

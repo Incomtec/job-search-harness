@@ -1,0 +1,41 @@
+{
+  "title": "Director of Engineering (AI)",
+  "company": "noname",
+  "sources": [
+    "https://hirify.me/jobs/1594113"
+  ],
+  "hirify_id": 1594113,
+  "added_at": "2026-12-14",
+  "status": "закрыто",
+  "stage_dates": {},
+  "contacts": [],
+  "vacancy": {
+    "salary": "$180K-$250K per year.",
+    "location": "Onsite in Salt Lake City, US; other locations include New York and Austin. The role requires working in person with the team and occasional travel to customers and sites. Candidates must be based in or willing to relocate to Salt Lake City.",
+    "format": "office",
+    "employment": "fulltime",
+    "apply": {
+      "channel": "hirify",
+      "contact": "https://hirify.me/jobs/1594113"
+    },
+    "requirements": "* Experience building enterprise systems where finance, operations, and commercial data intersect, including inventory, reconciliation, ledgers, procurement and fulfillment workflows, and pricing data. * Ability to describe how a cross-domain system was scaled and how data trustworthiness was maintained as volume grew. * Personally shipped AI- and agent-powered systems in production, not only proofs of concept or demos. * Understanding of LLM and agent architecture, evaluations, latency, and cost trade-offs. * Primary experience orchestrating AI coding tools through architecture, prompting, review, and shipping AI-written code. * Ability to explain how AI changed team delivery and how AI-generated code is kept correct and maintainable. * Track record of building products adopted by non-technical customers and integrating them into existing customer workflows. * Experience as the first or most senior engineering leader at a small company, working without dedicated platform, QA, or data teams. * **Must be based in or willing to relocate to Salt Lake City and work in person with the team.**",
+    "full_text": "Text:\n\n/\n\nTL;DR\n\nDirector of Engineering (AI): Scaling the core platform, internal operational tooling, customer-facing products, and integrations for a digital recyclables marketplace with an accent on enterprise systems, data integrity, and AI-native development. Focus on architecting AI-generated systems, automating finance and supply-chain workflows, and leading a small engineering team as a player-coach.\n\nLocation: **Onsite in Salt Lake City, US**; other locations include New York and Austin. The role requires working in person with the team and occasional travel to customers and sites. Candidates must be based in or willing to relocate to Salt Lake City.\n\nSalary: $180K-$250K per year.\n\n### Company\n\nhirify.global is building digital infrastructure for the global recyclables industry, connecting suppliers, buyers, logistics, financing, and quality control through a unified platform.\n\n### What you will do\n\n*   Own engineering execution, platform integrity, scalability, and reliability across finance, operations, commercial systems, and customer-facing products.\n*   Scale inventory, reconciliation, ledger, procurement, fulfillment, pricing, and other core systems while maintaining trustworthy data as volume grows 4x year over year.\n*   Build internal tooling for trading, logistics, finance, and sales, replacing spreadsheets with platform capabilities and agentic automation.\n*   Build customer-facing products and integrations that embed hirify.global into supplier and buyer workflows, measuring effort removed and time saved.\n*   Architect, direct, and review AI-generated systems, establishing practices for code review, AI evaluations, deployment discipline, reliability, observability, and cost control.\n*   Lead and deliberately grow a small, actively shipping engineering team as a player-coach while establishing delivery, review, and reliability standards.\n\n### Requirements\n\n*   Experience building enterprise systems where finance, operations, and commercial data intersect, including inventory, reconciliation, ledgers, procurement and fulfillment workflows, and pricing data.\n*   Ability to describe how a cross-domain system was scaled and how data trustworthiness was maintained as volume grew.\n*   Personally shipped AI- and agent-powered systems in production, not only proofs of concept or demos.\n*   Understanding of LLM and agent architecture, evaluations, latency, and cost trade-offs.\n*   Primary experience orchestrating AI coding tools through architecture, prompting, review, and shipping AI-written code.\n*   Ability to explain how AI changed team delivery and how AI-generated code is kept correct and maintainable.\n*   Track record of building products adopted by non-technical customers and integrating them into existing customer workflows.\n*   Experience as the first or most senior engineering leader at a small company, working without dedicated platform, QA, or data teams.\n*   **Must be based in or willing to relocate to Salt Lake City and work in person with the team.**\n\n### Nice to have\n\n*   Experience with data warehousing and pipelines, accounting or ERP integrations, or supply-chain, industrial, and marketplace businesses.\n\n### Culture & Benefits\n\n*   Work in an AI-native environment where AI writes most of the code and engineering leverage comes from directing it.\n*   Own engineering at a profitable, capital-efficient company growing 3-4x year over year.\n*   Work directly with customers across the recyclables ecosystem and with the CEO.\n*   Help build technology for a $1 trillion global market and modernize an industry with limited digital infrastructure.\n*   Occasional travel to customers and operational sites is part of the role."
+  },
+  "company_info": "Название работодателя не раскрыто в доступном описании. По тексту вакансии: Director of Engineering (AI): Scaling the core platform, internal operational tooling, customer-facing products, and integrations for a digital recyclables marketplace with an accent on enterprise systems, data integrity, and AI-native development. Focus on architecting AI-generated systems, automating finance and supply-chain workflows, and leading a small engineering team as a player-coach.",
+  "analysis": {
+    "score": "",
+    "green_flags": [],
+    "red_flags": [],
+    "pitfalls": [],
+    "salary_estimate": "",
+    "cover_letter": "",
+    "cover_letter_lang": "",
+    "form_answers": ""
+  },
+  "notes": [
+    "14.12.2026: собрано из Hirify feeds [81934]; полный текст сохранен.",
+    "2026-12-19: всплыла снова в ленте hirify h81934 (id 1594113)"
+  ],
+  "archived_at": "2026-12-14",
+  "reason": "Onsite в США без подтвержденного спонсорства; обязательна релокация в Salt Lake City."
+}

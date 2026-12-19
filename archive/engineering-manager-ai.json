@@ -1,0 +1,41 @@
+{
+  "title": "Engineering Manager (AI)",
+  "company": "noname",
+  "sources": [
+    "https://hirify.me/jobs/883512"
+  ],
+  "hirify_id": 883512,
+  "added_at": "2026-12-14",
+  "status": "закрыто",
+  "stage_dates": {},
+  "contacts": [],
+  "vacancy": {
+    "salary": "$260,000-$320,000 per year, plus equity and a performance bonus of up to 40%.",
+    "location": "New York, NY; on-site. Relocation support is available.",
+    "format": "office",
+    "employment": "fulltime",
+    "apply": {
+      "channel": "hirify",
+      "contact": "https://hirify.me/jobs/883512"
+    },
+    "requirements": "* 3+ years of direct management experience with software engineers and 5+ years as a hands-on engineer. * Experience scaling through hyper-growth at an early-stage startup from approximately Series A/B through Series C/D or beyond. * Strong technical depth for design reviews and collaboration with senior engineers. * Demonstrated ability to build trust with skeptical engineers through competence and outcomes. * Ability to introduce lightweight processes only where they improve delivery and team effectiveness. * **Ability to work on-site in New York, NY, or relocate to the United States with provided relocation support.**",
+    "full_text": "Text:\n\n/\n\nTL;DR\n\nEngineering Manager (AI): Leading and scaling a 6-10 person engineering team while building management practices, career ladders, hiring systems, and predictable delivery for an AI infrastructure platform with an accent on hands-on technical leadership and lightweight process. Focus on designing engineering organization structures, developing future managers, scaling from 20 to 50+ engineers, and maintaining technical credibility across Rails, TypeScript/React, and Python systems.\n\nLocation: **New York, NY; on-site. Relocation support is available.**\n\nSalary: **$260,000-$320,000 per year**, plus equity and a performance bonus of up to 40%.\n\n### Company\n\nAI infrastructure platform for consumer packaged goods brands, unifying finance, accounting, sales, operations, deductions, and production planning in one system.\n\n### What you will do\n\n*   Directly manage 6-10 engineers through 1:1s, coaching, career development, and performance management.\n*   Own delivery for the team roadmap, including planning, prioritization, and removing blockers without adding unnecessary process.\n*   Partner with the CTO on organization design, career ladders, and management practices as engineering scales from 20 to more than 50 people.\n*   Participate in architecture and design reviews across Rails, TypeScript/React, and Python systems.\n*   Build hiring loops, recruit engineers, and develop future technical leads and managers.\n\n### Requirements\n\n*   3+ years of direct management experience with software engineers and 5+ years as a hands-on engineer.\n*   Experience scaling through hyper-growth at an early-stage startup from approximately Series A/B through Series C/D or beyond.\n*   Strong technical depth for design reviews and collaboration with senior engineers.\n*   Demonstrated ability to build trust with skeptical engineers through competence and outcomes.\n*   Ability to introduce lightweight processes only where they improve delivery and team effectiveness.\n*   **Ability to work on-site in New York, NY, or relocate to the United States with provided relocation support.**\n\n### Nice to have\n\n*   Experience as a team's first manager or introducing management to a previously flat organization.\n*   Founder, founding engineer, or early-employee experience.\n*   Experience growing individual contributors into managers and building a leadership bench.\n*   Familiarity with Ruby on Rails, TypeScript/React, or Python/ML systems.\n*   Experience with B2B SaaS, fintech, or data-heavy products.\n\n### Culture & Benefits\n\n*   Meaningful equity ownership, health coverage with employee premiums fully paid, and dental and vision coverage.\n*   12 weeks of paid parental leave and fertility and family-forming support.\n*   Unlimited PTO and regular four-day holiday weekends.\n*   401(k), paid relocation support, and a fully equipped workspace with a $200 setup stipend.\n*   Catered Friday lunches, team dinners, unlimited coffee, and snacks."
+  },
+  "company_info": "По тексту вакансии: AI infrastructure platform for consumer packaged goods brands, unifying finance, accounting, sales, operations, deductions, and production planning in one system.",
+  "analysis": {
+    "score": "",
+    "green_flags": [],
+    "red_flags": [],
+    "pitfalls": [],
+    "salary_estimate": "",
+    "cover_letter": "",
+    "cover_letter_lang": "",
+    "form_answers": ""
+  },
+  "notes": [
+    "14.12.2026: собрано из Hirify feeds [81934]; полный текст сохранен.",
+    "2026-12-19: всплыла снова в ленте hirify h81934 (id 883512)"
+  ],
+  "archived_at": "2026-12-14",
+  "reason": "Onsite в Нью-Йорке; уровень Engineering Manager ниже целевого."
+}

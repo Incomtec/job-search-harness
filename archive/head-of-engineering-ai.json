@@ -1,0 +1,40 @@
+{
+  "title": "Head of Engineering (AI)",
+  "company": "noname",
+  "sources": [
+    "https://hirify.me/jobs/1585362"
+  ],
+  "hirify_id": 1585362,
+  "added_at": "2026-12-14",
+  "status": "закрыто",
+  "stage_dates": {},
+  "contacts": [],
+  "vacancy": {
+    "salary": "$300K-$400K annually, plus equity and bonus.",
+    "location": "New York, United States; in-person work five days a week. Candidates must be based in New York or willing to relocate.",
+    "format": "",
+    "employment": "fulltime",
+    "apply": {
+      "channel": "hirify",
+      "contact": "https://hirify.me/jobs/1585362"
+    },
+    "requirements": "* Around 10-15 years of software engineering experience, including several years leading engineering teams. * Experience leading a multi-team engineering organization with managers or tech leads reporting to you. * Experience scaling an engineering team through rapid growth and building its structure, hiring, and processes. * Technical depth in backend and/or infrastructure, including APIs, integrations, data pipelines, distributed systems, and AWS infrastructure. * Experience making system design decisions and operating production systems at scale. * Experience shipping to demanding enterprise customers, including security reviews, complex integrations, and uptime commitments. * Extensive use of AI in personal engineering work and an AI-first approach to engineering practices. * Ability to remain technically involved; the role is not intended for an executive who has stepped away from systems and code. * **Must be based in New York or willing to relocate and work in person five days a week.**",
+    "full_text": "Text:\n\n/\n\nTL;DR\n\nHead of Engineering (AI): Building and scaling an AI-powered healthcare platform and customer integrations with an accent on engineering organization design, enterprise delivery, reliability, and backend and infrastructure systems. Focus on leading managers and technical leads, setting technical direction, operating production systems, and applying AI to increase engineering speed without compromising quality.\n\nLocation: **New York, United States; in-person work five days a week.** Candidates must be based in New York or willing to relocate.\n\nSalary: $300K-$400K annually, plus equity and bonus.\n\n### Company\n\nhirify.global builds an AI-powered healthcare administration platform that simplifies clinical workflows and supports clinical decision-making for enterprise health plans.\n\n### What you will do\n\n*   Lead Engineering Managers, Tech Leads, and the engineering organization across platform development and customer deployments.\n*   Design the organization’s structure, management and technical leadership tracks, staffing model, hiring plan, performance expectations, and career growth processes.\n*   Own delivery planning, production operations, on-call, incident response, postmortems, reliability, and customer commitments.\n*   Lead engineering security and compliance work, including SOC 2 Type 2, HITRUST, and enterprise customer security reviews.\n*   Set architecture and technical roadmaps, make build-versus-buy and platform decisions, and lead major changes such as infrastructure-as-code migration.\n*   Remain hands-on through design and code reviews, prototypes, debugging, internal tooling, and selection of AI engineering tools and workflows.\n\n### Requirements\n\n*   Around 10-15 years of software engineering experience, including several years leading engineering teams.\n*   Experience leading a multi-team engineering organization with managers or tech leads reporting to you.\n*   Experience scaling an engineering team through rapid growth and building its structure, hiring, and processes.\n*   Technical depth in backend and/or infrastructure, including APIs, integrations, data pipelines, distributed systems, and AWS infrastructure.\n*   Experience making system design decisions and operating production systems at scale.\n*   Experience shipping to demanding enterprise customers, including security reviews, complex integrations, and uptime commitments.\n*   Extensive use of AI in personal engineering work and an AI-first approach to engineering practices.\n*   Ability to remain technically involved; the role is not intended for an executive who has stepped away from systems and code.\n*   **Must be based in New York or willing to relocate and work in person five days a week.**\n\n### Nice to have\n\n*   Experience at a company selling to enterprises or operating in a regulated industry.\n*   Experience running LLM-based systems in production.\n*   Experience with healthcare or other regulated data, including HIPAA or SOC 2.\n*   Experience in enterprise and regulated industries.\n\n### Culture & Benefits\n\n*   Hands-on leadership role with approximately 70% organizational and people leadership and 30% technical work.\n*   Apprenticeship, coaching, and team-building culture with opportunities to grow the engineering organization and leadership scope.\n*   Equity package, competitive salary, and 100% covered health, dental, and vision insurance.\n*   Flexible PTO, commuter benefits, complimentary lunches, and a stocked kitchen.\n*   Company laptop, AI tools and tokens, learning and development budget, and team-building event budget."
+  },
+  "company_info": "Название работодателя не раскрыто в доступном описании. По тексту вакансии: Head of Engineering (AI): Building and scaling an AI-powered healthcare platform and customer integrations with an accent on engineering organization design, enterprise delivery, reliability, and backend and infrastructure systems. Focus on leading managers and technical leads, setting technical direction, operating production systems, and applying AI to increase engineering speed without compromising quality.",
+  "analysis": {
+    "score": "",
+    "green_flags": [],
+    "red_flags": [],
+    "pitfalls": [],
+    "salary_estimate": "",
+    "cover_letter": "",
+    "cover_letter_lang": "",
+    "form_answers": ""
+  },
+  "notes": [
+    "14.12.2026: собрано из Hirify feeds [81934]; полный текст сохранен."
+  ],
+  "archived_at": "2026-12-14",
+  "reason": "Onsite в Нью-Йорке пять дней в неделю без подтвержденного спонсорства."
+}

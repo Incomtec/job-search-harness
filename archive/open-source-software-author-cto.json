@@ -1,0 +1,41 @@
+{
+  "title": "Open Source Software Author/CTO",
+  "company": "noname",
+  "sources": [
+    "https://hirify.me/jobs/513000"
+  ],
+  "hirify_id": 513000,
+  "added_at": "2026-12-14",
+  "status": "закрыто",
+  "stage_dates": {},
+  "contacts": [],
+  "vacancy": {
+    "salary": "",
+    "location": "Remote",
+    "format": "remote",
+    "employment": "fulltime",
+    "apply": {
+      "channel": "hirify",
+      "contact": "https://hirify.me/jobs/513000"
+    },
+    "requirements": "* Significant contributions to an open-source project with an existing community. * Strong enthusiasm and excitement about being a company founder. * Fundamental understanding of basic startup considerations.",
+    "full_text": "Text:\n\n/\n\nTL;DR\n\nOpen Source Software Author/CTO (Software): Managing and scaling an open-source project into a commercial company with an accent on community growth and product-market fit. Focus on conducting customer discovery, building a commercial arm around OSS, and leveraging venture resources to launch a successful startup.\n\nLocation: Remote\n\n### Company\n\nhirify.global is a venture capital firm that identifies open source software projects with traction and recruits founders to launch commercial companies.\n\n### What you will do\n\n*   Manage and contribute to your project and company full-time.\n*   Collaborate with OCV and leverage provided resources, including CEO sourcing.\n*   Conduct customer discovery and use iterative feedback to build a commercial business model around an OSS project.\n*   Grow the open-source community in parallel with business expansion.\n\n### Requirements\n\n*   Significant contributions to an open-source project with an existing community.\n*   Strong enthusiasm and excitement about being a company founder.\n*   Fundamental understanding of basic startup considerations.\n\n### Nice to have\n\n*   Author or owner of the OSS project.\n*   Prior entrepreneurial or founder experience.\n\n### Culture & Benefits\n\n*   Transparent, handbook-first operating environment with open communication.\n*   Access to resources and expertise to reduce barriers to entrepreneurship.\n*   Inclusive culture that embraces differences as a source of innovation.\n*   Opportunity to lead and change the industry through open-core business models."
+  },
+  "company_info": "Название работодателя не раскрыто в доступном описании. По тексту вакансии: Open Source Software Author/CTO (Software): Managing and scaling an open-source project into a commercial company with an accent on community growth and product-market fit. Focus on conducting customer discovery, building a commercial arm around OSS, and leveraging venture resources to launch a successful startup.",
+  "analysis": {
+    "score": "",
+    "green_flags": [],
+    "red_flags": [],
+    "pitfalls": [],
+    "salary_estimate": "",
+    "cover_letter": "",
+    "cover_letter_lang": "",
+    "form_answers": ""
+  },
+  "notes": [
+    "14.12.2026: собрано из Hirify feeds [81932]; полный текст сохранен.",
+    "2026-12-19: всплыла снова в ленте hirify h81932 (id 513000)"
+  ],
+  "archived_at": "2026-12-14",
+  "reason": "Обязательный значительный вклад в open-source проект с существующим сообществом не подтвержден."
+}

@@ -1,0 +1,44 @@
+{
+  "title": "Chief Product Officer (CPO) мобильного приложения",
+  "company": "ВЕРНЫЙ (сеть магазинов)",
+  "sources": [
+    "https://hirify.me/jobs/1295807-chief-product-officer-mobile"
+  ],
+  "added_at": "2026-12-19",
+  "status": "закрыто",
+  "claimed_by": "",
+  "stage_dates": {},
+  "contacts": [],
+  "vacancy": {
+    "salary": "не указана (оклад + премия)",
+    "location": "Москва, проспект Вернадского 6 (офис, 5/2)",
+    "format": "onsite",
+    "employment": "fulltime",
+    "apply": {
+      "channel": "hirify",
+      "contact": "https://hirify.me/jobs/1295807-chief-product-officer-mobile"
+    },
+    "requirements": "5+ лет PM, 3+ в mobile; обязателен опыт приложения с 500+ тыс. MAU; e-commerce/delivery; mobile marketing; retail loyalty",
+    "full_text": "ВЕРНЫЙ - розничная сеть, мобильное приложение как цифровой канал (доставка, лояльность, retail media). CPO: развитие приложения, воронка доставки, roadmap с командой разработки, привлечение/удержание, персонализация и лояльность, рекламная платформа, продуктовые метрики и A/B-тесты. Требования: 5+ лет PM, 3+ mobile, обязателен опыт приложения от 500 тыс. MAU, e-commerce/delivery, mobile-метрики, юнит-экономика. Офис в Москве.",
+    "published_at": "2026-10-21T15:10:51"
+  },
+  "company_info": "",
+  "hirify_id": 1295807,
+  "analysis": {
+    "score": 0,
+    "green_flags": [],
+    "red_flags": [
+      "Чисто продуктовая роль без engineering-мандата (rating 0)"
+    ],
+    "pitfalls": [],
+    "salary_estimate": "",
+    "cover_letter": "",
+    "cover_letter_lang": "",
+    "form_answers": ""
+  },
+  "notes": [
+    "19.12.2026: прогон hirify. Анализ: rating 0 -> archive."
+  ],
+  "archived_at": "2026-12-19",
+  "reason": "rating 0: чисто продуктовая роль без ответственности за engineering"
+}

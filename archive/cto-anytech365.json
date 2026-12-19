@@ -1,0 +1,63 @@
+{
+  "title": "CTO",
+  "company": "AnyTech365",
+  "sources": [
+    "https://hirify.me/jobs/1555429-cto"
+  ],
+  "hirify_id": 1555429,
+  "added_at": "2026-12-08",
+  "status": "закрыто",
+  "stage_dates": {},
+  "contacts": [
+    {
+      "name": "AnyTech365",
+      "role": "Внешняя форма отклика",
+      "contact": "https://anytech365-careers.factorial.com/job_posting/chief-technology-officer-cto-335737"
+    },
+    {
+      "name": "AnyTech365",
+      "role": "LinkedIn компании",
+      "contact": "https://www.linkedin.com/company/anytech365"
+    }
+  ],
+  "vacancy": {
+    "salary": "не указана",
+    "location": "Малага, Испания",
+    "format": "onsite",
+    "employment": "fulltime",
+    "apply": {
+      "channel": "form",
+      "contact": "https://anytech365-careers.factorial.com/job_posting/chief-technology-officer-cto-335737"
+    },
+    "requirements": "не указаны",
+    "full_text": "Text:\n\n/\n\nTL;DR\n\nChief Technology Officer (CTO) (AI): Defining and executing the technology strategy for an international business with an accent on revenue alignment, scalable architecture, cybersecurity, AI, and automation. Focus on leading distributed engineering and IT teams, driving cross-functional transformation, and managing reliability, budgets, vendors, compliance, and technical risk.\n\nLocation: **Málaga, Spain; based in Spain or willing to relocate, with predominantly office-based work**\n\n### Company\n\nhirify.global is an international technology company focused on business growth, AI innovation, automation, and operational excellence.\n\n### What you will do\n\n*   Set and execute the technology strategy and roadmap in alignment with revenue, cost, and growth goals.\n*   Lead, hire, and develop Engineering, IT, and Infrastructure teams, including teams in Casablanca and remote staff.\n*   Own systems architecture, reliability, scalability, technology budgets, information security, data protection, and GDPR compliance.\n*   Drive AI and automation adoption across Sales, Customer Support, and Operations.\n*   Manage technology vendors, partners, contracts, integrations, and performance.\n*   Collaborate with Sales, Support, Finance, and Compliance, and report KPIs, budgets, ROI, and technical risks to the CEO and COO.\n\n### Requirements\n\n*   Strong business acumen and a proven record of linking technology decisions to commercial results.\n*   **10+ years of experience in Software Development, IT, or Infrastructure, including at least 5 years leading technical teams at CTO, VP Engineering, or Head of Technology level.**\n*   Strong background in cloud infrastructure, SaaS, integrations, and cybersecurity.\n*   Hands-on experience with AI and automation.\n*   Experience managing distributed and multicultural teams.\n*   Strong leadership, communication, and stakeholder management skills.\n*   **Fluent English is required.**\n*   **Must be based in Spain or willing to relocate and able to work predominantly from the office.**\n\n### Nice to have\n\n*   Spanish language skills.\n*   Experience in international and fast-growing technology organizations.\n*   Experience leading digital transformation initiatives.\n*   Familiarity with enterprise architecture and large-scale systems integrations.\n\n### Culture & Benefits\n\n*   Competitive salary and benefits package.\n*   Senior leadership role with ownership of the company’s technology vision and strategy.\n*   Opportunity to lead and develop international technology teams.\n*   Exposure to AI, automation, and modern technology initiatives in a collaborative, innovation-driven environment."
+  },
+  "company_info": "AnyTech365 - торговая марка Anteco Systems S.L. (CIF B93311710), зарегистрирована в торговом реестре Малаги (том 5248, лист MA-122108); адрес: Ctra. Nacional 340, km 189, Marbella, Málaga, Spain. Основана в 2014; офисы: Marbella/Torremolinos, Casablanca, San Francisco; порядка 280 сотрудников (SEC-пресс-релиз 2023). Руководство: CEO Janus Nielsen, COO Georgi Medzhidiliev, CFO Jose Maria Soriano. Бизнес: подписочный сервис IT-security и 24x7 tech support для частных пользователей и малого бизнеса (IntelliGuard, AntiScam); заявленные партнеры: Panda Security, GoCardless, ECOMMPAY, MediaMarkt, AppEsteem. Trustpilot ~4.8 из ~19 272 отзывов. История с двумя прекращенными SPAC-сделками (DUET - 2023, Zalatoris - 2025); заявленный переход к прямому листингу на NASDAQ в Q2 2025 не подтвержден найденными источниками. Публичные оценки выручки сильно расходятся (от $6.6M до $97.5M) - как факт не использовать.",
+  "analysis": {
+    "score": 4,
+    "green_flags": [
+      "Малага - группа 1 (Испания)"
+    ],
+    "red_flags": [
+      "Бизнес-модель - подписочный IT support / consumer service, не продуктовая разработка",
+      "Преимущественно офис в Малаге, требуется fluent English, испанский плюсом",
+      "Отдельные клиентские жалобы на агрессивные продажи и неожиданное продление контракта",
+      "SPAC-сделки прекращены, фактический публичный листинг не подтвержден"
+    ],
+    "pitfalls": "",
+    "salary_estimate": "",
+    "cover_letter": "",
+    "cover_letter_lang": "",
+    "form_answers": "Full name: Dmitry Samovaroff\nEmail: d.samovaroff@gmail.com\nPhone: +7 915 484-67-46\nTelegram: @DSamovaroff\nLinkedIn: https://www.linkedin.com/in/dmitry-samovaroff/\nLocation: Moscow, Russia; open to relocation\nEnglish: B2-C1\nSpanish: not stated in the profile\nAvailability: almost immediately; no notice period\nResume: attach resume/DSamovaroff-CTO-CV.pdf"
+  },
+  "notes": [
+    "Сомнительная репутация работодателя",
+    "14.12.2026: контакт отклика раскрыт через Hirify; реальный канал - Factorial-форма AnyTech365.",
+    "14.12.2026: компания перепроверена по официальному сайту, SEC, Trustpilot и карьерной странице; юридическое лицо Anteco Systems S.L. подтверждено.",
+    "17.12.2026: разбор razbor-chat3 - в архив по решению Дмитрия.",
+    "2026-12-19: всплыла снова в ленте hirify h81934 (id 1555429)"
+  ],
+  "archived_at": "2026-12-17",
+  "reason": "отклонено при разборе",
+  "claimed_by": "razbor-chat3"
+}
