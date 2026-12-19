@@ -1,3 +1,6 @@
 .collect/
 sources/hh/full/
 .DS_Store
+inbox/
+tracker/
+archive/
