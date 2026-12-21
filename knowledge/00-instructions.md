@@ -9,6 +9,7 @@
 | "загружай вакансии" | Процесс 1 (сбор) | ЭТОТ файл + process-collect.md + sources.json + evaluation-rules.md |
 | "разбираем вакансии" [+ условие отбора] | Процесс 2 (разбор inbox) | ЭТОТ файл + process-review.md + profile.md + communication-style.md + evaluation-rules.md |
 | Вакансия скопипащена в чат | Процесс 3 (ручной анализ) | ЭТОТ файл + process-pasted.md + profile.md + evaluation-rules.md + communication-style.md |
+| "найди контакты" | Процесс 4 (аутрич ЛПР, тестовый этап) | ЭТОТ файл + process-outreach.md + profile.md + communication-style.md |
 
 Загружать ТОЛЬКО файлы своего процесса. Процессу 1 не нужны profile.md и communication-style.md; процессу 2 не нужны sources.json и process-collect.md.
 
